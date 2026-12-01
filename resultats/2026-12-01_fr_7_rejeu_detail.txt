@@ -1,2 +1,75 @@
 # rejeu_detail P1005_75
-En cours depuis 01/12 15:30
+Lancée le 01/12/2026 15:30, finie le 01/12/2026 15:30, code 0
+
+2026-12-01.json
+Rejeu sur le serveur : écarts — 178 couples identiques aux envois du matin sur 179 comparés ; en écart ou en échec : P1005_75 ; 8.9 s par couple (médiane), 28 min au total
+
+{
+ "P1005_75": {
+  "duree_s": 25.3,
+  "ecarts": 2,
+  "etat": "écarts",
+  "exemples": [
+   {
+    "champ": "deja_titulaires",
+    "cle": "P1005-75-AO-ax-place-3096627",
+    "couple": "P1005_75",
+    "envoi": "opportunites",
+    "reference": [
+     {
+      "annee": 2026,
+      "montant_total": 8437500,
+      "nom": "Ingerop Conseil et Ingénierie (ICI)",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Innovation (lot 3)",
+      "siren": "489626135"
+     },
+     {
+      "annee": 2026,
+      "montant_total": 2268783,
+      "nom": "Sopra Steria Group",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Soutien",
+      "siren": "326820065"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 6092,
+      "nom": "SASU Nikel Chrome Nettoyage",
+      "objet": "Les stipulations du présent cahier des clauses administratives particulières (C.C.A.P.) s’appliquent au marché de « NETTOYAGE ET ENTRETIEN DES LOCAUX ET VITRAGE",
+      "siren": "824598379"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 17807476,
+      "nom": "Challancin Accueil et Services",
+      "objet": "Prestations de conduite en zone OUEST (4 régions : Bretagne, Pays-de-Loire, Centre, Nouvelle-Aquitaine)",
+      "siren": "423681774"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 20879790,
+      "nom": "Worldline",
+      "objet": "L’accord-cadre a pour objet la mise en place et la maintenance des liens de télécommunication sécurisés entre les radars automatiques, le Centre national de tra",
+      "siren": "378901946"
+     }
+    ],
+    "v2": null
+   },
+   {
+    "champ": "deja_titulaires",
+    "cle": "P1005-75-AO-ax-place-3108457",
+    "couple": "P1005_75",
+    "envoi": "opportunites",
+    "reference": [
+     {
+      "annee": 2023,
+      "montant_total": 200000,
+      "nom": "Lagon Aventure",
+      "objet": "Dans le cadre de la lutte contre l’immigration clandestine, le prestataire a pour mission de récupérer les barques et moteurs saisies sur petite terre, pour les",
+      "siren": "802303032"
+     }
+    ],
+    "v2": null
+   }
+  ]
+ }
+}
