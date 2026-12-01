@@ -1,2 +1,11 @@
 # rejouer M33_FR M01_FR M22_FR C451_FR C772_FR C794_FR C642_FR
-En cours depuis 01/12 14:26
+Lancée le 01/12/2026 14:26, finie le 01/12/2026 14:40, code 1
+
+  M33_FR     écarts (1) · 280.8 s
+  M01_FR     identique · 113.6 s
+  M22_FR     identique · 206.2 s
+  C451_FR    identique · 81.4 s
+  C772_FR    identique · 118.4 s
+  C794_FR    identique · 19.9 s
+  C642_FR    identique · 14.0 s
+2026-12-01 14:40:00  Rejeu sur le serveur : écarts — 6 couples identiques aux envois du matin sur 7 comparés ; en écart ou en échec : M33_FR ; 113.6 s par couple (médiane), 14 min au total
