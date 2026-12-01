@@ -1,2 +1,6 @@
 # rejouer C712_75 C713_75
-En cours depuis 01/12 15:32
+Lancée le 01/12/2026 15:32, finie le 01/12/2026 15:32, code 1
+
+  C712_75    écarts (1) · 8.7 s
+  C713_75    écarts (1) · 14.0 s
+2026-12-01 15:32:30  Rejeu sur le serveur : écarts — 0 couples identiques aux envois du matin sur 2 comparés ; en écart ou en échec : C712_75, C713_75 ; 14.0 s par couple (médiane), 0 min au total
