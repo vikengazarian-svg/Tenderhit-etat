@@ -1,2 +1,59 @@
 # rejeu_detail M33_FR
-En cours depuis 01/12 14:42
+Lancée le 01/12/2026 14:42, finie le 01/12/2026 14:42, code 0
+
+2026-12-01.json
+Rejeu sur le serveur : écarts — 6 couples identiques aux envois du matin sur 7 comparés ; en écart ou en échec : M33_FR ; 113.6 s par couple (médiane), 14 min au total
+
+{
+ "M33_FR": {
+  "duree_s": 280.8,
+  "ecarts": 1,
+  "etat": "écarts",
+  "exemples": [
+   {
+    "champ": "deja_titulaires",
+    "cle": "M33-FR-AO-ax-place-3096252",
+    "couple": "M33_FR",
+    "envoi": "opportunites",
+    "reference": [
+     {
+      "annee": 2023,
+      "montant_total": 480689,
+      "nom": "Sogea Mayotte",
+      "objet": "travaux augmentation step existante CRA PAMANDZI",
+      "siren": "099382921"
+     },
+     {
+      "annee": 2023,
+      "montant_total": 150700,
+      "nom": "Henri Carron",
+      "objet": "Le SATPN de Mayotte a décidé d’entreprendre la suite des travaux stabilisation des Talus CRA PAMANDZI. Il s’agit de travaux prioritaires définis dans le cadre d",
+      "siren": "024074767"
+     },
+     {
+      "annee": 2023,
+      "montant_total": 131900,
+      "nom": "Entreprise Lescot & Brion (SARL ELB)",
+      "objet": "Le Marché à procédure adapté concerne la réalisation de travaux de mise en place d’un groupe électrogène d’ultime secours raccordé à l’installation électrique d",
+      "siren": "898872296"
+     },
+     {
+      "annee": 2023,
+      "montant_total": 11498,
+      "nom": "SAS MAY Light",
+      "objet": "Le Marché à procédure adapté concerne la réalisation de travaux de mise en place d’un groupe électrogène d’ultime secours raccordé à l’installation électrique d",
+      "siren": "849635206"
+     },
+     {
+      "annee": 2023,
+      "montant_total": 516000,
+      "nom": "Muter Loger Relocation",
+      "objet": "Accord-cadre de prestations de recherche de logements locatifs dans le cadre de la mobilité des membres du Corps de Conception et de Direction de la Police Nati",
+      "siren": "825216666"
+     }
+    ],
+    "v2": null
+   }
+  ]
+ }
+}
