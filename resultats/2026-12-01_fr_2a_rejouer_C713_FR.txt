@@ -1,2 +1,5 @@
 # rejouer C713_FR
-En cours depuis 01/12 14:18
+Lancée le 01/12/2026 14:18, finie le 01/12/2026 14:21, code 0
+
+  C713_FR    identique · 177.3 s
+2026-12-01 14:21:04  Rejeu sur le serveur : vert — 1 couples identiques aux envois du matin sur 1 comparés ; 177.3 s par couple (médiane), 3 min au total
