@@ -1,2 +1,96 @@
 # rejeu_detail C712_75 C713_75
-En cours depuis 01/12 15:32
+Lancée le 01/12/2026 15:32, finie le 01/12/2026 15:32, code 0
+
+2026-12-01.json
+Rejeu sur le serveur : écarts — 0 couples identiques aux envois du matin sur 2 comparés ; en écart ou en échec : C712_75, C713_75 ; 14.0 s par couple (médiane), 0 min au total
+
+{
+ "C712_75": {
+  "duree_s": 8.7,
+  "ecarts": 1,
+  "etat": "écarts",
+  "exemples": [
+   {
+    "champ": "deja_titulaires",
+    "cle": "C712-75-AO-ax-place-3096627",
+    "couple": "C712_75",
+    "envoi": "opportunites",
+    "reference": [
+     {
+      "annee": 2026,
+      "montant_total": 8437500,
+      "nom": "Ingerop Conseil et Ingénierie (ICI)",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Innovation (lot 3)",
+      "siren": "489626135"
+     },
+     {
+      "annee": 2026,
+      "montant_total": 2268783,
+      "nom": "Sopra Steria Group",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Soutien",
+      "siren": "326820065"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 6092,
+      "nom": "SASU Nikel Chrome Nettoyage",
+      "objet": "Les stipulations du présent cahier des clauses administratives particulières (C.C.A.P.) s’appliquent au marché de « NETTOYAGE ET ENTRETIEN DES LOCAUX ET VITRAGE",
+      "siren": "824598379"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 17807476,
+      "nom": "Challancin Accueil et Services",
+      "objet": "Prestations de conduite en zone OUEST (4 régions : Bretagne, Pays-de-Loire, Centre, Nouvelle-Aquitaine)",
+      "siren": "423681774"
+     },
+     {
+      "annee": 2024,
+      "montant_total": 20879790,
+      "nom": "Worldline",
+      "objet": "L’accord-cadre a pour objet la mise en place et la maintenance des liens de télécommunication sécurisés entre les radars automatiques, le Centre national de tra",
+      "siren": "378901946"
+     }
+    ],
+    "v2": null
+   }
+  ]
+ },
+ "C713_75": {
+  "duree_s": 14.0,
+  "ecarts": 1,
+  "etat": "écarts",
+  "exemples": [
+   {
+    "champ": "deja_titulaires",
+    "cle": "C713-75-AO-ax-place-3087641",
+    "couple": "C713_75",
+    "envoi": "opportunites",
+    "reference": [
+     {
+      "annee": 2026,
+      "montant_total": 8437500,
+      "nom": "Ingerop Conseil et Ingénierie (ICI)",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Innovation (lot 3)",
+      "siren": "489626135"
+     },
+     {
+      "annee": 2026,
+      "montant_total": 2268783,
+      "nom": "Sopra Steria Group",
+      "objet": "Assistance technique à maîtrise d’ouvrage DCA - ATMO Soutien",
+      "siren": "326820065"
+     },
+     {
+      "annee": 2023,
+      "montant_total": 2000000,
+      "nom": "FLY Services",
+      "objet": "l’accord cadre a pour objet la mise en place d’une surveillance aérienne au profit de la lutte contre l’immigration clandestine",
+      "siren": "803710854"
+     }
+    ],
+    "v2": null
+   }
+  ]
+ }
+}
