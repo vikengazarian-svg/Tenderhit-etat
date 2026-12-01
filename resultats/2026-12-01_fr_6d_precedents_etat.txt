@@ -1,2 +1,18 @@
 # precedents etat
-En cours depuis 01/12 15:28
+Lancée le 01/12/2026 15:28, finie le 01/12/2026 15:28, code 0
+
+{
+ "present": true,
+ "lignes": 3767,
+ "confiance": {
+  "aucun": 1475,
+  "probable": 240,
+  "sur": 2052
+ },
+ "calcules_aujourdhui": 3767,
+ "premier_calcul": "2026-12-01",
+ "dernier_calcul": "2026-12-01",
+ "versions": 1,
+ "octets": 7880704,
+ "interrupteur": "ecriture"
+}
