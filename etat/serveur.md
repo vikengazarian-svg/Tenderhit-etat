@@ -1,35 +1,35 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/12/2026 à 05:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/12/2026 à 06:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-02 04:59:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-02 05:59:03  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-01 07:56:30  OK, 336 avis collectés, 370 couples recalculés, 370 republiés en 86.5 min |
 | Passe DECP hebdomadaire | 2026-11-28 05:03:36  Passe hebdomadaire DECP 2026-11-28_decp : terminée en 123.6 min, mémoire max 7513 Mo ; 365 couples recalculés, 1 bloqués par la garde (C712_59) ; 344 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-01 08:01:11  Contrôle du 01/12 : vert — 370 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.46 Go sur 7.6 · charge 0.00 · disque 39.4 % · échange 0.03 Go
+**Machine maintenant** : mémoire 0.46 Go sur 7.6 · charge 0.00 · disque 38.5 % · échange 0.03 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +1.1 point(s) par semaine · 80 % dans **36.9 semaine(s)**
+Rythme des 14 derniers jours : +0.8 point(s) par semaine · 80 % dans **48.8 semaine(s)**
 
 ```
-Mesure du 2026-12-01 05:45 :
-  entrepot/sources                            3.57 Go
+Mesure du 2026-12-02 05:45 :
+  entrepot/sources                            3.58 Go
   entrepot/decp                               2.09 Go
   entrepot/boamp                              1.41 Go
   entrepot/passes                             1.25 Go
-  production/controles                        0.98 Go
+  production/controles                        0.75 Go
   entrepot/execution                          0.73 Go
   parallele                                   0.35 Go
   entrepot/marche                             0.26 Go
   production/publies                          0.25 Go
   entrepot/photographie                       0.23 Go
-  entrepot/contrats                           0.19 Go
+  entrepot/contrats                           0.20 Go
   entrepot/etiquettes                           38 Mo
   entrepot/referentiel                          16 Mo
   entrepot/avis                                  3 Mo
@@ -37,16 +37,16 @@ Mesure du 2026-12-01 05:45 :
   logs                                           3 Mo
   entrepot/sirene                                2 Mo
   entrepot/mesures.jsonl                         2 Mo
+  entrepot/tmp                                   1 Mo
   production/rejeu                               0 Mo
-  entrepot/sources_temoin.jsonl                  0 Mo
-Croissance par dossier (depuis 2026-11-24, 7.0 j), en Go par semaine :
+Croissance par dossier (depuis 2026-11-25, 7.0 j), en Go par semaine :
   parallele                                     +0.35
-  production/controles                          +0.26
-  entrepot/contrats                             +0.19
+  entrepot/contrats                             +0.20
   entrepot/decp                                 +0.04
   entrepot/passes                               +0.03
+  production/controles                          +0.03
   entrepot/execution                            +0.02
-Dernière purge (2026-12-01 05:45) : faite, 3 élément(s), 0.25 Go libérés · fusions 1 (0.0 Go) · photographies_controle 1 (0.25 Go) · tmp 1 (0.0 Go)
+Dernière purge (2026-12-02 05:45) : faite, 3 élément(s), 0.49 Go libérés · fusions 1 (0.0 Go) · photographies_controle 2 (0.49 Go)
 ```
 
 ## Performances
@@ -110,19 +110,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                            PASSED UNIT                     ACTIVATES
-Wed 2026-12-02 05:45:00 CET    44min Tue 2026-12-01 05:45:01 CET    23h ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-02 06:30:00 CET 1h 29min Tue 2026-12-01 06:30:01 CET    22h ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2026-12-05 03:00:00 CET   2 days Sat 2026-11-28 03:00:01 CET 4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Wed 2026-12-02 05:00:01 CET     1s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                  - Wed 2026-12-02 05:00:01 CET     1s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
+Wed 2026-12-02 06:30:00 CET  29min Tue 2026-12-01 06:30:01 CET    23h ago tenderhit-collecte.timer tenderhit-collecte.service
+Thu 2026-12-03 05:45:00 CET    23h Wed 2026-12-02 05:45:01 CET  15min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-05 03:00:00 CET 2 days Sat 2026-11-28 03:00:01 CET 4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Wed 2026-12-02 06:00:01 CET     1s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Wed 2026-12-02 06:00:01 CET     1s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-01 07:43:08    M30_13 : 6 opportunités · rapport et opportunités · 10 s · 2.3 Go
 2026-12-01 07:43:20    M30_69 : 9 opportunités · rapport et opportunités · 12 s · 2.1 Go
 2026-12-01 07:43:26    M33_01 : 8 opportunités · rapport et opportunités · 6 s · 1.5 Go
 2026-12-01 07:43:34    M33_14 : 8 opportunités · rapport et opportunités · 9 s · 2.1 Go
@@ -162,4 +161,5 @@ Sat 2026-12-05 03:00:00 CET   2 days Sat 2026-11-28 03:00:01 CET 4 days ago tend
 2026-12-01 15:00:43  Rejeu sur le serveur : écarts — 176 couples identiques aux envois du matin sur 178 comparés ; en écart ou en échec : C712_75, C713_75 ; 5.3 s par couple (médiane), 17 min au total
 2026-12-01 15:28:42  Rejeu sur le serveur : écarts — 178 couples identiques aux envois du matin sur 179 comparés ; en écart ou en échec : P1005_75 ; 8.9 s par couple (médiane), 28 min au total
 2026-12-01 15:32:30  Rejeu sur le serveur : écarts — 0 couples identiques aux envois du matin sur 2 comparés ; en écart ou en échec : C712_75, C713_75 ; 14.0 s par couple (médiane), 0 min au total
+2026-12-02 05:45:01  purge du disque faite : 3 élément(s), 0.49 Go libérés — fusions 1 (0.0 Go), photographies_controle 2 (0.49 Go)
 ```
