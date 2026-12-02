@@ -1,12 +1,12 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/12/2026 à 17:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/12/2026 à 18:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-02 16:59:04  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-02 17:59:03  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-02 07:31:48  OK, 604 avis collectés, 367 couples recalculés, 102 republiés en 61.8 min |
 | Passe DECP hebdomadaire | 2026-11-28 05:03:36  Passe hebdomadaire DECP 2026-11-28_decp : terminée en 123.6 min, mémoire max 7513 Mo ; 365 couples recalculés, 1 bloqués par la garde (C712_59) ; 344 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-02 07:36:35  Contrôle du 02/12 : vert — 370 couples identiques au site ; tâches à l'heure, site à jour |
@@ -89,6 +89,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 - 13:44 : (édition 2026-12, 6 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
 - 13:44 : (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
+- 17:28 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -112,20 +113,17 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Thu 2026-12-03 05:45:00 CET    12h Wed 2026-12-02 05:45:01 CET    11h ago tenderhit-purge.timer    tenderhit-purge.service
-Thu 2026-12-03 06:30:00 CET    13h Wed 2026-12-02 06:30:01 CET    10h ago tenderhit-collecte.timer tenderhit-collecte.service
+Thu 2026-12-03 05:45:00 CET    11h Wed 2026-12-02 05:45:01 CET    12h ago tenderhit-purge.timer    tenderhit-purge.service
+Thu 2026-12-03 06:30:00 CET    12h Wed 2026-12-02 06:30:01 CET    11h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-05 03:00:00 CET 2 days Sat 2026-11-28 03:00:01 CET 4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Wed 2026-12-02 17:00:01 CET     1s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Wed 2026-12-02 17:00:01 CET     1s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Wed 2026-12-02 18:00:01 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Wed 2026-12-02 18:00:01 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-02 07:23:19    M33_01 : 7 opportunités · rapport et opportunités · 4 s · 1.4 Go
-2026-12-02 07:23:26    M33_14 : 8 opportunités · inchangé · 7 s · 2.1 Go
-2026-12-02 07:23:32    M33_27 : 4 opportunités · inchangé · 6 s · 2.2 Go
 2026-12-02 07:23:41    M33_38 : 8 opportunités · rapport et opportunités · 8 s · 2.1 Go
 2026-12-02 07:23:47    M33_42 : 2 opportunités · inchangé · 6 s · 2.1 Go
 2026-12-02 07:23:55    M33_50 : 5 opportunités · rapport et opportunités · 8 s · 2.1 Go
@@ -163,4 +161,7 @@ Sat 2026-12-05 03:00:00 CET 2 days Sat 2026-11-28 03:00:01 CET 4 days ago tender
 2026-12-02 15:18:18  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 13905 lignes en 6 paquets
 2026-12-02 15:30:12  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 13905 lignes en 6 paquets
 2026-12-02 16:24:14  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 13905 lignes en 6 paquets
+2026-12-02 17:28:05  C158_92 : demande en attente
+2026-12-02 17:28:14    publié (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
+2026-12-02 17:28:29  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 38184 lignes en 11 paquets
 ```
