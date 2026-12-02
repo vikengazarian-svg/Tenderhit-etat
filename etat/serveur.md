@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/12/2026 à 21:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/12/2026 à 22:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-02 20:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-02 21:59:04  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-02 07:31:48  OK, 604 avis collectés, 367 couples recalculés, 102 republiés en 61.8 min |
 | Passe DECP hebdomadaire | 2026-11-28 05:03:36  Passe hebdomadaire DECP 2026-11-28_decp : terminée en 123.6 min, mémoire max 7513 Mo ; 365 couples recalculés, 1 bloqués par la garde (C712_59) ; 344 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-02 07:36:35  Contrôle du 02/12 : vert — 370 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.00 · disque 39.0 % · échange 0.02 Go
+**Machine maintenant** : mémoire 0.47 Go sur 7.6 · charge 0.00 · disque 39.1 % · échange 0.02 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +1.1 point(s) par semaine · 80 % dans **39.0 semaine(s)**
+Rythme des 14 derniers jours : +1.1 point(s) par semaine · 80 % dans **37.2 semaine(s)**
 
 ```
 Mesure du 2026-12-02 05:45 :
@@ -90,6 +90,9 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 - 13:44 : (édition 2026-12, 6 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
 - 13:44 : (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 - 17:28 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
+- 21:07 : (édition 2026-12, 258 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 44 s
+- 21:09 : (édition 2026-12, 28 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 33 s
+- 21:09 : (édition 2026-12, 18 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 19 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -113,24 +116,17 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Thu 2026-12-03 05:45:00 CET     8h Wed 2026-12-02 05:45:01 CET    15h ago tenderhit-purge.timer    tenderhit-purge.service
-Thu 2026-12-03 06:30:00 CET     9h Wed 2026-12-02 06:30:01 CET    14h ago tenderhit-collecte.timer tenderhit-collecte.service
+Thu 2026-12-03 05:45:00 CET     7h Wed 2026-12-02 05:45:01 CET    16h ago tenderhit-purge.timer    tenderhit-purge.service
+Thu 2026-12-03 06:30:00 CET     8h Wed 2026-12-02 06:30:01 CET    15h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-05 03:00:00 CET 2 days Sat 2026-11-28 03:00:01 CET 4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Wed 2026-12-02 21:00:01 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Wed 2026-12-02 21:00:01 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Wed 2026-12-02 22:00:01 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Wed 2026-12-02 22:00:01 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-02 07:23:41    M33_38 : 8 opportunités · rapport et opportunités · 8 s · 2.1 Go
-2026-12-02 07:23:47    M33_42 : 2 opportunités · inchangé · 6 s · 2.1 Go
-2026-12-02 07:23:55    M33_50 : 5 opportunités · rapport et opportunités · 8 s · 2.1 Go
-2026-12-02 07:24:00    M33_61 : 2 opportunités · inchangé · 6 s · 2.2 Go
-2026-12-02 07:24:11    M33_69 : 12 opportunités · rapport et opportunités · 11 s · 2.2 Go
-2026-12-02 07:24:18    M33_71 : 5 opportunités · inchangé · 6 s · 2.2 Go
-2026-12-02 07:24:25    M33_76 : 12 opportunités · inchangé · 8 s · 2.1 Go
 2026-12-02 07:24:33    M33_85 : 4 opportunités · inchangé · 7 s · 2.2 Go
 2026-12-02 07:28:44    M33_FR : 492 opportunités · rapport et opportunités · 251 s · 2.4 Go
 2026-12-02 07:28:55    M37_13 : 11 opportunités · rapport et opportunités · 11 s · 2.1 Go
@@ -164,4 +160,11 @@ Sat 2026-12-05 03:00:00 CET 2 days Sat 2026-11-28 03:00:01 CET 4 days ago tender
 2026-12-02 17:28:05  C158_92 : demande en attente
 2026-12-02 17:28:14    publié (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
 2026-12-02 17:28:29  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 38184 lignes en 11 paquets
+2026-12-02 21:07:06  C158_FR : demande en attente
+2026-12-02 21:07:50    publié (édition 2026-12, 258 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 44 s
+2026-12-02 21:09:05  C150_FR : demande en attente
+2026-12-02 21:09:38    publié (édition 2026-12, 28 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 33 s
+2026-12-02 21:09:39  C153_FR : demande en attente
+2026-12-02 21:09:57    publié (édition 2026-12, 18 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 19 s
+2026-12-02 21:10:17  tables du marché : 2 activité(s) envoyée(s), 0 inchangée(s), 13858 lignes en 12 paquets
 ```
