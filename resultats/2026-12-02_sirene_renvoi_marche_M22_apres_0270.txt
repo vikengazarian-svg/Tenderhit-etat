@@ -1,2 +1,14 @@
 # marche M22 --tout
-En cours depuis 02/12 16:24
+Lancée le 02/12/2026 16:24, finie le 02/12/2026 16:24, code 0
+
+2026-12-02 16:24:14  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 13905 lignes en 6 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "M22 (étage 2, 13905 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 13905,
+ "paquets": 6,
+ "erreurs": {}
+}
