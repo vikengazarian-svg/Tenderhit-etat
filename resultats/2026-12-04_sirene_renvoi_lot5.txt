@@ -1,2 +1,16 @@
 # marche C712 C713 C722 --tout
-En cours depuis 04/12 22:24
+Lancée le 04/12/2026 22:24, finie le 04/12/2026 22:25, code 0
+
+2026-12-04 22:25:32  tables du marché : 3 activité(s) envoyée(s), 0 inchangée(s), 390862 lignes en 90 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "C712 (étage 2, 172773 lignes)",
+  "C713 (étage 2, 170665 lignes)",
+  "C722 (étage 2, 47424 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 390862,
+ "paquets": 90,
+ "erreurs": {}
+}
