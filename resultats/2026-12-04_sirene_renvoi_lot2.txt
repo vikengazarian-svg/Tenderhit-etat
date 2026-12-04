@@ -1,2 +1,23 @@
 # marche C728 C740 C741 C742 C772 C794 C805 C923 M03 M04 --tout
-En cours depuis 04/12 22:14
+Lancée le 04/12/2026 22:14, finie le 04/12/2026 22:14, code 0
+
+2026-12-04 22:14:50  tables du marché : 10 activité(s) envoyée(s), 0 inchangée(s), 122569 lignes en 70 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "C728 (étage 2, 1029 lignes)",
+  "C740 (étage 2, 497 lignes)",
+  "C741 (étage 2, 2349 lignes)",
+  "C742 (étage 2, 8135 lignes)",
+  "C772 (étage 2, 14795 lignes)",
+  "C794 (étage 2, 18964 lignes)",
+  "C805 (étage 2, 36988 lignes)",
+  "C923 (étage 2, 19864 lignes)",
+  "M03 (étage 2, 7057 lignes)",
+  "M04 (étage 2, 12891 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 122569,
+ "paquets": 70,
+ "erreurs": {}
+}
