@@ -1,2 +1,23 @@
 # marche M07 M08 M17 M21 M23 M24 M28 M29 M30 M33 --tout
-En cours depuis 04/12 22:16
+Lancée le 04/12/2026 22:16, finie le 04/12/2026 22:17, code 0
+
+2026-12-04 22:17:44  tables du marché : 10 activité(s) envoyée(s), 0 inchangée(s), 411474 lignes en 124 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "M07 (étage 2, 14436 lignes)",
+  "M08 (étage 2, 9960 lignes)",
+  "M17 (étage 2, 14067 lignes)",
+  "M21 (étage 2, 15646 lignes)",
+  "M23 (étage 2, 71582 lignes)",
+  "M24 (étage 2, 52771 lignes)",
+  "M28 (étage 2, 79659 lignes)",
+  "M29 (étage 2, 5586 lignes)",
+  "M30 (étage 2, 70225 lignes)",
+  "M33 (étage 2, 77542 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 411474,
+ "paquets": 124,
+ "erreurs": {}
+}
