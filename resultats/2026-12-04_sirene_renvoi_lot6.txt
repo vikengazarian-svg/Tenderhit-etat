@@ -1,2 +1,14 @@
 # marche M01 --tout
-En cours depuis 04/12 22:28
+Lancée le 04/12/2026 22:28, finie le 04/12/2026 22:28, code 0
+
+2026-12-04 22:28:15  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 38170 lignes en 12 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "M01 (étage 2, 38170 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 38170,
+ "paquets": 12,
+ "erreurs": {}
+}
