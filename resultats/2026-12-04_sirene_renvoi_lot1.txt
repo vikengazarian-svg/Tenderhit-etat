@@ -1,2 +1,25 @@
 # marche C093 C323 C373 C451 C481 C484 C642 C710 C715 C720 --tout
-En cours depuis 04/12 22:06
+Lancée le 04/12/2026 22:06, finie le 04/12/2026 22:12, code 0
+
+2026-12-04 22:08:52  tables du marché : 7 activité(s) en erreur (C451, C481, C484, C642, C710, C715, C720), nouvel essai 1/2 dans 120 s — C451 : erreur 500 ; C481 : erreur 500 ; C484 : erreur 500 ; C642 : erreur 500 ; C710 : erreur 500
+2026-12-04 22:12:05  tables du marché : 10 activité(s) envoyée(s), 0 inchangée(s), 427044 lignes en 138 paquets ; reprises : 1
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "C093 (étage 2, 30343 lignes)",
+  "C323 (étage 2, 19146 lignes)",
+  "C373 (étage 2, 2149 lignes)",
+  "C451 (étage 2, 161878 lignes)",
+  "C481 (étage 2, 2671 lignes)",
+  "C484 (étage 2, 4094 lignes)",
+  "C642 (étage 2, 17716 lignes)",
+  "C710 (étage 2, 77422 lignes)",
+  "C715 (étage 2, 6878 lignes)",
+  "C720 (étage 2, 15335 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 427044,
+ "paquets": 138,
+ "erreurs": {},
+ "reprises": 1
+}
