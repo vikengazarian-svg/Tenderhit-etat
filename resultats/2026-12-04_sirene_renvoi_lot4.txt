@@ -1,2 +1,17 @@
 # marche M37 M39 M40 P1005 --tout
-En cours depuis 04/12 22:20
+Lancée le 04/12/2026 22:20, finie le 04/12/2026 22:22, code 0
+
+2026-12-04 22:22:07  tables du marché : 4 activité(s) envoyée(s), 0 inchangée(s), 516198 lignes en 118 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "M37 (étage 2, 122995 lignes)",
+  "M39 (étage 2, 217540 lignes)",
+  "M40 (étage 2, 18152 lignes)",
+  "P1005 (étage 2, 157511 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 516198,
+ "paquets": 118,
+ "erreurs": {}
+}
