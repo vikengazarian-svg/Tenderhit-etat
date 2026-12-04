@@ -1,2 +1,17 @@
 # marche C747 M02 M09 M12 --tout
-En cours depuis 04/12 17:22
+Lancée le 04/12/2026 17:22, finie le 04/12/2026 17:22, code 0
+
+2026-12-04 17:22:35  tables du marché : 4 activité(s) envoyée(s), 0 inchangée(s), 53186 lignes en 29 paquets
+{
+ "version": "2026-11-28",
+ "envoyees": [
+  "C747 (étage 2, 1083 lignes)",
+  "M02 (étage 2, 5664 lignes)",
+  "M09 (étage 2, 14129 lignes)",
+  "M12 (étage 2, 32310 lignes)"
+ ],
+ "inchangees": 0,
+ "lignes": 53186,
+ "paquets": 29,
+ "erreurs": {}
+}
