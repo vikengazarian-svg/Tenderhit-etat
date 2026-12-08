@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 08/12/2026 à 10:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 08/12/2026 à 11:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-08 09:59:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-08 10:59:04  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-08 07:44:27  OK, 632 avis collectés, 396 couples recalculés, 147 republiés en 74.4 min |
 | Passe DECP hebdomadaire | 2026-12-05 04:48:09  Passe hebdomadaire DECP 2026-12-05_decp : terminée en 108.1 min, mémoire max 5871 Mo ; 381 couples recalculés, 0 bloqués par la garde ; 361 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-08 07:49:29  Contrôle du 08/12 : vert — 396 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.00 · disque 39.6 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.53 Go sur 7.6 · charge 0.00 · disque 39.6 % · échange 0.01 Go
 
 ## Disque
 
@@ -87,7 +87,8 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 10:40 : (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
+- 10:40 : (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 12 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -111,22 +112,17 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Wed 2026-12-09 05:45:00 CET    19h Tue 2026-12-08 05:45:01 CET 4h 15min ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-09 06:30:00 CET    20h Tue 2026-12-08 06:30:01 CET 3h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
+Wed 2026-12-09 05:45:00 CET    18h Tue 2026-12-08 05:45:01 CET 5h 15min ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-09 06:30:00 CET    19h Tue 2026-12-08 06:30:01 CET 4h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-12 03:00:00 CET 3 days Sat 2026-12-05 03:00:01 CET   3 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-08 10:00:01 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Tue 2026-12-08 10:00:01 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Tue 2026-12-08 11:00:01 CET       1s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Tue 2026-12-08 11:00:01 CET       1s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-08 07:31:45    M33_27 : 4 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-08 07:31:54    M33_38 : 11 opportunités · rapport et opportunités · 9 s · 2.3 Go
-2026-12-08 07:32:02    M33_42 : 4 opportunités · rapport et opportunités · 8 s · 2.3 Go
-2026-12-08 07:32:09    M33_50 : 6 opportunités · inchangé · 6 s · 2.4 Go
-2026-12-08 07:32:15    M33_61 : 2 opportunités · inchangé · 6 s · 2.2 Go
 2026-12-08 07:32:26    M33_69 : 12 opportunités · rapport et opportunités · 11 s · 2.4 Go
 2026-12-08 07:32:32    M33_71 : 6 opportunités · inchangé · 7 s · 2.2 Go
 2026-12-08 07:32:40    M33_76 : 11 opportunités · inchangé · 8 s · 2.3 Go
@@ -162,4 +158,9 @@ Sat 2026-12-12 03:00:00 CET 3 days Sat 2026-12-05 03:00:01 CET   3 days ago tend
 2026-12-08 07:44:27    contrats des chaînes : 42 envoyé(s), 71 retiré(s), 3421 cité(s) au total
 2026-12-08 07:44:27  OK, 632 avis collectés, 396 couples recalculés, 147 republiés en 74.4 min
 2026-12-08 07:49:29  Contrôle du 08/12 : vert — 396 couples identiques au site ; tâches à l'heure, site à jour
+2026-12-08 10:40:05  M25_27 : demande en attente
+2026-12-08 10:40:15    publié (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
+2026-12-08 10:40:15  M25_76 : demande en attente
+2026-12-08 10:40:27    publié (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 12 s
+2026-12-08 10:41:02  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 71798 lignes en 18 paquets
 ```
