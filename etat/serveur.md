@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 08/12/2026 à 19:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 08/12/2026 à 20:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-08 18:59:04  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-08 19:59:03  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-08 07:44:27  OK, 632 avis collectés, 396 couples recalculés, 147 republiés en 74.4 min |
 | Passe DECP hebdomadaire | 2026-12-05 04:48:09  Passe hebdomadaire DECP 2026-12-05_decp : terminée en 108.1 min, mémoire max 5871 Mo ; 381 couples recalculés, 0 bloqués par la garde ; 361 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-08 07:49:29  Contrôle du 08/12 : vert — 396 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.54 Go sur 7.6 · charge 0.00 · disque 39.8 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.04 · disque 39.8 % · échange 0.01 Go
 
 ## Disque
 
@@ -91,6 +91,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 - 10:40 : (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 12 s
 - 16:14 : (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 - 16:17 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
+- 19:08 : (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -114,19 +115,17 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Wed 2026-12-09 05:45:00 CET    10h Tue 2026-12-08 05:45:01 CET    13h ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-09 06:30:00 CET    11h Tue 2026-12-08 06:30:01 CET    12h ago tenderhit-collecte.timer tenderhit-collecte.service
+Wed 2026-12-09 05:45:00 CET     9h Tue 2026-12-08 05:45:01 CET    14h ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-09 06:30:00 CET    10h Tue 2026-12-08 06:30:01 CET    13h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-12 03:00:00 CET 3 days Sat 2026-12-05 03:00:01 CET 3 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-08 19:00:01 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Tue 2026-12-08 19:00:01 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Tue 2026-12-08 20:00:01 CET     1s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Tue 2026-12-08 20:00:01 CET     1s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-08 07:37:26    M37_17 : 8 opportunités · rapport et opportunités · 7 s · 2.2 Go
-2026-12-08 07:37:36    M37_33 : 14 opportunités · rapport et opportunités · 10 s · 2.2 Go
 2026-12-08 07:37:48    M37_75 : 22 opportunités · rapport et opportunités · 12 s · 2.2 Go
 2026-12-08 07:38:02    M39_13 : 8 opportunités · rapport et opportunités · 13 s · 2.5 Go
 2026-12-08 07:38:12    M40_05 : 0 opportunités · inchangé · 10 s · 2.2 Go
@@ -165,4 +164,6 @@ Sat 2026-12-12 03:00:00 CET 3 days Sat 2026-12-05 03:00:01 CET 3 days ago tender
 2026-12-08 16:17:16  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 589 lignes en 6 paquets
 2026-12-08 18:26:06    retrait DCE ca629a4d-4b84-4914-8481-70bee252f6ee : fait (atexo/megalis, 15272614 octets, 7 pièce(s))
 2026-12-08 18:26:06  retrait DCE (retraits) : {"etat": "ok", "demandes": 1, "faits": 1, "echecs": 0, "closes": 0, "reportees": 0, "erreurs": 0}
+2026-12-08 19:08:06  M37_63 : demande en attente
+2026-12-08 19:08:15    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
 ```
