@@ -1,28 +1,28 @@
 # Serveur du moteur V2
 
-Mis à jour le 12/12/2026 à 04:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 12/12/2026 à 04:52 · publication : **EN SERVICE (publie sur le site)**
 
-## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
+## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-12 02:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-12 04:51:05  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-11 07:45:37  OK, 777 avis collectés, 405 couples recalculés, 118 republiés en 75.6 min |
-| Passe DECP hebdomadaire | 2026-12-05 04:48:09  Passe hebdomadaire DECP 2026-12-05_decp : terminée en 108.1 min, mémoire max 5871 Mo ; 381 couples recalculés, 0 bloqués par la garde ; 361 couples publiés, tables d'aide publiées |
+| Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-11 07:50:43  Contrôle du 11/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 1.29 Go sur 7.6 · charge 1.93 · disque 40.9 % · échange 0.0 Go
+**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.00 · disque 39.4 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **65.2 semaine(s)**
+Rythme des 14 derniers jours : -0.2 point(s) par semaine · pas de hausse
 
 ```
-Mesure du 2026-12-11 05:45 :
-  entrepot/sources                            3.60 Go
-  entrepot/decp                               2.12 Go
+Mesure du 2026-12-12 04:50 :
+  entrepot/sources                            3.61 Go
+  entrepot/decp                               2.14 Go
   entrepot/boamp                              1.43 Go
-  entrepot/passes                             1.30 Go
+  entrepot/passes                             1.37 Go
   entrepot/execution                          0.82 Go
   production/controles                        0.79 Go
   parallele                                   0.35 Go
@@ -32,21 +32,21 @@ Mesure du 2026-12-11 05:45 :
   entrepot/contrats                           0.20 Go
   entrepot/etiquettes                           38 Mo
   entrepot/referentiel                          16 Mo
+  entrepot/tmp                                   3 Mo
   production/(fichiers)                          3 Mo
   entrepot/avis                                  3 Mo
-  entrepot/tmp                                   3 Mo
   entrepot/mesures.jsonl                         3 Mo
   logs                                           3 Mo
   entrepot/sirene                                2 Mo
   entrepot/sources_temoin.jsonl                  0 Mo
-Croissance par dossier (depuis 2026-12-04, 7.0 j), en Go par semaine :
-  entrepot/execution                            +0.05
-  entrepot/passes                               +0.05
+Croissance par dossier (depuis 2026-12-05, 7.0 j), en Go par semaine :
+  entrepot/passes                               +0.07
   entrepot/decp                                 +0.03
-  entrepot/sources                              +0.02
+  entrepot/execution                            +0.02
   production/controles                          +0.02
-  production/publies                            +0.02
-Dernière purge (2026-12-11 05:45) : faite, 2 élément(s), 0.26 Go libérés · fusions 1 (0.0 Go) · photographies_controle 1 (0.26 Go)
+  entrepot/boamp                                +0.01
+  entrepot/sources                              +0.01
+Dernière purge (2026-12-12 04:50) : faite, 4 élément(s), 0.84 Go libérés · decp_telechargees 1 (0.28 Go) · fusions 1 (0.0 Go) · passes_decp 1 (0.3 Go) · photographies_controle 1 (0.26 Go)
 ```
 
 ## Performances
@@ -78,12 +78,12 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 | Passe | Durée des couples | Mémoire max |
 |---|---:|---:|
+| 2026-12-12_decp | 78.0 min | 4846 Mo |
 | 2026-12-05_decp | 69.7 min | 3202 Mo |
 | 2026-11-28_decp | 83.1 min | 7513 Mo |
 | 2026-11-21_decp | 59.9 min | 2890 Mo |
 | 2026-11-14_decp | 50.5 min | 2828 Mo |
 | 2026-11-07_decp | 55.7 min | 2686 Mo |
-| 2026-10-31_decp | 53.2 min | 2538 Mo |
 
 ### Demandes des clients aujourd'hui
 
@@ -110,23 +110,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                           PASSED UNIT                     ACTIVATES
-Sat 2026-12-12 04:01:00 CET      57s Sat 2026-12-12 04:00:00 CET    2s ago tenderhit-demandes.timer tenderhit-demandes.service
-Sat 2026-12-12 05:45:00 CET 1h 44min Fri 2026-12-11 05:45:03 CET   22h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-12 06:30:00 CET 2h 29min Fri 2026-12-11 06:30:03 CET   21h ago tenderhit-collecte.timer tenderhit-collecte.service
--                                  - Sat 2026-12-12 03:00:03 CET 59min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Sat 2026-12-12 04:00:00 CET    2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                              PASSED UNIT                     ACTIVATES
+Sat 2026-12-12 05:45:00 CET    52min Fri 2026-12-11 05:45:03 CET      23h ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-12 06:30:00 CET 1h 37min Fri 2026-12-11 06:30:03 CET      22h ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2026-12-19 03:00:00 CET   6 days Sat 2026-12-12 03:00:03 CET 1h 52min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                  - Sat 2026-12-12 04:52:03 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                  - Sat 2026-12-12 04:52:03 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-11 07:33:39    M33_85 : 5 opportunités · inchangé · 7 s · 2.4 Go
-2026-12-11 07:37:51    M33_FR : 468 opportunités · rapport et opportunités · 253 s · 2.6 Go
-2026-12-11 07:38:03    M34_33 : 21 opportunités · rapport et opportunités · 12 s · 2.3 Go
-2026-12-11 07:38:12    M37_13 : 9 opportunités · inchangé · 10 s · 2.6 Go
-2026-12-11 07:38:19    M37_17 : 16 opportunités · inchangé · 6 s · 2.3 Go
 2026-12-11 07:38:29    M37_33 : 16 opportunités · rapport et opportunités · 10 s · 2.3 Go
 2026-12-11 07:38:35    M37_63 : 8 opportunités · inchangé · 6 s · 2.3 Go
 2026-12-11 07:38:48    M37_75 : 23 opportunités · rapport et opportunités · 12 s · 2.2 Go
@@ -162,4 +157,9 @@ Sat 2026-12-12 06:30:00 CET 2h 29min Fri 2026-12-11 06:30:03 CET   21h ago tende
 2026-12-12 03:20:32  contrats : chaînage, 1500000 contrats lus (186 s)
 2026-12-12 03:21:07  contrats : 3570 contrats nouveaux, 77503 modifiés, 310 disparus ; marché précédent à recalculer pour 1559 appels d'offres (1341 sans précédent chez un acheteur touché, 218 citant un contrat modifié ou disparu) ; 0 appels d'offres clos retirés de la mémoire
 2026-12-12 03:21:08  contrats : 1614337 contrats (295322 doublons fusionnés), chaînage {'aucun': 1311508, 'probable': 114110, 'sur': 188719} en 265.3 s
+2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées
+2026-12-12 04:50:29  garde : C712_59 bloqué — sortants_changes_pct 41.7 % (seuil 15 %)
+2026-12-12 04:50:29  passe DECP, par étape : telecharger 0.2 min 0.1 Go · installer 0.0 min 0.1 Go · preparer 0.1 min 2.2 Go · chiffrer 0.9 min 1.6 Go · aides 0.3 min 1.6 Go · etiqueter 1.5 min 1.3 Go · marche 13.6 min 4.3 Go · contrats 4.4 min 3.7 Go · couples 78.0 min 4.8 Go · publier_aides 11.3 min 0.7 Go
+2026-12-12 04:50:29  passe DECP, mémoire par couple : pic 4.9 Go sur P1007_38 · puis P1006_69 4.9 Go, P1006_01 4.9 Go, M01_83 3.1 Go, M01_74 3.1 Go
+2026-12-12 04:50:29  purge du disque faite : 4 élément(s), 0.84 Go libérés — decp_telechargees 1 (0.28 Go), fusions 1 (0.0 Go), passes_decp 1 (0.3 Go), photographies_controle 1 (0.26 Go)
 ```
