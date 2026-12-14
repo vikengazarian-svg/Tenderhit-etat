@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 14/12/2026 à 12:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 14/12/2026 à 13:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-14 11:59:06  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-14 12:59:08  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-14 07:46:07  OK, 309 avis collectés, 405 couples recalculés, 45 republiés en 76.1 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-14 07:51:18  Contrôle du 14/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.00 · disque 40.0 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.02 · disque 40.0 % · échange 0.01 Go
 
 ## Disque
 
@@ -87,7 +87,10 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 12:09 : (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+- 12:09 : (édition 2026-12, 5 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+- 12:09 : (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
+- 12:09 : (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -110,26 +113,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Tue 2026-12-15 05:45:00 CET    17h Mon 2026-12-14 05:45:03 CET       6h ago tenderhit-purge.timer    tenderhit-purge.service
-Tue 2026-12-15 06:30:00 CET    18h Mon 2026-12-14 06:30:03 CET 5h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2026-12-19 03:00:00 CET 4 days Sat 2026-12-12 03:00:03 CET   2 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Mon 2026-12-14 12:00:03 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Mon 2026-12-14 12:00:03 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
+Tue 2026-12-15 05:45:00 CET    16h Mon 2026-12-14 05:45:03 CET     7h ago tenderhit-purge.timer    tenderhit-purge.service
+Tue 2026-12-15 06:30:00 CET    17h Mon 2026-12-14 06:30:03 CET     6h ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2026-12-19 03:00:00 CET 4 days Sat 2026-12-12 03:00:03 CET 2 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Mon 2026-12-14 13:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Mon 2026-12-14 13:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-14 07:33:19    M33_38 : 11 opportunités · inchangé · 8 s · 2.4 Go
-2026-12-14 07:33:26    M33_42 : 4 opportunités · inchangé · 7 s · 2.4 Go
-2026-12-14 07:33:32    M33_50 : 5 opportunités · inchangé · 7 s · 2.4 Go
-2026-12-14 07:33:38    M33_61 : 1 opportunités · inchangé · 6 s · 2.4 Go
-2026-12-14 07:33:48    M33_69 : 11 opportunités · inchangé · 10 s · 2.4 Go
-2026-12-14 07:33:55    M33_71 : 6 opportunités · inchangé · 7 s · 2.5 Go
-2026-12-14 07:34:04    M33_76 : 9 opportunités · inchangé · 9 s · 2.4 Go
-2026-12-14 07:34:11    M33_85 : 5 opportunités · inchangé · 7 s · 2.5 Go
 2026-12-14 07:38:25    M33_FR : 472 opportunités · rapport et opportunités · 254 s · 2.7 Go
 2026-12-14 07:38:35    M34_33 : 24 opportunités · inchangé · 10 s · 2.3 Go
 2026-12-14 07:38:45    M37_13 : 10 opportunités · inchangé · 10 s · 2.6 Go
@@ -162,4 +157,12 @@ Sat 2026-12-19 03:00:00 CET 4 days Sat 2026-12-12 03:00:03 CET   2 days ago tend
 2026-12-14 07:46:07    contrats des chaînes : 33 envoyé(s), 0 retiré(s), 3417 cité(s) au total
 2026-12-14 07:46:07  OK, 309 avis collectés, 405 couples recalculés, 45 republiés en 76.1 min
 2026-12-14 07:51:18  Contrôle du 14/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour
+2026-12-14 12:09:09  M30_77 : demande en attente
+2026-12-14 12:09:19    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+2026-12-14 12:09:19  M30_94 : demande en attente
+2026-12-14 12:09:29    publié (édition 2026-12, 5 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+2026-12-14 12:09:29  M37_77 : demande en attente
+2026-12-14 12:09:41    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
+2026-12-14 12:09:42  M37_94 : demande en attente
+2026-12-14 12:09:52    publié (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
 ```
