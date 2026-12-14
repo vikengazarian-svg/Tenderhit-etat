@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 14/12/2026 à 17:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 14/12/2026 à 18:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-14 16:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-14 17:59:06  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-14 07:46:07  OK, 309 avis collectés, 405 couples recalculés, 45 republiés en 76.1 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-14 07:51:18  Contrôle du 14/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.00 · disque 40.0 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.01 · disque 40.0 % · échange 0.01 Go
 
 ## Disque
 
@@ -91,6 +91,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 - 12:09 : (édition 2026-12, 5 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
 - 12:09 : (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
 - 12:09 : (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+- 17:30 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -114,19 +115,17 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Tue 2026-12-15 05:45:00 CET    12h Mon 2026-12-14 05:45:03 CET    11h ago tenderhit-purge.timer    tenderhit-purge.service
-Tue 2026-12-15 06:30:00 CET    13h Mon 2026-12-14 06:30:03 CET    10h ago tenderhit-collecte.timer tenderhit-collecte.service
+Tue 2026-12-15 05:45:00 CET    11h Mon 2026-12-14 05:45:03 CET    12h ago tenderhit-purge.timer    tenderhit-purge.service
+Tue 2026-12-15 06:30:00 CET    12h Mon 2026-12-14 06:30:03 CET    11h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-19 03:00:00 CET 4 days Sat 2026-12-12 03:00:03 CET 2 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Mon 2026-12-14 17:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Mon 2026-12-14 17:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Mon 2026-12-14 18:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Mon 2026-12-14 18:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-14 07:38:25    M33_FR : 472 opportunités · rapport et opportunités · 254 s · 2.7 Go
-2026-12-14 07:38:35    M34_33 : 24 opportunités · inchangé · 10 s · 2.3 Go
 2026-12-14 07:38:45    M37_13 : 10 opportunités · inchangé · 10 s · 2.6 Go
 2026-12-14 07:38:52    M37_17 : 14 opportunités · inchangé · 7 s · 2.4 Go
 2026-12-14 07:39:02    M37_33 : 17 opportunités · inchangé · 10 s · 2.4 Go
@@ -165,4 +164,6 @@ Sat 2026-12-19 03:00:00 CET 4 days Sat 2026-12-12 03:00:03 CET 2 days ago tender
 2026-12-14 12:09:41    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
 2026-12-14 12:09:42  M37_94 : demande en attente
 2026-12-14 12:09:52    publié (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
+2026-12-14 17:30:09  M25_37 : demande en attente
+2026-12-14 17:30:18    publié (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 ```
