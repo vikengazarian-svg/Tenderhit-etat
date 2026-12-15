@@ -1,12 +1,12 @@
 # Serveur du moteur V2
 
-Mis à jour le 15/12/2026 à 23:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 16/12/2026 à 00:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-15 22:59:06  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-15 23:59:06  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-15 07:47:51  OK, 482 avis collectés, 410 couples recalculés, 122 republiés en 77.8 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-15 07:53:08  Contrôle du 15/12 : vert — 410 couples identiques au site ; tâches à l'heure, site à jour |
@@ -87,19 +87,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-- 09:37 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 6 s
-- 09:37 : (édition 2026-12, 3 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
-- 09:37 : (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
-- 09:37 : (édition 2026-12, 12 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
-- 09:37 : (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
-- 09:37 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
-- 09:38 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
-- 09:38 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
-- 09:38 : (édition 2026-12, 1 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 7 s
-- 09:38 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 8 s
-- 11:13 : (édition 2026-12, 12 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 10 s
-- 11:13 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 8 s
-- 14:58 : (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
+Aucune pour l'instant.
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -122,12 +110,12 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ## Tâches planifiées
 ```
-NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Wed 2026-12-16 05:45:00 CET     6h Tue 2026-12-15 05:45:03 CET    17h ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-16 06:30:00 CET     7h Tue 2026-12-15 06:30:03 CET    16h ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2026-12-19 03:00:00 CET 3 days Sat 2026-12-12 03:00:03 CET 3 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-15 23:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Tue 2026-12-15 23:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                            PASSED UNIT                     ACTIVATES
+Wed 2026-12-16 05:45:00 CET 5h 44min Tue 2026-12-15 05:45:03 CET    18h ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-16 06:30:00 CET       6h Tue 2026-12-15 06:30:03 CET    17h ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2026-12-19 03:00:00 CET   3 days Sat 2026-12-12 03:00:03 CET 3 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                  - Wed 2026-12-16 00:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                  - Wed 2026-12-16 00:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
