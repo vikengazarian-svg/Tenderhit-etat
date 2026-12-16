@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 16/12/2026 à 11:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 16/12/2026 à 12:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-16 10:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-16 11:59:06  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-16 07:49:15  OK, 388 avis collectés, 423 couples recalculés, 114 republiés en 79.2 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.00 · disque 40.1 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.08 · disque 40.1 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **66.5 semaine(s)**
+Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **72.5 semaine(s)**
 
 ```
 Mesure du 2026-12-16 05:45 :
@@ -87,7 +87,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 11:33 : (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 16 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -111,19 +111,17 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Thu 2026-12-17 05:45:00 CET    18h Wed 2026-12-16 05:45:03 CET 5h 15min ago tenderhit-purge.timer    tenderhit-purge.service
-Thu 2026-12-17 06:30:00 CET    19h Wed 2026-12-16 06:30:03 CET 4h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
+Thu 2026-12-17 05:45:00 CET    17h Wed 2026-12-16 05:45:03 CET       6h ago tenderhit-purge.timer    tenderhit-purge.service
+Thu 2026-12-17 06:30:00 CET    18h Wed 2026-12-16 06:30:03 CET 5h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-19 03:00:00 CET 2 days Sat 2026-12-12 03:00:03 CET   4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Wed 2026-12-16 11:00:03 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Wed 2026-12-16 11:00:03 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Wed 2026-12-16 12:00:03 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Wed 2026-12-16 12:00:03 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-16 07:36:08    M33_50 : 5 opportunités · inchangé · 7 s · 2.4 Go
-2026-12-16 07:36:14    M33_61 : 1 opportunités · inchangé · 6 s · 2.5 Go
 2026-12-16 07:36:25    M33_69 : 12 opportunités · rapport et opportunités · 11 s · 2.4 Go
 2026-12-16 07:36:32    M33_71 : 6 opportunités · rapport et opportunités · 8 s · 2.4 Go
 2026-12-16 07:36:41    M33_76 : 8 opportunités · rapport et opportunités · 9 s · 2.4 Go
@@ -162,4 +160,6 @@ Sat 2026-12-19 03:00:00 CET 2 days Sat 2026-12-12 03:00:03 CET   4 days ago tend
 2026-12-16 07:49:15    contrats des chaînes : 46 envoyé(s), 32 retiré(s), 3415 cité(s) au total
 2026-12-16 07:49:15  OK, 388 avis collectés, 423 couples recalculés, 114 republiés en 79.2 min
 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour
+2026-12-16 11:33:07  M37_59 : demande en attente
+2026-12-16 11:33:23    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 16 s
 ```
