@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 16/12/2026 à 17:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 16/12/2026 à 18:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-16 16:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-16 17:59:06  connexion OK, 1 couple(s) en attente : M14_38 |
 | Collecte des appels d'offres | 2026-12-16 07:49:15  OK, 388 avis collectés, 423 couples recalculés, 114 republiés en 79.2 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.00 · disque 40.1 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.27 · disque 40.1 % · échange 0.01 Go
 
 ## Disque
 
@@ -88,6 +88,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ### Demandes des clients aujourd'hui
 
 - 11:33 : (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 16 s
+- 17:59 : (édition 2026-12, 32 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -111,20 +112,17 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
-Thu 2026-12-17 05:45:00 CET    12h Wed 2026-12-16 05:45:03 CET    11h ago tenderhit-purge.timer    tenderhit-purge.service
-Thu 2026-12-17 06:30:00 CET    13h Wed 2026-12-16 06:30:03 CET    10h ago tenderhit-collecte.timer tenderhit-collecte.service
+Thu 2026-12-17 05:45:00 CET    11h Wed 2026-12-16 05:45:03 CET    12h ago tenderhit-purge.timer    tenderhit-purge.service
+Thu 2026-12-17 06:30:00 CET    12h Wed 2026-12-16 06:30:03 CET    11h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2026-12-19 03:00:00 CET 2 days Sat 2026-12-12 03:00:03 CET 4 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Wed 2026-12-16 17:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Wed 2026-12-16 17:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Wed 2026-12-16 18:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Wed 2026-12-16 18:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-16 07:36:25    M33_69 : 12 opportunités · rapport et opportunités · 11 s · 2.4 Go
-2026-12-16 07:36:32    M33_71 : 6 opportunités · rapport et opportunités · 8 s · 2.4 Go
-2026-12-16 07:36:41    M33_76 : 8 opportunités · rapport et opportunités · 9 s · 2.4 Go
 2026-12-16 07:36:50    M33_85 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
 2026-12-16 07:41:10    M33_FR : 460 opportunités · rapport et opportunités · 261 s · 2.6 Go
 2026-12-16 07:41:21    M34_33 : 24 opportunités · rapport et opportunités · 11 s · 2.3 Go
@@ -162,4 +160,7 @@ Sat 2026-12-19 03:00:00 CET 2 days Sat 2026-12-12 03:00:03 CET 4 days ago tender
 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-16 11:33:07  M37_59 : demande en attente
 2026-12-16 11:33:23    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 16 s
+2026-12-16 17:59:07  M14_38 : demande en attente
+2026-12-16 17:59:16    publié (édition 2026-12, 32 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
+2026-12-16 17:59:32  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 33961 lignes en 11 paquets
 ```
