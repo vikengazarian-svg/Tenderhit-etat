@@ -1,8 +1,8 @@
 # Serveur du moteur V2
 
-Mis à jour le 17/12/2026 à 07:56 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 17/12/2026 à 08:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
+## 🔴 **À regarder** : pas de collecte réussie aujourd'hui ; demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
@@ -11,11 +11,11 @@ Mis à jour le 17/12/2026 à 07:56 · publication : **EN SERVICE (publie sur le 
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.78 Go sur 7.6 · charge 0.81 · disque 39.8 % · échange 0.01 Go
+**Machine maintenant** : mémoire 1.98 Go sur 7.6 · charge 0.84 · disque 40.2 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.3 point(s) par semaine · 80 % dans **114.8 semaine(s)**
+Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **72.4 semaine(s)**
 
 ```
 Mesure du 2026-12-17 05:45 :
@@ -111,11 +111,11 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                             LEFT LAST                              PASSED UNIT                     ACTIVATES
-Fri 2026-12-18 05:45:00 CET       21h Thu 2026-12-17 05:45:03 CET 2h 10min ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-19 03:00:00 CET 1 day 19h Sat 2026-12-12 03:00:03 CET   5 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                   - Thu 2026-12-17 06:30:03 CET 1h 25min ago tenderhit-collecte.timer tenderhit-collecte.service
--                                   - Thu 2026-12-17 07:56:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                   - Thu 2026-12-17 07:56:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+Fri 2026-12-18 05:45:00 CET       21h Thu 2026-12-17 05:45:03 CET 2h 14min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-19 03:00:00 CET 1 day 18h Sat 2026-12-12 03:00:03 CET   5 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                   - Thu 2026-12-17 06:30:03 CET 1h 29min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                   - Thu 2026-12-17 08:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                   - Thu 2026-12-17 08:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
