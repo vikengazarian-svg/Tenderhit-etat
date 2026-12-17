@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 17/12/2026 à 06:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 17/12/2026 à 07:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🟢 **Tout va bien**
+## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-17 05:59:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-17 06:29:05  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-16 07:49:15  OK, 388 avis collectés, 423 couples recalculés, 114 republiés en 79.2 min |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-16 07:54:27  Contrôle du 16/12 : vert — 423 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.01 · disque 39.7 % · échange 0.01 Go
+**Machine maintenant** : mémoire 1.86 Go sur 7.6 · charge 1.26 · disque 39.7 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **73.3 semaine(s)**
+Rythme des 14 derniers jours : +0.3 point(s) par semaine · 80 % dans **115.1 semaine(s)**
 
 ```
 Mesure du 2026-12-17 05:45 :
@@ -110,56 +110,56 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                             LEFT LAST                            PASSED UNIT                     ACTIVATES
-Thu 2026-12-17 06:30:00 CET     29min Wed 2026-12-16 06:30:03 CET    23h ago tenderhit-collecte.timer tenderhit-collecte.service
-Fri 2026-12-18 05:45:00 CET       23h Thu 2026-12-17 05:45:03 CET  15min ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-19 03:00:00 CET 1 day 20h Sat 2026-12-12 03:00:03 CET 5 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                   - Thu 2026-12-17 06:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                   - Thu 2026-12-17 06:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                             LEFT LAST                              PASSED UNIT                     ACTIVATES
+Fri 2026-12-18 05:45:00 CET       22h Thu 2026-12-17 05:45:03 CET 1h 14min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-19 03:00:00 CET 1 day 19h Sat 2026-12-12 03:00:03 CET   5 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                   - Thu 2026-12-17 06:30:03 CET    29min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                   - Thu 2026-12-17 07:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                   - Thu 2026-12-17 07:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-16 23:48:19    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 13 s
-2026-12-16 23:48:20  M02_28 : demande en attente
-2026-12-16 23:48:20    carte du 28 téléchargée
-2026-12-16 23:48:32    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
-2026-12-16 23:48:32  M02_75 : demande en attente
-2026-12-16 23:48:44    publié (édition 2026-12, 13 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 12 s
-2026-12-16 23:48:45  M02_77 : demande en attente
-2026-12-16 23:49:00    publié (édition 2026-12, 6 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-16 23:49:00  M02_91 : demande en attente
-2026-12-16 23:49:15    publié (édition 2026-12, 7 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-16 23:49:15  M02_92 : demande en attente
-2026-12-16 23:49:30    publié (édition 2026-12, 3 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-16 23:49:30  M02_93 : demande en attente
-2026-12-16 23:49:45    publié (édition 2026-12, 6 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-16 23:49:45  M02_94 : demande en attente
-2026-12-16 23:50:00    publié (édition 2026-12, 5 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 14 s
-2026-12-16 23:50:00  M02_95 : demande en attente
-2026-12-16 23:50:15    publié (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-16 23:50:22  P1008_27 : demande en attente
-2026-12-16 23:50:33    publié (édition 2026-12, 5 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 11 s
-2026-12-16 23:50:33  P1008_28 : demande en attente
-2026-12-16 23:50:43    publié (édition 2026-12, 3 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 10 s
-2026-12-16 23:50:43  P1008_75 : demande en attente
-2026-12-16 23:51:10    publié (édition 2026-12, 24 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 27 s
-2026-12-16 23:51:10  P1008_77 : demande en attente
-2026-12-16 23:51:26    publié (édition 2026-12, 20 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 15 s
-2026-12-16 23:51:26  P1008_78 : demande en attente
-2026-12-16 23:51:39    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-16 23:51:40  P1008_91 : demande en attente
-2026-12-16 23:51:54    publié (édition 2026-12, 16 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-16 23:51:54  P1008_92 : demande en attente
-2026-12-16 23:52:09    publié (édition 2026-12, 10 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 15 s
-2026-12-16 23:52:09  P1008_93 : demande en attente
-2026-12-16 23:52:23    publié (édition 2026-12, 12 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-16 23:52:23  P1008_94 : demande en attente
-2026-12-16 23:52:37    publié (édition 2026-12, 9 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-16 23:52:38  P1008_95 : demande en attente
-2026-12-16 23:52:51    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-16 23:52:51  tables du marché : 0 activité(s) envoyée(s), 0 inchangée(s), 0 lignes en 0 paquets
-2026-12-17 05:45:03  purge du disque faite : 2 élément(s), 0.26 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.26 Go)
+2026-12-17 06:54:20    C772_01 : 2 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-17 06:54:25    C772_03 : 0 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-17 06:54:31    C772_07 : 2 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-17 06:54:36    C772_14 : 1 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-17 06:54:42    C772_15 : 0 opportunités · inchangé · 5 s · 2.0 Go
+2026-12-17 06:54:47    C772_21 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-17 06:54:53    C772_25 : 2 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-17 06:54:59    C772_26 : 2 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-17 06:55:05    C772_38 : 5 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-17 06:55:11    C772_39 : 5 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-17 06:55:17    C772_42 : 2 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-17 06:55:22    C772_43 : 0 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-17 06:55:28    C772_58 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-17 06:55:34    C772_63 : 3 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-17 06:55:38    C772_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-17 06:55:43    C772_70 : 1 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-17 06:55:49    C772_71 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-17 06:55:52    C772_73 : 2 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-17 06:55:56    C772_74 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-17 06:56:02    C772_76 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-17 06:56:06    C772_83 : 7 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-17 06:56:12    C772_89 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-17 06:56:17    C772_90 : 0 opportunités · inchangé · 5 s · 2.1 Go
+2026-12-17 06:56:21    C772_93 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-17 06:58:17    C772_FR : 205 opportunités · rapport et opportunités · 116 s · 1.8 Go
+2026-12-17 06:58:23    C794_40 : 0 opportunités · rapport et opportunités · 7 s · 2.1 Go
+2026-12-17 06:58:40    C794_FR : 98 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 16 s · 1.7 Go
+2026-12-17 06:58:44    C805_34 : 7 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-17 06:58:49    C805_94 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-17 06:58:55    C923_07 : 0 opportunités · inchangé · 6 s · 1.8 Go
+2026-12-17 06:59:02    C923_11 : 0 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-17 06:59:09    C923_13 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-17 06:59:12    C923_30 : 1 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-17 06:59:18    C923_34 : 1 opportunités · rapport et opportunités · 5 s · 2.4 Go
+2026-12-17 06:59:25    C923_75 : 4 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-17 06:59:29    C923_77 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-17 06:59:38    C923_78 : 1 opportunités · rapport et opportunités · 9 s · 2.2 Go
+2026-12-17 06:59:49    C923_84 : 4 opportunités · rapport et opportunités · 10 s · 2.1 Go
+2026-12-17 06:59:53    C923_91 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-17 06:59:58    C923_92 : 0 opportunités · rapport et opportunités · 5 s · 2.2 Go
 ```
