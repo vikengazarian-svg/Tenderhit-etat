@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 18/12/2026 à 06:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 18/12/2026 à 06:30 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-18 05:59:05  connexion OK, 0 couple(s) en attente : aucun |
-| Collecte des appels d'offres | 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min |
+| Demandes des clients | 2026-12-18 06:29:05  connexion OK, 0 couple(s) en attente : aucun |
+| Collecte des appels d'offres | 2026-12-18 06:30:04  ARRÊT : téléchargement du BOAMP impossible (exports parquet et jsonl en échec) |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-17 08:00:19  Contrôle du 17/12 : rouge — 445 couples identiques au site ; collecte du matin : 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min |
 
-**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.12 · disque 39.7 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.54 Go sur 7.6 · charge 0.24 · disque 39.7 % · échange 0.01 Go
 
 ## Disque
 
@@ -110,22 +110,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                         LEFT LAST                            PASSED UNIT                     ACTIVATES
-Fri 2026-12-18 06:30:00 CET 29min Thu 2026-12-17 06:30:03 CET    23h ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2026-12-19 03:00:00 CET   20h Sat 2026-12-12 03:00:03 CET 6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
-Sat 2026-12-19 05:45:00 CET   23h Fri 2026-12-18 05:45:03 CET  15min ago tenderhit-purge.timer    tenderhit-purge.service
--                               - Fri 2026-12-18 06:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                               - Fri 2026-12-18 06:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                        LEFT LAST                            PASSED UNIT                     ACTIVATES
+Sat 2026-12-19 03:00:00 CET  20h Sat 2026-12-12 03:00:03 CET 6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+Sat 2026-12-19 05:45:00 CET  23h Fri 2026-12-18 05:45:03 CET  45min ago tenderhit-purge.timer    tenderhit-purge.service
+-                              - Fri 2026-12-18 06:30:03 CET     2s ago tenderhit-collecte.timer tenderhit-collecte.service
+-                              - Fri 2026-12-18 06:30:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                              - Fri 2026-12-18 06:30:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-17 07:45:49    M37_63 : 9 opportunités · inchangé · 7 s · 2.3 Go
-2026-12-17 07:46:02    M37_75 : 28 opportunités · rapport et opportunités · 13 s · 2.4 Go
-2026-12-17 07:46:12    M37_77 : 11 opportunités · rapport et opportunités · 9 s · 2.4 Go
-2026-12-17 07:46:19    M37_94 : 7 opportunités · inchangé · 8 s · 2.4 Go
 2026-12-17 07:46:33    M39_13 : 12 opportunités · rapport et opportunités · 14 s · 2.6 Go
 2026-12-17 07:46:45    M40_05 : 0 opportunités · rapport et opportunités · 12 s · 2.5 Go
 2026-12-17 07:46:52    M40_76 : 2 opportunités · rapport et opportunités · 7 s · 2.3 Go
@@ -162,4 +158,8 @@ Sat 2026-12-19 05:45:00 CET   23h Fri 2026-12-18 05:45:03 CET  15min ago tenderh
 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min
 2026-12-17 08:00:19  Contrôle du 17/12 : rouge — 445 couples identiques au site ; collecte du matin : 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min
 2026-12-18 05:45:03  purge du disque faite : 2 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.26 Go)
+2026-12-18 06:30:04  collecte des avis parus depuis le 17/12/2026 (complète)
+2026-12-18 06:30:04    export parquet indisponible (HTTPError : 500 Server Error: Internal Server Error for url: https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/parquet?where=dateparution+%3E%3D+date%272026-12-17%27)
+2026-12-18 06:30:04    export jsonl indisponible (HTTPError : 500 Server Error: Internal Server Error for url: https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/jsonl?where=dateparution+%3E%3D+date%272026-12-17%27)
+2026-12-18 06:30:04  collecte ARRÊTÉE : RuntimeError : téléchargement du BOAMP impossible (exports parquet et jsonl en échec)
 ```
