@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 18/12/2026 à 20:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 18/12/2026 à 21:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : pas de collecte réussie aujourd'hui
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-18 19:59:07  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-18 20:59:05  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-18 06:30:04  ARRÊT : téléchargement du BOAMP impossible (exports parquet et jsonl en échec) |
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-17 08:00:19  Contrôle du 17/12 : rouge — 445 couples identiques au site ; collecte du matin : 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min |
 
-**Machine maintenant** : mémoire 0.49 Go sur 7.6 · charge 0.09 · disque 39.7 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.53 Go sur 7.6 · charge 0.02 · disque 39.7 % · échange 0.01 Go
 
 ## Disque
 
@@ -87,7 +87,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 20:57 : (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 15 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -110,21 +110,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                        LEFT LAST                            PASSED UNIT                     ACTIVATES
-Sat 2026-12-19 03:00:00 CET   6h Sat 2026-12-12 03:00:03 CET 6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
-Sat 2026-12-19 05:45:00 CET   9h Fri 2026-12-18 05:45:03 CET    14h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-19 06:30:00 CET  10h Fri 2026-12-18 06:30:03 CET    13h ago tenderhit-collecte.timer tenderhit-collecte.service
--                              - Fri 2026-12-18 20:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                              - Fri 2026-12-18 20:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                            PASSED UNIT                     ACTIVATES
+Sat 2026-12-19 03:00:00 CET 5h 59min Sat 2026-12-12 03:00:03 CET 6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+Sat 2026-12-19 05:45:00 CET       8h Fri 2026-12-18 05:45:03 CET    15h ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-19 06:30:00 CET       9h Fri 2026-12-18 06:30:03 CET    14h ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                  - Fri 2026-12-18 21:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                  - Fri 2026-12-18 21:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-17 07:46:33    M39_13 : 12 opportunités · rapport et opportunités · 14 s · 2.6 Go
-2026-12-17 07:46:45    M40_05 : 0 opportunités · rapport et opportunités · 12 s · 2.5 Go
-2026-12-17 07:46:52    M40_76 : 2 opportunités · rapport et opportunités · 7 s · 2.3 Go
 2026-12-17 07:47:07    M44_01 : 0 opportunités · rapport et opportunités · 15 s · 2.5 Go
 2026-12-17 07:47:15    M44_69 : 0 opportunités · rapport et opportunités · 8 s · 2.3 Go
 2026-12-17 07:47:25    P1005_14 : 1 opportunités · inchangé · 9 s · 2.6 Go
@@ -162,4 +159,7 @@ Sat 2026-12-19 06:30:00 CET  10h Fri 2026-12-18 06:30:03 CET    13h ago tenderhi
 2026-12-18 06:30:04    export parquet indisponible (HTTPError : 500 Server Error: Internal Server Error for url: https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/parquet?where=dateparution+%3E%3D+date%272026-12-17%27)
 2026-12-18 06:30:04    export jsonl indisponible (HTTPError : 500 Server Error: Internal Server Error for url: https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/jsonl?where=dateparution+%3E%3D+date%272026-12-17%27)
 2026-12-18 06:30:04  collecte ARRÊTÉE : RuntimeError : téléchargement du BOAMP impossible (exports parquet et jsonl en échec)
+2026-12-18 20:57:07  M31_13 : demande en attente
+2026-12-18 20:57:22    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 15 s
+2026-12-18 20:57:56  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 81132 lignes en 19 paquets
 ```
