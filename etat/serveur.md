@@ -1,6 +1,6 @@
 # Serveur du moteur V2
 
-Mis à jour le 19/12/2026 à 04:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 19/12/2026 à 05:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
@@ -11,11 +11,11 @@ Mis à jour le 19/12/2026 à 04:00 · publication : **EN SERVICE (publie sur le 
 | Passe DECP hebdomadaire | 2026-12-12 04:50:29  Passe hebdomadaire DECP 2026-12-12_decp : terminée en 110.4 min, mémoire max 4846 Mo ; 405 couples recalculés, 1 bloqués par la garde (C712_59) ; 387 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-17 08:00:19  Contrôle du 17/12 : rouge — 445 couples identiques au site ; collecte du matin : 2026-12-17 07:55:10  2 ÉCHEC(S), 841 avis collectés, 445 couples recalculés, 167 republiés en 85.1 min |
 
-**Machine maintenant** : mémoire 2.18 Go sur 7.6 · charge 1.73 · disque 40.8 % · échange 0.01 Go
+**Machine maintenant** : mémoire 1.13 Go sur 7.6 · charge 0.00 · disque 41.0 % · échange 0.02 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.1 point(s) par semaine · 80 % dans **261.3 semaine(s)**
+Rythme des 14 derniers jours : +1.0 point(s) par semaine · 80 % dans **39.0 semaine(s)**
 
 ```
 Mesure du 2026-12-18 05:45 :
@@ -78,12 +78,12 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 | Passe | Durée des couples | Mémoire max |
 |---|---:|---:|
+| 2026-12-19_decp | 86.7 min | 5150 Mo |
 | 2026-12-12_decp | 78.0 min | 4846 Mo |
 | 2026-12-05_decp | 69.7 min | 3202 Mo |
 | 2026-11-28_decp | 83.1 min | 7513 Mo |
 | 2026-11-21_decp | 59.9 min | 2890 Mo |
 | 2026-11-14_decp | 50.5 min | 2828 Mo |
-| 2026-11-07_decp | 55.7 min | 2686 Mo |
 
 ### Demandes des clients aujourd'hui
 
@@ -110,12 +110,12 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                           PASSED UNIT                     ACTIVATES
-Sat 2026-12-19 04:01:00 CET      57s Sat 2026-12-19 04:00:00 CET    2s ago tenderhit-demandes.timer tenderhit-demandes.service
-Sat 2026-12-19 05:45:00 CET 1h 44min Fri 2026-12-18 05:45:03 CET   22h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-19 06:30:00 CET 2h 29min Fri 2026-12-18 06:30:03 CET   21h ago tenderhit-collecte.timer tenderhit-collecte.service
--                                  - Sat 2026-12-19 03:00:03 CET 59min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Sat 2026-12-19 04:00:00 CET    2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                              PASSED UNIT                     ACTIVATES
+Sat 2026-12-19 05:01:00 CET      57s Sat 2026-12-19 05:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+Sat 2026-12-19 05:45:00 CET    44min Fri 2026-12-18 05:45:03 CET      23h ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-19 06:30:00 CET 1h 29min Fri 2026-12-18 06:30:03 CET      22h ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                  - Sat 2026-12-19 03:00:03 CET 1h 59min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                  - Sat 2026-12-19 05:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
