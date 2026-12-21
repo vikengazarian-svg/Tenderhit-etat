@@ -1,30 +1,30 @@
 # Serveur du moteur V2
 
-Mis à jour le 21/12/2026 à 05:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 21/12/2026 à 06:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-21 04:59:06  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-21 05:59:05  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-20 07:55:03  OK, 814 avis collectés, 446 couples recalculés, 183 republiés en 85.0 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-20 08:00:13  Contrôle du 20/12 : vert — 446 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.01 · disque 40.4 % · échange 0.02 Go
+**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.01 · disque 39.9 % · échange 0.02 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.5 point(s) par semaine · 80 % dans **88.0 semaine(s)**
+Rythme des 14 derniers jours : +0.5 point(s) par semaine · 80 % dans **89.1 semaine(s)**
 
 ```
-Mesure du 2026-12-20 05:45 :
+Mesure du 2026-12-21 05:45 :
   entrepot/sources                            3.61 Go
   entrepot/decp                               2.15 Go
   entrepot/boamp                              1.44 Go
   entrepot/passes                             1.42 Go
   entrepot/execution                          0.85 Go
-  production/controles                        0.80 Go
+  production/controles                        0.81 Go
   parallele                                   0.35 Go
   production/publies                          0.30 Go
   entrepot/marche                             0.26 Go
@@ -32,21 +32,21 @@ Mesure du 2026-12-20 05:45 :
   entrepot/contrats                           0.20 Go
   entrepot/etiquettes                           38 Mo
   entrepot/referentiel                          16 Mo
-  entrepot/tmp                                   6 Mo
-  production/(fichiers)                          3 Mo
+  production/(fichiers)                          4 Mo
   entrepot/mesures.jsonl                         3 Mo
+  entrepot/tmp                                   3 Mo
   entrepot/avis                                  3 Mo
   logs                                           3 Mo
   entrepot/sirene                                2 Mo
   entrepot/sources_temoin.jsonl                  0 Mo
-Croissance par dossier (depuis 2026-12-13, 7.0 j), en Go par semaine :
+Croissance par dossier (depuis 2026-12-14, 7.0 j), en Go par semaine :
   entrepot/passes                               +0.05
   entrepot/execution                            +0.03
   entrepot/boamp                                +0.01
   entrepot/sources                              +0.01
-  entrepot/tmp                                  +0.01
   production/controles                          +0.01
-Dernière purge (2026-12-20 05:45) : faite, 2 élément(s), 0.26 Go libérés · fusions 1 (0.0 Go) · photographies_controle 1 (0.26 Go)
+  production/publies                            +0.01
+Dernière purge (2026-12-21 05:45) : faite, 3 élément(s), 0.27 Go libérés · fusions 1 (0.0 Go) · photographies_controle 1 (0.26 Go) · tmp 1 (0.0 Go)
 ```
 
 ## Performances
@@ -110,19 +110,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                            PASSED UNIT                     ACTIVATES
-Mon 2026-12-21 05:45:00 CET    44min Sun 2026-12-20 05:45:03 CET    23h ago tenderhit-purge.timer    tenderhit-purge.service
-Mon 2026-12-21 06:30:00 CET 1h 29min Sun 2026-12-20 06:30:01 CET    22h ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2026-12-26 03:00:00 CET   4 days Sat 2026-12-19 03:00:03 CET 2 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Mon 2026-12-21 05:00:03 CET     2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                  - Mon 2026-12-21 05:00:03 CET     2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                            PASSED UNIT                     ACTIVATES
+Mon 2026-12-21 06:30:00 CET  29min Sun 2026-12-20 06:30:01 CET    23h ago tenderhit-collecte.timer tenderhit-collecte.service
+Tue 2026-12-22 05:45:00 CET    23h Mon 2026-12-21 05:45:03 CET  15min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-26 03:00:00 CET 4 days Sat 2026-12-19 03:00:03 CET 2 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Mon 2026-12-21 06:00:03 CET     1s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Mon 2026-12-21 06:00:03 CET     1s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-20 07:45:48    M37_59 : 12 opportunités · inchangé · 12 s · 2.3 Go
 2026-12-20 07:45:55    M37_63 : 9 opportunités · inchangé · 7 s · 2.4 Go
 2026-12-20 07:46:08    M37_75 : 26 opportunités · rapport et opportunités · 13 s · 2.5 Go
 2026-12-20 07:46:17    M37_77 : 9 opportunités · rapport et opportunités · 8 s · 2.4 Go
@@ -162,4 +161,5 @@ Sat 2026-12-26 03:00:00 CET   4 days Sat 2026-12-19 03:00:03 CET 2 days ago tend
 2026-12-20 07:55:03    contrats des chaînes : 60 envoyé(s), 41 retiré(s), 3837 cité(s) au total
 2026-12-20 07:55:03  OK, 814 avis collectés, 446 couples recalculés, 183 republiés en 85.0 min
 2026-12-20 08:00:13  Contrôle du 20/12 : vert — 446 couples identiques au site ; tâches à l'heure, site à jour
+2026-12-21 05:45:03  purge du disque faite : 3 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.26 Go), tmp 1 (0.0 Go)
 ```
