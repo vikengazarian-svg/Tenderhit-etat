@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 25/12/2026 à 07:54 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 25/12/2026 à 08:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
+## 🔴 **À regarder** : contrôle quotidien rouge ; pas de collecte réussie aujourd'hui
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-25 06:29:05  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-25 07:59:05  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
-| Contrôle quotidien | 2026-12-24 08:00:39  Contrôle du 24/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-24 07:55:25  1 ÉCHEC(S), 839 avis collectés, 446 couples recalculés, 143 republiés en 85.4 min |
+| Contrôle quotidien | 2026-12-25 07:58:10  Contrôle du 25/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min |
 
-**Machine maintenant** : mémoire 0.76 Go sur 7.6 · charge 0.64 · disque 40.2 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.5 Go sur 7.6 · charge 0.14 · disque 40.5 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.2 point(s) par semaine · 80 % dans **159.2 semaine(s)**
+Rythme des 14 derniers jours : +0.4 point(s) par semaine · 80 % dans **98.7 semaine(s)**
 
 ```
 Mesure du 2026-12-25 05:45 :
@@ -91,7 +91,6 @@ Aucune pour l'instant.
 ### Contrôles quotidiens (14 derniers)
 
 ```
-2026-12-10 07:50  Contrôle du 10/12 : vert — 401 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-11 07:50  Contrôle du 11/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-12 07:49  Contrôle du 12/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-13 07:50  Contrôle du 13/12 : vert — 405 couples identiques au site ; tâches à l'heure, site à jour
@@ -105,23 +104,23 @@ Aucune pour l'instant.
 2026-12-22 07:59  Contrôle du 22/12 : vert — 446 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-23 08:00  Contrôle du 23/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-23 07:55:48  2 ÉCHEC(S), 730 avis collectés, 446 couples recalculés, 139 republiés en 85.8 min ; CHUTES : C150_FR : opportunites 31 → 15
 2026-12-24 08:00  Contrôle du 24/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-24 07:55:25  1 ÉCHEC(S), 839 avis collectés, 446 couples recalculés, 143 republiés en 85.4 min
+2026-12-25 07:58  Contrôle du 25/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
 ```
 
 ## Tâches planifiées
 ```
 NEXT                        LEFT LAST                              PASSED UNIT                     ACTIVATES
-Sat 2026-12-26 03:00:00 CET  19h Sat 2026-12-19 03:00:03 CET   6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
-Sat 2026-12-26 05:45:00 CET  21h Fri 2026-12-25 05:45:03 CET  2h 8min ago tenderhit-purge.timer    tenderhit-purge.service
--                              - Fri 2026-12-25 06:30:00 CET 1h 24min ago tenderhit-collecte.timer tenderhit-collecte.service
--                              - Fri 2026-12-25 07:54:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                              - Fri 2026-12-25 07:54:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+Sat 2026-12-26 03:00:00 CET  18h Sat 2026-12-19 03:00:03 CET   6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+Sat 2026-12-26 05:45:00 CET  21h Fri 2026-12-25 05:45:03 CET 2h 15min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-26 06:30:00 CET  22h Fri 2026-12-25 06:30:00 CET 1h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                              - Fri 2026-12-25 08:00:03 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                              - Fri 2026-12-25 08:00:03 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-25 07:43:22    M37_33 : 15 opportunités · rapport et opportunités · 11 s · 2.5 Go
 2026-12-25 07:43:35    M37_59 : 10 opportunités · rapport et opportunités · 13 s · 2.4 Go
 2026-12-25 07:43:43    M37_63 : 8 opportunités · rapport et opportunités · 8 s · 2.5 Go
 2026-12-25 07:43:55    M37_75 : 15 opportunités · rapport et opportunités · 12 s · 2.5 Go
@@ -161,4 +160,5 @@ Sat 2026-12-26 05:45:00 CET  21h Fri 2026-12-25 05:45:03 CET  2h 8min ago tender
 2026-12-25 07:52:51    marché précédent : 32 appel(s) d'offres calculé(s) aujourd'hui, 6484 déjà en mémoire
 2026-12-25 07:52:54    contrats des chaînes : 4 envoyé(s), 5 retiré(s), 3945 cité(s) au total
 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
+2026-12-25 07:58:10  Contrôle du 25/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
 ```
