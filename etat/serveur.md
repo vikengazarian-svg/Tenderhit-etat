@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 25/12/2026 à 07:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 25/12/2026 à 07:54 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
 | Demandes des clients | 2026-12-25 06:29:05  connexion OK, 0 couple(s) en attente : aucun |
-| Collecte des appels d'offres | 2026-12-24 07:55:25  1 ÉCHEC(S), 839 avis collectés, 446 couples recalculés, 143 republiés en 85.4 min |
+| Collecte des appels d'offres | 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-24 08:00:39  Contrôle du 24/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-24 07:55:25  1 ÉCHEC(S), 839 avis collectés, 446 couples recalculés, 143 republiés en 85.4 min |
 
-**Machine maintenant** : mémoire 2.66 Go sur 7.6 · charge 1.79 · disque 40.0 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.76 Go sur 7.6 · charge 0.64 · disque 40.2 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.1 point(s) par semaine · 80 % dans **400.0 semaine(s)**
+Rythme des 14 derniers jours : +0.2 point(s) par semaine · 80 % dans **159.2 semaine(s)**
 
 ```
 Mesure du 2026-12-25 05:45 :
@@ -62,6 +62,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 | Quand | Avis | Couples recalculés | Republiés | Échecs | Durée |
 |---|---:|---:|---:|---:|---:|
+| 25/12 07:52 | 439 | 441 | 106 | 3 | 82.9 min |
 | 24/12 07:55 | 839 | 446 | 143 | 1 | 85.4 min |
 | 23/12 07:55 | 730 | 446 | 139 | 2 | 85.8 min |
 | 22/12 07:53 | 384 | 445 | 144 | 0 | 83.9 min |
@@ -71,7 +72,6 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 | 17/12 07:55 | 841 | 445 | 167 | 2 | 85.1 min |
 | 16/12 07:49 | 388 | 423 | 114 | 0 | 79.2 min |
 | 15/12 07:47 | 482 | 410 | 122 | 0 | 77.8 min |
-| 14/12 07:46 | 309 | 405 | 45 | 0 | 76.1 min |
 
 ### Passes DECP hebdomadaires
 
@@ -111,54 +111,54 @@ Aucune pour l'instant.
 ```
 NEXT                        LEFT LAST                              PASSED UNIT                     ACTIVATES
 Sat 2026-12-26 03:00:00 CET  19h Sat 2026-12-19 03:00:03 CET   6 days ago tenderhit-hebdo.timer    tenderhit-hebdo.service
-Sat 2026-12-26 05:45:00 CET  22h Fri 2026-12-25 05:45:03 CET 1h 14min ago tenderhit-purge.timer    tenderhit-purge.service
--                              - Fri 2026-12-25 06:30:00 CET    30min ago tenderhit-collecte.timer tenderhit-collecte.service
--                              - Fri 2026-12-25 07:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                              - Fri 2026-12-25 07:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+Sat 2026-12-26 05:45:00 CET  21h Fri 2026-12-25 05:45:03 CET  2h 8min ago tenderhit-purge.timer    tenderhit-purge.service
+-                              - Fri 2026-12-25 06:30:00 CET 1h 24min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                              - Fri 2026-12-25 07:54:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                              - Fri 2026-12-25 07:54:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C772', '38']' returned non-zero exit status 1.
- · 2.4 Go
-2026-12-25 06:54:17    C772_39 : 3 opportunités · rapport et opportunités · 6 s · 2.2 Go
-2026-12-25 06:54:23    C772_42 : 2 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-25 06:54:30    C772_58 : 1 opportunités · rapport et opportunités · 6 s · 2.4 Go
-2026-12-25 06:54:35    C772_63 : 3 opportunités · inchangé · 6 s · 2.2 Go
-2026-12-25 06:54:39    C772_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:54:45    C772_70 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
-2026-12-25 06:54:52    C772_71 : 0 opportunités · rapport et opportunités · 6 s · 2.4 Go
-2026-12-25 06:54:55    C772_73 : 2 opportunités · inchangé · 3 s · 2.1 Go
-2026-12-25 06:54:58    C772_74 : 4 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-25 06:55:05    C772_76 : 1 opportunités · inchangé · 6 s · 2.4 Go
-2026-12-25 06:55:09    C772_83 : 7 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:55:15    C772_89 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
-2026-12-25 06:55:21    C772_90 : 0 opportunités · rapport et opportunités · 6 s · 2.1 Go
-2026-12-25 06:55:25    C772_93 : 1 opportunités · inchangé · 4 s · 2.5 Go
-2026-12-25 06:57:19    C772_FR : 203 opportunités · rapport et opportunités · 114 s · 1.8 Go
-2026-12-25 06:57:24    C794_40 : 0 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-25 06:57:40    C794_FR : 114 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 15 s · 1.8 Go
-2026-12-25 06:57:44    C805_34 : 7 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:57:49    C805_94 : 1 opportunités · rapport et opportunités · 5 s · 2.5 Go
-2026-12-25 06:57:56    C923_07 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
-2026-12-25 06:58:02    C923_11 : 0 opportunités · inchangé · 6 s · 2.2 Go
-2026-12-25 06:58:09    C923_13 : 0 opportunités · inchangé · 7 s · 2.3 Go
-2026-12-25 06:58:13    C923_30 : 0 opportunités · inchangé · 4 s · 2.2 Go
-2026-12-25 06:58:17    C923_34 : 1 opportunités · inchangé · 4 s · 2.2 Go
-2026-12-25 06:58:23    C923_75 : 2 opportunités · rapport et opportunités · 6 s · 2.3 Go
-2026-12-25 06:58:27    C923_77 : 0 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:58:37    C923_78 : 1 opportunités · rapport et opportunités · 9 s · 2.4 Go
-2026-12-25 06:58:45    C923_84 : 4 opportunités · inchangé · 9 s · 2.3 Go
-2026-12-25 06:58:49    C923_91 : 0 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:58:54    C923_92 : 0 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-25 06:58:58    C923_93 : 0 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-25 06:59:02    C923_94 : 0 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-25 06:59:06    C923_95 : 0 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-25 06:59:10    M01_01 : 7 opportunités · inchangé · 4 s · 2.6 Go
-2026-12-25 06:59:29    M01_03 : 5 opportunités · rapport et opportunités · 19 s · 2.9 Go
-2026-12-25 06:59:33    M01_04 : 4 opportunités · inchangé · 4 s · 2.6 Go
-2026-12-25 06:59:52    M01_07 : 2 opportunités · rapport et opportunités · 19 s · 3.1 Go
-2026-12-25 07:00:00    M01_14 : 11 opportunités · inchangé · 8 s · 3.1 Go
+2026-12-25 07:43:22    M37_33 : 15 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-25 07:43:35    M37_59 : 10 opportunités · rapport et opportunités · 13 s · 2.4 Go
+2026-12-25 07:43:43    M37_63 : 8 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-25 07:43:55    M37_75 : 15 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-25 07:44:04    M37_77 : 5 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-25 07:44:12    M37_94 : 4 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-25 07:44:24    M39_13 : 14 opportunités · inchangé · 12 s · 2.6 Go
+2026-12-25 07:44:35    M40_05 : 0 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-25 07:44:41    M40_76 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-25 07:44:55    M44_01 : 0 opportunités · inchangé · 14 s · 2.4 Go
+2026-12-25 07:45:03    M44_69 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-25 07:45:13    P1005_14 : 1 opportunités · rapport et opportunités · 10 s · 2.7 Go
+2026-12-25 07:45:22    P1005_22 : 11 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-25 07:45:30    P1005_27 : 2 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-25 07:45:40    P1005_29 : 8 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-25 07:45:51    P1005_35 : 15 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-25 07:46:00    P1005_56 : 4 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-25 07:46:15    P1005_59 : 16 opportunités · inchangé · 15 s · 2.4 Go
+2026-12-25 07:46:25    P1005_60 : 3 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-25 07:46:49    P1005_75 : 38 opportunités · rapport et opportunités · 25 s · 2.4 Go
+2026-12-25 07:47:01    P1005_76 : 5 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-25 07:47:10    P1005_80 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-25 07:47:22    P1005_93 : 11 opportunités · inchangé · 13 s · 2.2 Go
+2026-12-25 07:48:29    P1006_01 : 0 opportunités · inchangé · 66 s · 4.8 Go
+2026-12-25 07:49:42    P1006_69 : 0 opportunités · inchangé · 73 s · 5.3 Go
+2026-12-25 07:50:55    P1007_38 : 14 opportunités · inchangé · 73 s · 5.4 Go
+2026-12-25 07:51:03    P1008_27 : 5 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-25 07:51:11    P1008_28 : 3 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-25 07:51:32    P1008_75 : 23 opportunités · rapport et opportunités · 21 s · 2.4 Go
+2026-12-25 07:51:44    P1008_77 : 19 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-25 07:51:55    P1008_78 : 10 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-25 07:52:06    P1008_91 : 21 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-25 07:52:18    P1008_92 : 11 opportunités · inchangé · 12 s · 2.4 Go
+2026-12-25 07:52:29    P1008_93 : 13 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-25 07:52:41    P1008_94 : 10 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-25 07:52:51    P1008_95 : 10 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-25 07:52:51    mémoire par couple : pic 5.4 Go sur P1007_38 · puis P1006_69 5.3 Go, P1006_01 4.8 Go, M01_77 3.3 Go, M01_FR 3.2 Go
+2026-12-25 07:52:51    marché précédent : 32 appel(s) d'offres calculé(s) aujourd'hui, 6484 déjà en mémoire
+2026-12-25 07:52:54    contrats des chaînes : 4 envoyé(s), 5 retiré(s), 3945 cité(s) au total
+2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
 ```
