@@ -1,8 +1,8 @@
 # Serveur du moteur V2
 
-Mis à jour le 26/12/2026 à 03:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 26/12/2026 à 04:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🟢 **Tout va bien**
+## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
@@ -11,11 +11,11 @@ Mis à jour le 26/12/2026 à 03:00 · publication : **EN SERVICE (publie sur le 
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-25 07:58:10  Contrôle du 25/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min |
 
-**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.01 · disque 40.5 % · échange 0.01 Go
+**Machine maintenant** : mémoire 1.42 Go sur 7.6 · charge 1.75 · disque 41.6 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : -0.1 point(s) par semaine · pas de hausse
+Rythme des 14 derniers jours : +0.3 point(s) par semaine · 80 % dans **109.7 semaine(s)**
 
 ```
 Mesure du 2026-12-25 05:45 :
@@ -109,26 +109,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                         PASSED UNIT                     ACTIVATES
-Sat 2026-12-26 03:01:00 CET      54s Sat 2026-12-26 03:00:03 CET  2s ago tenderhit-demandes.timer tenderhit-demandes.service
-Sat 2026-12-26 05:45:00 CET 2h 44min Fri 2026-12-25 05:45:03 CET 21h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2026-12-26 06:30:00 CET 3h 29min Fri 2026-12-25 06:30:00 CET 20h ago tenderhit-collecte.timer tenderhit-collecte.service
--                                  - Sat 2026-12-26 03:00:03 CET  2s ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Sat 2026-12-26 03:00:03 CET  2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                           PASSED UNIT                     ACTIVATES
+Sat 2026-12-26 05:45:00 CET 1h 44min Fri 2026-12-25 05:45:03 CET   22h ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2026-12-26 06:30:00 CET 2h 29min Fri 2026-12-25 06:30:00 CET   21h ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                  - Sat 2026-12-26 04:00:00 CET    2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                  - Sat 2026-12-26 03:00:03 CET 59min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                  - Sat 2026-12-26 04:00:00 CET    2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-25 07:43:35    M37_59 : 10 opportunités · rapport et opportunités · 13 s · 2.4 Go
-2026-12-25 07:43:43    M37_63 : 8 opportunités · rapport et opportunités · 8 s · 2.5 Go
-2026-12-25 07:43:55    M37_75 : 15 opportunités · rapport et opportunités · 12 s · 2.5 Go
-2026-12-25 07:44:04    M37_77 : 5 opportunités · rapport et opportunités · 9 s · 2.5 Go
-2026-12-25 07:44:12    M37_94 : 4 opportunités · inchangé · 8 s · 2.6 Go
-2026-12-25 07:44:24    M39_13 : 14 opportunités · inchangé · 12 s · 2.6 Go
-2026-12-25 07:44:35    M40_05 : 0 opportunités · inchangé · 11 s · 2.4 Go
-2026-12-25 07:44:41    M40_76 : 2 opportunités · inchangé · 6 s · 2.3 Go
 2026-12-25 07:44:55    M44_01 : 0 opportunités · inchangé · 14 s · 2.4 Go
 2026-12-25 07:45:03    M44_69 : 0 opportunités · inchangé · 7 s · 2.3 Go
 2026-12-25 07:45:13    P1005_14 : 1 opportunités · rapport et opportunités · 10 s · 2.7 Go
@@ -161,4 +153,12 @@ Sat 2026-12-26 06:30:00 CET 3h 29min Fri 2026-12-25 06:30:00 CET 20h ago tenderh
 2026-12-25 07:52:54    contrats des chaînes : 4 envoyé(s), 5 retiré(s), 3945 cité(s) au total
 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
 2026-12-25 07:58:10  Contrôle du 25/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-25 07:52:54  3 ÉCHEC(S), 439 avis collectés, 441 couples recalculés, 106 republiés en 82.9 min
+2026-12-26 03:18:46  tables du marché : 27 activité(s) en erreur (C451, C455, C480, C481, C482, C483, C484, C485, C486, C487, C488, C489, C500, C501, C503, C551, C552, C553, C600, C602, C604, C606, C630, C631, C635, C637, C641), nouvel essai 1/2 dans 120 s — C451 : erreur 500 ; C455 : erreur 500 ; C480 : erreur 500 ; C481 : erreur 500 ; C482 : erreur 500
+2026-12-26 03:21:27  tables du marché : 304 activité(s) envoyée(s), 26 inchangée(s), 2455127 lignes en 966 paquets ; reprises : 1
+2026-12-26 03:22:10  contrats : 1613774 contrats préparés en 43 s
+2026-12-26 03:23:11  contrats : chaînage, 500000 contrats lus (60 s)
+2026-12-26 03:23:40  contrats : chaînage, 1000000 contrats lus (90 s)
+2026-12-26 03:25:19  contrats : chaînage, 1500000 contrats lus (189 s)
+2026-12-26 03:25:55  contrats : 7701 contrats nouveaux, 72195 modifiés, 3144 disparus ; marché précédent à recalculer pour 1636 appels d'offres (1404 sans précédent chez un acheteur touché, 232 citant un contrat modifié ou disparu) ; 0 appels d'offres clos retirés de la mémoire
+2026-12-26 03:25:56  contrats : 1613774 contrats (290801 doublons fusionnés), chaînage {'aucun': 1310287, 'probable': 113758, 'sur': 189729} en 269.1 s
 ```
