@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 29/12/2026 à 17:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 29/12/2026 à 18:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : contrôle quotidien rouge ; pas de collecte réussie aujourd'hui
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-29 16:59:06  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-29 17:59:04  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.07 · disque 41.2 % · échange 0.0 Go
+**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.00 · disque 41.2 % · échange 0.0 Go
 
 ## Disque
 
@@ -86,7 +86,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 17:48 : (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -110,19 +110,17 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                         PASSED UNIT                     ACTIVATES
-Wed 2026-12-30 05:45:00 CET    12h Tue 2026-12-29 05:45:01 CET 11h ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-30 06:30:00 CET    13h Tue 2026-12-29 06:30:04 CET 10h ago tenderhit-collecte.timer tenderhit-collecte.service
+Wed 2026-12-30 05:45:00 CET    11h Tue 2026-12-29 05:45:01 CET 12h ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-30 06:30:00 CET    12h Tue 2026-12-29 06:30:04 CET 11h ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET       - tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-29 17:00:01 CET  3s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Tue 2026-12-29 17:00:01 CET  3s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Tue 2026-12-29 18:00:01 CET  3s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Tue 2026-12-29 18:00:01 CET  3s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-29 07:46:26    M37_77 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
-2026-12-29 07:46:34    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
 2026-12-29 07:46:46    M39_13 : 14 opportunités · inchangé · 12 s · 2.7 Go
 2026-12-29 07:46:59    M39_33 : 21 opportunités · rapport et opportunités · 13 s · 2.6 Go
 2026-12-29 07:47:10    M40_05 : 0 opportunités · inchangé · 11 s · 2.7 Go
@@ -161,4 +159,6 @@ Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET       - tenderhit
 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
 2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
 2026-12-29 12:00:52  Rejeu sur le serveur : vert — 3 couples identiques aux envois du matin sur 3 comparés ; 11.3 s par couple (médiane), 1 min au total
+2026-12-29 17:48:05  C921_74 : demande en attente
+2026-12-29 17:48:14    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
 ```
