@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 29/12/2026 à 06:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 29/12/2026 à 07:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🟢 **Tout va bien**
+## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-29 05:59:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-29 06:29:03  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-28 07:55:18  Contrôle du 28/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.00 · disque 40.7 % · échange 0.0 Go
+**Machine maintenant** : mémoire 1.41 Go sur 7.6 · charge 1.38 · disque 40.7 % · échange 0.0 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **65.5 semaine(s)**
+Rythme des 14 derniers jours : +0.4 point(s) par semaine · 80 % dans **98.2 semaine(s)**
 
 ```
 Mesure du 2026-12-29 05:45 :
@@ -109,44 +109,39 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                          LEFT LAST                           PASSED UNIT                     ACTIVATES
-Tue 2026-12-29 06:30:00 CET  29min Mon 2026-12-28 06:30:01 CET   23h ago tenderhit-collecte.timer tenderhit-collecte.service
-Wed 2026-12-30 05:45:00 CET    23h Tue 2026-12-29 05:45:01 CET 15min ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET         - tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-29 06:00:01 CET    2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Tue 2026-12-29 06:00:01 CET    2s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
+Tue 2026-12-29 07:01:00 CET    57s Tue 2026-12-29 07:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+Wed 2026-12-30 05:45:00 CET    22h Tue 2026-12-29 05:45:01 CET 1h 15min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET            - tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Tue 2026-12-29 06:30:04 CET    29min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                - Tue 2026-12-29 07:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-28 07:50:06    contrats des chaînes : 20 envoyé(s), 11 retiré(s), 3983 cité(s) au total
-2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min
-2026-12-28 07:55:18  Contrôle du 28/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min
-2026-12-28 07:56:04  M39_33 : demande en attente
-2026-12-28 07:56:19    publié (édition 2026-12, 17 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
-2026-12-28 07:56:19  P1009_33 : demande en attente
-2026-12-28 07:56:33    publié (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
-2026-12-28 07:56:33  P1010_33 : demande en attente
-2026-12-28 07:56:49    publié (édition 2026-12, 14 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 16 s
-2026-12-28 07:56:50  tables du marché : 0 activité(s) envoyée(s), 0 inchangée(s), 0 lignes en 0 paquets
-2026-12-28 08:50:07  C323_15 : demande en attente
-2026-12-28 08:50:14    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
-2026-12-28 08:50:14  C323_59 : demande en attente
-2026-12-28 08:50:21    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
-2026-12-28 08:50:21  C323_62 : demande en attente
-2026-12-28 08:50:30    publié (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
-2026-12-28 08:50:30  C323_69 : demande en attente
-2026-12-28 08:50:36    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 6 s
-2026-12-28 08:50:36  C921_15 : demande en attente
-2026-12-28 08:50:45    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
-2026-12-28 08:50:45  C921_59 : demande en attente
-2026-12-28 08:50:54    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 8 s
-2026-12-28 08:50:54  C921_62 : demande en attente
-2026-12-28 08:51:02    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 8 s
-2026-12-28 08:51:02  C921_69 : demande en attente
-2026-12-28 08:51:05    ÉCHEC 1/3 : CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+2026-12-29 06:55:20    C772_58 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:55:26    C772_63 : 3 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:55:30    C772_69 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:55:36    C772_70 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
+2026-12-29 06:55:43    C772_71 : 0 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:55:46    C772_73 : 2 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-29 06:55:49    C772_74 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:55:55    C772_76 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:56:01    C772_83 : 8 opportunités · rapport et opportunités · 5 s · 2.3 Go
+2026-12-29 06:56:07    C772_89 : 0 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-29 06:56:13    C772_90 : 0 opportunités · rapport et opportunités · 6 s · 2.1 Go
+2026-12-29 06:56:17    C772_93 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:58:14    C772_FR : 204 opportunités · rapport et opportunités · 117 s · 1.8 Go
+2026-12-29 06:58:20    C794_40 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:58:36    C794_FR : 127 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 16 s · 1.9 Go
+2026-12-29 06:58:41    C805_34 : 7 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:58:46    C805_94 : 2 opportunités · rapport et opportunités · 5 s · 2.5 Go
+2026-12-29 06:58:51    C921_15 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:58:57    C921_59 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:03    C921_62 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:06    C921_69 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
     B, n = extraire(zone_imposee)
            ~~~~~~~~^^^^^^^^^^^^^^
   File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
@@ -156,9 +151,14 @@ Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET         - tenderh
     raise CalledProcessError(retcode, process.args,
                              output=stdout, stderr=stderr)
 subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C921', '69']' returned non-zero exit status 1.
-
-2026-12-28 08:51:12  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 6637 lignes en 6 paquets
-2026-12-28 08:51:16  C921_69 : demande en attente
-2026-12-28 08:51:21    publié (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 6 s
-2026-12-29 05:45:01  purge du disque faite : 2 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.27 Go)
+ · 2.4 Go
+2026-12-29 06:59:12    C923_07 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-29 06:59:19    C923_11 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:25    C923_13 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:29    C923_30 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:59:33    C923_34 : 1 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:59:40    C923_75 : 4 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:59:44    C923_77 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:59:53    C923_78 : 1 opportunités · rapport et opportunités · 9 s · 2.3 Go
+2026-12-29 07:00:02    C923_84 : 4 opportunités · inchangé · 9 s · 2.3 Go
 ```
