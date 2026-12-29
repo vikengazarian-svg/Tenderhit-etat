@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 29/12/2026 à 07:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 29/12/2026 à 07:56 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
 | Demandes des clients | 2026-12-29 06:29:03  connexion OK, 0 couple(s) en attente : aucun |
-| Collecte des appels d'offres | 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min |
+| Collecte des appels d'offres | 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-28 07:55:18  Contrôle du 28/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min |
 
-**Machine maintenant** : mémoire 1.41 Go sur 7.6 · charge 1.38 · disque 40.7 % · échange 0.0 Go
+**Machine maintenant** : mémoire 0.76 Go sur 7.6 · charge 1.56 · disque 40.7 % · échange 0.0 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.4 point(s) par semaine · 80 % dans **98.2 semaine(s)**
+Rythme des 14 derniers jours : +0.3 point(s) par semaine · 80 % dans **112.3 semaine(s)**
 
 ```
 Mesure du 2026-12-29 05:45 :
@@ -62,6 +62,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 | Quand | Avis | Couples recalculés | Republiés | Échecs | Durée |
 |---|---:|---:|---:|---:|---:|
+| 29/12 07:55 | 200 | 457 | 139 | 5 | 85.7 min |
 | 28/12 07:50 | 154 | 420 | 104 | 5 | 80.1 min |
 | 27/12 07:51 | 250 | 436 | 71 | 4 | 81.9 min |
 | 26/12 07:53 | 540 | 443 | 120 | 5 | 83.7 min |
@@ -71,7 +72,6 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 | 22/12 07:53 | 384 | 445 | 144 | 0 | 83.9 min |
 | 21/12 07:53 | 424 | 446 | 111 | 1 | 83.5 min |
 | 20/12 07:55 | 814 | 446 | 183 | 0 | 85.1 min |
-| 19/12 07:55 | 1425 | 446 | 175 | 1 | 85.4 min |
 
 ### Passes DECP hebdomadaires
 
@@ -110,55 +110,55 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Tue 2026-12-29 07:01:00 CET    57s Tue 2026-12-29 07:00:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
-Wed 2026-12-30 05:45:00 CET    22h Tue 2026-12-29 05:45:01 CET 1h 15min ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-30 05:45:00 CET    21h Tue 2026-12-29 05:45:01 CET 2h 11min ago tenderhit-purge.timer    tenderhit-purge.service
 Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET            - tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-29 06:30:04 CET    29min ago tenderhit-collecte.timer tenderhit-collecte.service
--                                - Tue 2026-12-29 07:00:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Tue 2026-12-29 06:30:04 CET 1h 25min ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                - Tue 2026-12-29 07:56:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Tue 2026-12-29 07:56:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-29 06:55:20    C772_58 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
-2026-12-29 06:55:26    C772_63 : 3 opportunités · inchangé · 6 s · 2.1 Go
-2026-12-29 06:55:30    C772_69 : 2 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-29 06:55:36    C772_70 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
-2026-12-29 06:55:43    C772_71 : 0 opportunités · rapport et opportunités · 7 s · 2.4 Go
-2026-12-29 06:55:46    C772_73 : 2 opportunités · inchangé · 3 s · 2.1 Go
-2026-12-29 06:55:49    C772_74 : 3 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-29 06:55:55    C772_76 : 1 opportunités · inchangé · 6 s · 2.4 Go
-2026-12-29 06:56:01    C772_83 : 8 opportunités · rapport et opportunités · 5 s · 2.3 Go
-2026-12-29 06:56:07    C772_89 : 0 opportunités · rapport et opportunités · 6 s · 2.3 Go
-2026-12-29 06:56:13    C772_90 : 0 opportunités · rapport et opportunités · 6 s · 2.1 Go
-2026-12-29 06:56:17    C772_93 : 1 opportunités · inchangé · 4 s · 2.5 Go
-2026-12-29 06:58:14    C772_FR : 204 opportunités · rapport et opportunités · 117 s · 1.8 Go
-2026-12-29 06:58:20    C794_40 : 0 opportunités · inchangé · 6 s · 2.2 Go
-2026-12-29 06:58:36    C794_FR : 127 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 16 s · 1.9 Go
-2026-12-29 06:58:41    C805_34 : 7 opportunités · inchangé · 5 s · 2.2 Go
-2026-12-29 06:58:46    C805_94 : 2 opportunités · rapport et opportunités · 5 s · 2.5 Go
-2026-12-29 06:58:51    C921_15 : 0 opportunités · inchangé · 5 s · 2.2 Go
-2026-12-29 06:58:57    C921_59 : 0 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-29 06:59:03    C921_62 : 0 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-29 06:59:06    C921_69 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
-    B, n = extraire(zone_imposee)
-           ~~~~~~~~^^^^^^^^^^^^^^
-  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
-    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
-    raise CalledProcessError(retcode, process.args,
-                             output=stdout, stderr=stderr)
-subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C921', '69']' returned non-zero exit status 1.
- · 2.4 Go
-2026-12-29 06:59:12    C923_07 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
-2026-12-29 06:59:19    C923_11 : 0 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-29 06:59:25    C923_13 : 0 opportunités · inchangé · 6 s · 2.3 Go
-2026-12-29 06:59:29    C923_30 : 0 opportunités · inchangé · 4 s · 2.4 Go
-2026-12-29 06:59:33    C923_34 : 1 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-29 06:59:40    C923_75 : 4 opportunités · rapport et opportunités · 7 s · 2.4 Go
-2026-12-29 06:59:44    C923_77 : 0 opportunités · inchangé · 4 s · 2.3 Go
-2026-12-29 06:59:53    C923_78 : 1 opportunités · rapport et opportunités · 9 s · 2.3 Go
-2026-12-29 07:00:02    C923_84 : 4 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-29 07:46:04    M37_63 : 9 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:46:17    M37_75 : 24 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:46:26    M37_77 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-29 07:46:34    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:46:46    M39_13 : 14 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-29 07:46:59    M39_33 : 21 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:47:10    M40_05 : 0 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:47:17    M40_76 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:47:30    M44_01 : 0 opportunités · inchangé · 13 s · 2.5 Go
+2026-12-29 07:47:37    M44_69 : 0 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:47:48    P1005_14 : 2 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-29 07:47:57    P1005_22 : 11 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-29 07:48:06    P1005_27 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:16    P1005_29 : 9 opportunités · rapport et opportunités · 10 s · 2.9 Go
+2026-12-29 07:48:27    P1005_35 : 15 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:48:36    P1005_56 : 4 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:51    P1005_59 : 17 opportunités · opportunités · 16 s · 2.3 Go
+2026-12-29 07:49:01    P1005_60 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:49:26    P1005_75 : 42 opportunités · rapport et opportunités · 25 s · 2.4 Go
+2026-12-29 07:49:37    P1005_76 : 5 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-29 07:49:46    P1005_80 : 2 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:49:59    P1005_93 : 11 opportunités · inchangé · 13 s · 2.3 Go
+2026-12-29 07:51:04    P1006_01 : 0 opportunités · inchangé · 65 s · 4.8 Go
+2026-12-29 07:52:15    P1006_69 : 0 opportunités · inchangé · 71 s · 5.2 Go
+2026-12-29 07:53:28    P1007_38 : 16 opportunités · opportunités · 73 s · 5.0 Go
+2026-12-29 07:53:36    P1008_27 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:53:57    P1008_75 : 27 opportunités · rapport et opportunités · 21 s · 2.3 Go
+2026-12-29 07:54:09    P1008_77 : 21 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-29 07:54:20    P1008_78 : 10 opportunités · inchangé · 11 s · 2.2 Go
+2026-12-29 07:54:31    P1008_91 : 22 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-29 07:54:43    P1008_92 : 11 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-29 07:54:55    P1008_93 : 14 opportunités · opportunités · 12 s · 2.2 Go
+2026-12-29 07:55:07    P1008_94 : 11 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-29 07:55:18    P1008_95 : 9 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:55:31    P1009_33 : 5 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    P1010_33 : 17 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    mémoire par couple : pic 5.2 Go sur P1006_69 · puis P1007_38 5.0 Go, P1006_01 4.8 Go, M01_83 3.2 Go, M01_FR 3.2 Go
+2026-12-29 07:55:46    marché précédent : 80 appel(s) d'offres calculé(s) aujourd'hui, 6319 déjà en mémoire
+2026-12-29 07:55:49    contrats des chaînes : 56 envoyé(s), 10 retiré(s), 4029 cité(s) au total
+2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
 ```
