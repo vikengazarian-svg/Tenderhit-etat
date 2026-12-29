@@ -1,2 +1,2003 @@
 # journal 5000
-En cours depuis 29/12 09:42
+Lancée le 29/12/2026 09:42, finie le 29/12/2026 09:42, code 0
+
+2026-12-26 06:34:44    C373_30 : 1 opportunités · inchangé · 8 s · 2.0 Go
+2026-12-26 06:34:53    C373_34 : 1 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-26 06:34:57    C373_75 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-26 06:35:03    C373_77 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:35:09    C373_78 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:35:14    C373_84 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:35:20    C373_91 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:35:27    C373_92 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:35:32    C373_93 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:35:38    C373_94 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:35:44    C373_95 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:35:46    C392_01 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-26 06:35:51    C392_69 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:35:54    C451_01 : 2 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-26 06:35:57    C451_03 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-26 06:35:59    C451_07 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-26 06:36:03    C451_15 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:36:08    C451_21 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:36:13    C451_25 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:36:18    C451_26 : 1 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-26 06:36:25    C451_38 : 3 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:36:29    C451_39 : 1 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:36:34    C451_42 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:36:39    C451_58 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-26 06:36:43    C451_63 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:36:49    C451_69 : 11 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:36:54    C451_70 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:36:59    C451_71 : 0 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-26 06:37:05    C451_73 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:37:12    C451_74 : 5 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:37:16    C451_89 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:37:27    C451_90 : 1 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-26 06:38:41    C451_FR : 164 opportunités · rapport et opportunités · 74 s · 2.0 Go
+2026-12-26 06:38:44    C481_95 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C481', '95']' returned non-zero exit status 1.
+ · 2.3 Go
+2026-12-26 06:38:50    C484_95 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:39:04    C642_FR : 16 opportunités · rapport et opportunités · 14 s · 1.8 Go
+2026-12-26 06:39:08    C710_14 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:39:12    C710_22 : 4 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:39:19    C710_27 : 1 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-26 06:39:24    C710_29 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:39:29    C710_35 : 10 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:39:33    C710_56 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:39:39    C710_59 : 9 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:39:43    C710_60 : 2 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-26 06:39:49    C710_75 : 4 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:39:53    C710_76 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:39:57    C710_80 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:40:02    C710_93 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:40:04    C712_04 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-26 06:40:07    C712_05 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-26 06:40:10    C712_06 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-26 06:40:17    C712_13 : 8 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:40:22    C712_14 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:40:26    C712_22 : 3 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:40:31    C712_27 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:40:35    C712_29 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:40:42    C712_33 : 10 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:40:47    C712_35 : 3 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:40:52    C712_56 : 2 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:41:00    C712_59 : 7 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:41:04    C712_60 : 2 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:41:11    C712_69 : 1 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-26 06:41:17    C712_74 : 6 opportunités · opportunités · 6 s · 2.3 Go
+2026-12-26 06:41:26    C712_75 : 8 opportunités · inchangé · 9 s · 2.2 Go
+2026-12-26 06:41:31    C712_76 : 4 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:41:36    C712_80 : 3 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:41:41    C712_83 : 6 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:41:46    C712_84 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:41:52    C712_93 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:41:54    C713_04 : 0 opportunités · inchangé · 2 s · 1.7 Go
+2026-12-26 06:41:57    C713_05 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-26 06:42:01    C713_06 : 0 opportunités · inchangé · 4 s · 1.7 Go
+2026-12-26 06:42:12    C713_13 : 18 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-26 06:42:16    C713_16 : 1 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:42:21    C713_17 : 5 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:42:26    C713_25 : 2 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:42:32    C713_30 : 5 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-26 06:42:40    C713_33 : 17 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-26 06:42:49    C713_69 : 18 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-26 06:42:56    C713_74 : 11 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:43:12    C713_75 : 26 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-26 06:43:18    C713_83 : 17 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-26 06:43:23    C713_84 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:43:28    C713_87 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:46:07    C713_FR : 543 opportunités · rapport et opportunités · 9 identifiants DECP raccourcis · 159 s · 2.0 Go
+2026-12-26 06:46:13    C714_16 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:46:18    C714_17 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:46:24    C714_25 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:46:28    C714_33 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:46:34    C714_87 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:46:38    C715_04 : 0 opportunités · inchangé · 4 s · 1.9 Go
+2026-12-26 06:46:42    C715_05 : 0 opportunités · inchangé · 4 s · 1.8 Go
+2026-12-26 06:46:47    C715_06 : 0 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-26 06:46:53    C715_13 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:46:59    C715_33 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:47:03    C715_69 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:47:10    C715_74 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-26 06:47:14    C715_75 : 3 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:47:20    C715_83 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:47:26    C715_84 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:47:41    C720_95 : 0 opportunités · inchangé · 15 s · 2.4 Go
+2026-12-26 06:47:44    C722_40 : 6 opportunités · inchangé · 3 s · 2.3 Go
+2026-12-26 06:47:49    C722_76 : 31 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:47:53    C722_95 : 8 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:48:01    C728_69 : 2 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-26 06:48:10    C728_75 : 2 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-26 06:48:15    C740_04 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-26 06:48:21    C740_05 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-26 06:48:26    C740_06 : 0 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-26 06:48:33    C740_13 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:48:39    C740_14 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:48:45    C740_22 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-26 06:48:51    C740_27 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:48:57    C740_29 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-26 06:49:03    C740_35 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-26 06:49:09    C740_56 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-26 06:49:16    C740_59 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:49:22    C740_60 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-26 06:49:28    C740_75 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-26 06:49:34    C740_76 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:49:40    C740_80 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-26 06:49:47    C740_83 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-26 06:49:53    C740_84 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:49:59    C740_93 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-26 06:50:06    C741_14 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-26 06:50:12    C741_22 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-26 06:50:19    C741_27 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-26 06:50:26    C741_29 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-26 06:50:33    C741_35 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-26 06:50:40    C741_56 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-26 06:50:47    C741_59 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:50:54    C741_60 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-26 06:51:01    C741_75 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:51:08    C741_76 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-26 06:51:15    C741_80 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-26 06:51:22    C741_93 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:51:27    C742_14 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:51:32    C742_22 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:51:36    C742_27 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:51:41    C742_29 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:51:46    C742_35 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:51:51    C742_56 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:52:01    C742_59 : 0 opportunités · inchangé · 10 s · 2.3 Go
+2026-12-26 06:52:10    C742_60 : 0 opportunités · inchangé · 9 s · 2.2 Go
+2026-12-26 06:52:15    C742_75 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:52:21    C742_76 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-26 06:52:30    C742_80 : 0 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-26 06:52:35    C742_93 : 0 opportunités · inchangé · 5 s · 2.1 Go
+2026-12-26 06:52:41    C747_02 : 23 opportunités · inchangé · 6 s · 1.8 Go
+2026-12-26 06:52:49    C747_59 : 23 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-26 06:52:56    C747_60 : 23 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:53:04    C747_62 : 23 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-26 06:53:11    C747_80 : 23 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-26 06:53:16    C772_01 : 2 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-26 06:53:21    C772_03 : 0 opportunités · inchangé · 5 s · 2.1 Go
+2026-12-26 06:53:26    C772_07 : 2 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-26 06:53:32    C772_14 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:53:38    C772_15 : 0 opportunités · inchangé · 5 s · 2.0 Go
+2026-12-26 06:53:44    C772_21 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:53:49    C772_25 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:53:55    C772_26 : 2 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:53:58    C772_38 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: could not allocate block of size 4.0 KiB (1.7 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C772', '38']' returned non-zero exit status 1.
+ · 2.4 Go
+2026-12-26 06:54:03    C772_39 : 3 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:54:09    C772_42 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:54:15    C772_58 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:54:21    C772_63 : 3 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:54:24    C772_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:54:30    C772_70 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:54:35    C772_71 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:54:39    C772_73 : 2 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-26 06:54:42    C772_74 : 4 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-26 06:54:48    C772_76 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-26 06:54:52    C772_83 : 7 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:54:58    C772_89 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:55:03    C772_90 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-26 06:55:07    C772_93 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-26 06:57:00    C772_FR : 202 opportunités · inchangé · 114 s · 1.8 Go
+2026-12-26 06:57:06    C794_40 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:57:22    C794_FR : 116 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 16 s · 1.8 Go
+2026-12-26 06:57:26    C805_34 : 7 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:57:31    C805_94 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 06:57:36    C923_07 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-26 06:57:43    C923_11 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-26 06:57:49    C923_13 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:57:52    C923_30 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:57:57    C923_34 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:58:02    C923_75 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-26 06:58:06    C923_77 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-26 06:58:15    C923_78 : 1 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-26 06:58:24    C923_84 : 4 opportunités · inchangé · 9 s · 2.2 Go
+2026-12-26 06:58:28    C923_91 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-26 06:58:32    C923_92 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-26 06:58:36    C923_93 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-26 06:58:40    C923_94 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-26 06:58:44    C923_95 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-26 06:58:48    M01_01 : 7 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-26 06:59:08    M01_03 : 5 opportunités · rapport et opportunités · 19 s · 3.0 Go
+2026-12-26 06:59:11    M01_04 : 4 opportunités · inchangé · 4 s · 2.7 Go
+2026-12-26 06:59:29    M01_07 : 2 opportunités · inchangé · 18 s · 3.1 Go
+2026-12-26 06:59:37    M01_14 : 11 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-26 06:59:57    M01_15 : 0 opportunités · inchangé · 20 s · 3.0 Go
+2026-12-26 07:00:16    M01_16 : 4 opportunités · inchangé · 19 s · 3.0 Go
+2026-12-26 07:00:23    M01_17 : 11 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-26 07:00:30    M01_21 : 17 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-26 07:00:48    M01_24 : 1 opportunités · inchangé · 18 s · 3.0 Go
+2026-12-26 07:00:54    M01_25 : 7 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-26 07:01:01    M01_26 : 12 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-26 07:01:08    M01_27 : 4 opportunités · inchangé · 7 s · 3.1 Go
+2026-12-26 07:01:20    M01_31 : 18 opportunités · inchangé · 12 s · 3.1 Go
+2026-12-26 07:01:28    M01_35 : 31 opportunités · inchangé · 8 s · 3.2 Go
+2026-12-26 07:01:37    M01_38 : 19 opportunités · inchangé · 9 s · 3.2 Go
+2026-12-26 07:01:54    M01_39 : 7 opportunités · rapport et opportunités · 17 s · 3.1 Go
+2026-12-26 07:02:02    M01_42 : 11 opportunités · inchangé · 8 s · 2.9 Go
+2026-12-26 07:02:08    M01_58 : 6 opportunités · inchangé · 6 s · 2.9 Go
+2026-12-26 07:02:15    M01_59 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: could not allocate block of size 4.0 KiB (1.7 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M01', '59']' returned non-zero exit status 1.
+ · 3.0 Go
+2026-12-26 07:02:22    M01_63 : 6 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-26 07:02:32    M01_69 : 44 opportunités · inchangé · 10 s · 3.3 Go
+2026-12-26 07:02:49    M01_70 : 2 opportunités · rapport et opportunités · 17 s · 3.1 Go
+2026-12-26 07:02:56    M01_71 : 7 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-26 07:03:04    M01_73 : 16 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-26 07:03:12    M01_74 : 20 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-26 07:03:29    M01_75 : 66 opportunités · inchangé · 17 s · 2.8 Go
+2026-12-26 07:03:38    M01_76 : 14 opportunités · inchangé · 9 s · 3.0 Go
+2026-12-26 07:03:49    M01_77 : 26 opportunités · inchangé · 11 s · 3.2 Go
+2026-12-26 07:03:55    M01_83 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M01', '83']' returned non-zero exit status 1.
+ · 3.0 Go
+2026-12-26 07:04:01    M01_89 : 3 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-26 07:04:19    M01_90 : 2 opportunités · rapport et opportunités · 18 s · 3.1 Go
+2026-12-26 07:04:30    M01_92 : 21 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-26 07:04:41    M01_93 : 30 opportunités · inchangé · 11 s · 2.9 Go
+2026-12-26 07:04:50    M01_94 : 18 opportunités · inchangé · 9 s · 3.2 Go
+2026-12-26 07:06:29    M01_FR : 1202 opportunités · rapport et opportunités · 99 s · 3.1 Go
+2026-12-26 07:06:38    M02_02 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-26 07:07:04    M02_27 : 192 opportunités · rapport et opportunités · 26 s · 2.7 Go
+2026-12-26 07:07:14    M02_28 : 0 opportunités · inchangé · 10 s · 2.8 Go
+2026-12-26 07:07:27    M02_59 : 9 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-26 07:07:38    M02_60 : 2 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-26 07:07:50    M02_62 : 3 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-26 07:07:54    M02_75 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 32.0 MiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M02', '75']' returned non-zero exit status 1.
+ · 2.7 Go
+2026-12-26 07:08:08    M02_77 : 6 opportunités · rapport et opportunités · 14 s · 2.8 Go
+2026-12-26 07:08:22    M02_78 : 3 opportunités · rapport et opportunités · 14 s · 2.9 Go
+2026-12-26 07:08:33    M02_80 : 0 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-26 07:08:47    M02_91 : 8 opportunités · rapport et opportunités · 14 s · 2.9 Go
+2026-12-26 07:09:02    M02_92 : 3 opportunités · rapport et opportunités · 15 s · 3.0 Go
+2026-12-26 07:09:16    M02_93 : 6 opportunités · rapport et opportunités · 14 s · 2.9 Go
+2026-12-26 07:09:30    M02_94 : 5 opportunités · rapport et opportunités · 14 s · 3.0 Go
+2026-12-26 07:09:44    M02_95 : 4 opportunités · rapport et opportunités · 14 s · 2.8 Go
+2026-12-26 07:09:52    M03_76 : 4 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-26 07:10:02    M04_62 : 8 opportunités · inchangé · 10 s · 2.3 Go
+2026-12-26 07:10:11    M04_76 : 5 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-26 07:10:16    M06_34 : 7 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-26 07:10:23    M07_59 : 25 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-26 07:10:29    M07_76 : 6 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-26 07:10:33    M08_76 : 9 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 07:10:42    M08_81 : 0 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-26 07:10:51    M09_02 : 1 opportunités · inchangé · 9 s · 2.9 Go
+2026-12-26 07:10:57    M09_59 : 23 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-26 07:11:09    M09_60 : 3 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-26 07:11:14    M09_62 : 9 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-26 07:11:26    M09_80 : 2 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-26 07:11:28    M12_01 : 8 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-26 07:11:39    M12_02 : 2 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-26 07:11:51    M12_03 : 4 opportunités · rapport et opportunités · 12 s · 2.7 Go
+2026-12-26 07:12:03    M12_07 : 1 opportunités · rapport et opportunités · 12 s · 2.7 Go
+2026-12-26 07:12:16    M12_15 : 0 opportunités · rapport et opportunités · 13 s · 2.7 Go
+2026-12-26 07:12:21    M12_26 : 5 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-26 07:12:26    M12_38 : 13 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-26 07:12:31    M12_42 : 4 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-26 07:12:38    M12_59 : 58 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-26 07:12:43    M12_60 : 13 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-26 07:12:49    M12_62 : 18 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-26 07:12:53    M12_63 : 6 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-26 07:13:00    M12_69 : 35 opportunités · rapport et opportunités · 7 s · 2.6 Go
+2026-12-26 07:13:05    M12_73 : 6 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-26 07:13:10    M12_74 : 14 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-26 07:13:15    M12_80 : 3 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-26 07:13:21    M12_83 : 13 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-26 07:13:27    M12_93 : 26 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-26 07:13:31    M14_38 : 32 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-26 07:13:41    M17_94 : 1 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-26 07:13:48    M21_69 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-26 07:13:53    M21_85 : 8 opportunités · inchangé · 5 s · 2.8 Go
+2026-12-26 07:13:56    M22_01 : 1 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-26 07:14:09    M22_05 : 0 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-26 07:14:26    M22_07 : 0 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-26 07:14:38    M22_08 : 1 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-26 07:14:53    M22_10 : 0 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-26 07:15:09    M22_11 : 0 opportunités · inchangé · 16 s · 2.8 Go
+2026-12-26 07:15:23    M22_14 : 1 opportunités · inchangé · 14 s · 2.6 Go
+2026-12-26 07:15:40    M22_16 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-26 07:15:57    M22_17 : 0 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-26 07:16:11    M22_21 : 2 opportunités · rapport et opportunités · 15 s · 2.8 Go
+2026-12-26 07:16:27    M22_24 : 1 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-26 07:16:48    M22_26 : 0 opportunités · rapport et opportunités · 20 s · 2.8 Go
+2026-12-26 07:17:02    M22_27 : 1 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-26 07:17:16    M22_35 : 0 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-26 07:17:29    M22_37 : 0 opportunités · inchangé · 13 s · 2.6 Go
+2026-12-26 07:17:36    M22_38 : 6 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:17:42    M22_42 : 2 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-26 07:17:57    M22_50 : 0 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-26 07:18:12    M22_51 : 1 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-26 07:18:27    M22_52 : 0 opportunités · inchangé · 15 s · 2.8 Go
+2026-12-26 07:18:43    M22_54 : 1 opportunités · inchangé · 16 s · 2.8 Go
+2026-12-26 07:18:58    M22_55 : 0 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-26 07:19:14    M22_57 : 1 opportunités · inchangé · 16 s · 2.6 Go
+2026-12-26 07:19:28    M22_60 : 0 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-26 07:19:42    M22_61 : 1 opportunités · inchangé · 14 s · 2.6 Go
+2026-12-26 07:19:49    M22_67 : 3 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:19:56    M22_68 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:20:05    M22_69 : 7 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-26 07:20:20    M22_71 : 3 opportunités · rapport et opportunités · 15 s · 2.8 Go
+2026-12-26 07:20:28    M22_74 : 2 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-26 07:20:37    M22_75 : 15 opportunités · inchangé · 10 s · 2.8 Go
+2026-12-26 07:20:53    M22_76 : 3 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-26 07:21:15    M22_78 : 5 opportunités · inchangé · 22 s · 2.6 Go
+2026-12-26 07:21:29    M22_80 : 1 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-26 07:21:37    M22_83 : 3 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-26 07:21:53    M22_87 : 2 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-26 07:22:09    M22_88 : 0 opportunités · inchangé · 16 s · 2.7 Go
+2026-12-26 07:22:16    M22_91 : 2 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-26 07:22:23    M22_92 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:22:31    M22_93 : 5 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:22:37    M22_94 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-26 07:23:00    M22_95 : 11 opportunités · inchangé · 22 s · 2.6 Go
+2026-12-26 07:26:14    M22_FR : 176 opportunités · rapport et opportunités · 194 s · 2.6 Go
+2026-12-26 07:26:21    M23_21 : 4 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-26 07:26:28    M23_27 : 1 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-26 07:26:37    M23_35 : 6 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-26 07:26:46    M23_44 : 5 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-26 07:26:55    M23_76 : 5 opportunités · inchangé · 9 s · 2.9 Go
+2026-12-26 07:26:58    M24_01 : 4 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-26 07:27:07    M24_33 : 13 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-26 07:27:17    M24_69 : 11 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-26 07:27:25    M24_76 : 7 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-26 07:31:14    M24_FR : 281 opportunités · rapport et opportunités · 229 s · 2.7 Go
+2026-12-26 07:31:18    M25_06 : 0 opportunités · opportunités · 4 s · 1.8 Go
+2026-12-26 07:31:25    M25_27 : 2 opportunités · opportunités · 7 s · 2.4 Go
+2026-12-26 07:31:31    M25_37 : 1 opportunités · opportunités · 7 s · 2.4 Go
+2026-12-26 07:31:40    M25_76 : 7 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-26 07:31:49    M28_34 : 5 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-26 07:31:56    M28_37 : 2 opportunités · opportunités · 7 s · 2.5 Go
+2026-12-26 07:32:04    M28_50 : 2 opportunités · opportunités · 8 s · 2.4 Go
+2026-12-26 07:32:14    M28_59 : 10 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-26 07:32:22    M28_62 : 7 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-26 07:32:29    M28_971 : 3 opportunités · opportunités · 7 s · 2.5 Go
+2026-12-26 07:32:43    M29_01 : 0 opportunités · rapport et opportunités · 14 s · 2.4 Go
+2026-12-26 07:32:58    M29_03 : 0 opportunités · rapport et opportunités · 14 s · 2.4 Go
+2026-12-26 07:33:12    M29_07 : 0 opportunités · rapport et opportunités · 14 s · 2.4 Go
+2026-12-26 07:33:28    M29_15 : 0 opportunités · rapport et opportunités · 16 s · 2.3 Go
+2026-12-26 07:33:44    M29_26 : 0 opportunités · rapport et opportunités · 17 s · 2.5 Go
+2026-12-26 07:34:02    M29_38 : 0 opportunités · rapport et opportunités · 18 s · 2.5 Go
+2026-12-26 07:34:19    M29_42 : 0 opportunités · rapport et opportunités · 17 s · 2.4 Go
+2026-12-26 07:34:36    M29_63 : 0 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-26 07:34:43    M29_69 : 1 opportunités · opportunités · 7 s · 2.4 Go
+2026-12-26 07:35:00    M29_73 : 0 opportunités · rapport et opportunités · 17 s · 2.4 Go
+2026-12-26 07:35:18    M29_74 : 0 opportunités · rapport et opportunités · 18 s · 2.5 Go
+2026-12-26 07:35:32    M29_83 : 0 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-26 07:35:52    M29_93 : 2 opportunités · opportunités · 20 s · 2.4 Go
+2026-12-26 07:36:03    M30_13 : 3 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-26 07:36:13    M30_33 : 15 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-26 07:36:24    M30_44 : 9 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-26 07:36:35    M30_69 : 13 opportunités · rapport et opportunités · 11 s · 2.7 Go
+2026-12-26 07:36:47    M30_75 : 22 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-26 07:36:55    M30_77 : 3 opportunités · opportunités · 8 s · 2.6 Go
+2026-12-26 07:37:03    M30_85 : 11 opportunités · opportunités · 8 s · 2.5 Go
+2026-12-26 07:37:11    M30_94 : 5 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-26 07:37:23    M31_13 : 10 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-26 07:37:27    M33_01 : 5 opportunités · rapport et opportunités · 4 s · 1.9 Go
+2026-12-26 07:37:35    M33_14 : 2 opportunités · opportunités · 8 s · 2.5 Go
+2026-12-26 07:37:42    M33_27 : 1 opportunités · opportunités · 7 s · 2.6 Go
+2026-12-26 07:37:52    M33_38 : 10 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-26 07:38:00    M33_42 : 4 opportunités · opportunités · 8 s · 2.5 Go
+2026-12-26 07:38:08    M33_50 : 2 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-26 07:38:14    M33_61 : 0 opportunités · opportunités · 6 s · 2.5 Go
+2026-12-26 07:38:26    M33_69 : 14 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-26 07:38:34    M33_71 : 3 opportunités · opportunités · 8 s · 2.6 Go
+2026-12-26 07:38:43    M33_76 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-26 07:38:51    M33_85 : 9 opportunités · opportunités · 8 s · 2.6 Go
+2026-12-26 07:43:10    M33_FR : 424 opportunités · rapport et opportunités · 258 s · 2.9 Go
+2026-12-26 07:43:22    M34_33 : 25 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-26 07:43:34    M37_13 : 12 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-26 07:43:41    M37_17 : 11 opportunités · opportunités · 7 s · 2.4 Go
+2026-12-26 07:43:52    M37_33 : 15 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-26 07:44:07    M37_59 : 10 opportunités · rapport et opportunités · 15 s · 2.5 Go
+2026-12-26 07:44:15    M37_63 : 8 opportunités · rapport et opportunités · 8 s · 2.4 Go
+2026-12-26 07:44:29    M37_75 : 14 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-26 07:44:38    M37_77 : 5 opportunités · opportunités · 9 s · 2.5 Go
+2026-12-26 07:44:46    M37_94 : 2 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-26 07:45:01    M39_13 : 14 opportunités · rapport et opportunités · 15 s · 2.9 Go
+2026-12-26 07:45:14    M40_05 : 0 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-26 07:45:21    M40_76 : 2 opportunités · rapport et opportunités · 8 s · 2.4 Go
+2026-12-26 07:45:36    M44_01 : 0 opportunités · rapport et opportunités · 15 s · 2.4 Go
+2026-12-26 07:45:44    M44_69 : 0 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-26 07:45:54    P1005_14 : 1 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-26 07:46:04    P1005_22 : 11 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-26 07:46:13    P1005_27 : 2 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-26 07:46:22    P1005_29 : 8 opportunités · opportunités · 10 s · 2.6 Go
+2026-12-26 07:46:34    P1005_35 : 15 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-26 07:46:45    P1005_56 : 4 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-26 07:47:03    P1005_59 : 17 opportunités · rapport et opportunités · 18 s · 2.4 Go
+2026-12-26 07:47:13    P1005_60 : 3 opportunités · rapport et opportunités · 10 s · 2.7 Go
+2026-12-26 07:47:38    P1005_75 : 38 opportunités · rapport et opportunités · 25 s · 2.2 Go
+2026-12-26 07:47:50    P1005_76 : 5 opportunités · rapport et opportunités · 3 identifiants DECP raccourcis · 12 s · 2.6 Go
+2026-12-26 07:48:00    P1005_80 : 3 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-26 07:48:14    P1005_93 : 11 opportunités · rapport et opportunités · 14 s · 2.3 Go
+2026-12-26 07:49:18    P1006_01 : 0 opportunités · inchangé · 64 s · 5.0 Go
+2026-12-26 07:50:28    P1006_69 : 0 opportunités · inchangé · 70 s · 4.9 Go
+2026-12-26 07:51:40    P1007_38 : 14 opportunités · rapport et opportunités · 72 s · 4.8 Go
+2026-12-26 07:51:48    P1008_27 : 5 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-26 07:51:56    P1008_28 : 3 opportunités · opportunités · 8 s · 2.6 Go
+2026-12-26 07:52:18    P1008_75 : 23 opportunités · rapport et opportunités · 22 s · 2.3 Go
+2026-12-26 07:52:30    P1008_77 : 19 opportunités · rapport et opportunités · 12 s · 2.3 Go
+2026-12-26 07:52:41    P1008_78 : 10 opportunités · opportunités · 11 s · 2.3 Go
+2026-12-26 07:52:52    P1008_91 : 21 opportunités · opportunités · 11 s · 2.3 Go
+2026-12-26 07:53:05    P1008_92 : 11 opportunités · opportunités · 13 s · 2.2 Go
+2026-12-26 07:53:18    P1008_93 : 14 opportunités · rapport et opportunités · 12 s · 2.2 Go
+2026-12-26 07:53:30    P1008_94 : 10 opportunités · opportunités · 12 s · 2.4 Go
+2026-12-26 07:53:42    P1008_95 : 10 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-26 07:53:42    mémoire par couple : pic 5.0 Go sur P1006_01 · puis P1006_69 4.9 Go, P1007_38 4.8 Go, M01_69 3.3 Go, M01_94 3.2 Go
+2026-12-26 07:53:42    marché précédent : 1331 appel(s) d'offres calculé(s) aujourd'hui, 4880 déjà en mémoire
+2026-12-26 07:53:45    contrats des chaînes : 209 envoyé(s), 37 retiré(s), 3953 cité(s) au total
+2026-12-26 07:53:45  5 ÉCHEC(S), 540 avis collectés, 443 couples recalculés, 120 republiés en 83.7 min
+2026-12-26 07:58:56  Contrôle du 26/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-26 07:53:45  5 ÉCHEC(S), 540 avis collectés, 443 couples recalculés, 120 republiés en 83.7 min
+2026-12-27 05:45:01  purge du disque faite : 2 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.27 Go)
+2026-12-27 06:30:03  collecte des avis parus depuis le 25/12/2026 (complète)
+2026-12-27 06:30:09    250 avis téléchargés → boamp_2026-12-27_0630_v2.parquet
+2026-12-27 06:30:28    collecte et avis ouverts : {"stats": {"jour": "2026-12-26", "ao_publies": 99, "stock_ouverts": 6361, "lots_lus": {"avis_avec_lots": 2578, "avis_lots_lus": 2578}, "duree_s": 3.7}, "derniere_parution": "2026-12-26", "chiffres": {"ao_ouverts": 6361, "ao_30_jours": 6125}, "formats": {"formats": {"divers": 3, "dsp": 32, "eforms": 3725, "fnsimple": 2256, "mapa": 337}, "avis": 6353, "avis_lots_lus": 4592, "lots_annonces_non_lus": 0, "anomalies": []}, "avis_ouverts": 5991}
+2026-12-27 06:30:40    lecture des avis : {"avis_ouverts": 7005, "lus": 132, "repris": 6873, "sans_ligne": 41, "lignes": 19748, "a_envoyer": 374, "a_retirer": 8, "disparues": 0, "envoi": "envoyé", "duree_s": 12.3}
+2026-12-27 06:31:06    autres sources : Atexo : 27/28 lues, 1 950 consultations, 0 nouvelles, 1 échec(s) (place : HTTPError : 503 Server Error: Service Unavailable for url: h), alertes : hopitaux : 1 avis, sous le seuil de 2 · 571 avis gardés
+2026-12-27 06:31:30    observatoire : {"avis_ouverts": 6570, "sans_activite": 1265, "republies_regroupes": 362, "a_envoyer": 91, "a_retirer": 22, "disparues": 19, "compteurs": {"ao_ouverts": 6570, "avis_ouverts": 7227, "lots_ouverts": 17926}, "autres_sources": 571, "fusion": "2026-12-27", "duree_tri_autres_s": 2.6, "autres_sans_activite": 104, "redirections": 18, "alertes_sources": ["place : lecture en échec ce matin, ses avis restent en ligne"], "envoi": "envoyé", "paquets": 1, "donnees_personnelles_retirees": 0, "duree_s": 23.2}
+2026-12-27 06:31:30    436 couple(s) à recalculer : C093_69, C093_75, C150_FR, C153_FR, C158_92, C158_FR, C184_69, C184_85, C281_21, C323_07, C323_11, C323_13, C323_30, C323_34, C323_75, C323_77, C323_78, C323_84, C323_91, C323_92, C323_93, C323_94, C323_95, C373_07, C373_11, C373_13, C373_30, C373_34, C373_75, C373_77, C373_78, C373_84, C373_91, C373_92, C373_93, C373_94, C373_95, C392_01, C392_69, C451_01 …
+2026-12-27 06:31:34    C093_69 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:31:39    C093_75 : 1 opportunités · inchangé · 4 s · 2.0 Go
+2026-12-27 06:31:47    C150_FR : 14 opportunités · inchangé · 9 s · 1.7 Go
+2026-12-27 06:31:54    C153_FR : 40 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-27 06:31:58    C158_92 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:32:39    C158_FR : 323 opportunités · rapport et opportunités · 41 s · 1.7 Go
+2026-12-27 06:32:45    C184_69 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:32:55    C184_85 : 16 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-27 06:33:02    C281_21 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-27 06:33:07    C323_07 : 1 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-27 06:33:10    C323_11 : 1 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-27 06:33:14    C323_13 : 11 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:33:18    C323_30 : 1 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:33:22    C323_34 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:33:29    C323_75 : 27 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:33:33    C323_77 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:33:43    C323_78 : 1 opportunités · inchangé · 10 s · 2.2 Go
+2026-12-27 06:33:45    C323_84 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C323', '84']' returned non-zero exit status 1.
+ · 2.1 Go
+2026-12-27 06:33:49    C323_91 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:33:53    C323_92 : 8 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:33:57    C323_93 : 5 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:34:07    C323_94 : 7 opportunités · inchangé · 10 s · 2.2 Go
+2026-12-27 06:34:11    C323_95 : 4 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-27 06:34:19    C373_07 : 1 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-27 06:34:27    C373_11 : 1 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-27 06:34:33    C373_13 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:34:41    C373_30 : 1 opportunités · inchangé · 8 s · 2.1 Go
+2026-12-27 06:34:50    C373_34 : 1 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-27 06:34:54    C373_75 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:35:00    C373_77 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:35:05    C373_78 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:35:10    C373_84 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:35:16    C373_91 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:35:22    C373_92 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:35:28    C373_93 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:35:33    C373_94 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:35:39    C373_95 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:35:41    C392_01 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-27 06:35:46    C392_69 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:35:49    C451_01 : 2 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-27 06:35:52    C451_03 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-27 06:35:54    C451_07 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-27 06:35:59    C451_21 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:36:05    C451_25 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:36:09    C451_26 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:36:16    C451_38 : 3 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:36:21    C451_39 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:36:26    C451_42 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:36:30    C451_58 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-27 06:36:35    C451_63 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:36:42    C451_69 : 11 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-27 06:36:46    C451_70 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-27 06:36:51    C451_71 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:36:56    C451_73 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:37:03    C451_74 : 5 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:37:07    C451_89 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:37:17    C451_90 : 1 opportunités · inchangé · 10 s · 2.4 Go
+2026-12-27 06:38:32    C451_FR : 164 opportunités · rapport et opportunités · 75 s · 2.2 Go
+2026-12-27 06:38:38    C481_95 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:38:45    C484_95 : 1 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-27 06:38:58    C642_FR : 16 opportunités · inchangé · 12 s · 1.7 Go
+2026-12-27 06:39:02    C710_14 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:39:06    C710_22 : 4 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:39:13    C710_27 : 1 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-27 06:39:18    C710_29 : 4 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:39:23    C710_35 : 10 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:39:27    C710_56 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:39:32    C710_59 : 9 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:39:37    C710_60 : 2 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:39:44    C710_75 : 4 opportunités · rapport et opportunités · 7 s · 2.2 Go
+2026-12-27 06:39:48    C710_76 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:39:52    C710_80 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:39:57    C710_93 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:39:59    C712_04 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-27 06:40:02    C712_05 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-27 06:40:05    C712_06 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-27 06:40:13    C712_13 : 9 opportunités · rapport et opportunités · 9 s · 2.3 Go
+2026-12-27 06:40:18    C712_14 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:40:23    C712_22 : 3 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:40:27    C712_27 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:40:32    C712_29 : 4 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:40:39    C712_33 : 10 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:40:44    C712_35 : 3 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:40:49    C712_56 : 2 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:40:56    C712_59 : 7 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:41:01    C712_60 : 2 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:41:09    C712_69 : 2 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-27 06:41:15    C712_74 : 6 opportunités · opportunités · 6 s · 2.3 Go
+2026-12-27 06:41:25    C712_75 : 8 opportunités · rapport et opportunités · 10 s · 2.3 Go
+2026-12-27 06:41:30    C712_76 : 4 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:41:35    C712_80 : 3 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:41:41    C712_83 : 7 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-27 06:41:46    C712_84 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:41:52    C712_93 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:41:54    C713_04 : 0 opportunités · inchangé · 2 s · 1.7 Go
+2026-12-27 06:41:57    C713_05 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-27 06:42:01    C713_06 : 0 opportunités · inchangé · 4 s · 1.7 Go
+2026-12-27 06:42:12    C713_13 : 18 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-27 06:42:16    C713_16 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:42:21    C713_17 : 5 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:42:26    C713_25 : 2 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:42:32    C713_30 : 5 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:42:40    C713_33 : 17 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-27 06:42:50    C713_69 : 21 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-27 06:42:57    C713_74 : 11 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-27 06:43:12    C713_75 : 26 opportunités · opportunités · 15 s · 2.4 Go
+2026-12-27 06:43:20    C713_83 : 20 opportunités · rapport et opportunités · 8 s · 2.4 Go
+2026-12-27 06:43:25    C713_84 : 1 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:43:29    C713_87 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:46:09    C713_FR : 557 opportunités · rapport et opportunités · 9 identifiants DECP raccourcis · 160 s · 2.0 Go
+2026-12-27 06:46:15    C714_16 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:46:21    C714_17 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:46:26    C714_25 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 06:46:30    C714_33 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:46:36    C714_87 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:46:40    C715_04 : 0 opportunités · inchangé · 4 s · 1.8 Go
+2026-12-27 06:46:45    C715_05 : 0 opportunités · inchangé · 4 s · 2.0 Go
+2026-12-27 06:46:49    C715_06 : 0 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-27 06:46:56    C715_13 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:47:02    C715_33 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:47:06    C715_69 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:47:12    C715_74 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:47:17    C715_75 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:47:23    C715_83 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:47:28    C715_84 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:47:45    C720_95 : 0 opportunités · rapport et opportunités · 16 s · 2.3 Go
+2026-12-27 06:47:48    C722_40 : 6 opportunités · inchangé · 3 s · 2.3 Go
+2026-12-27 06:47:54    C722_76 : 30 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-27 06:47:58    C722_95 : 8 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:48:06    C728_69 : 2 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-27 06:48:15    C728_75 : 2 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-27 06:48:20    C740_04 : 0 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-27 06:48:26    C740_05 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-27 06:48:31    C740_06 : 0 opportunités · inchangé · 6 s · 1.6 Go
+2026-12-27 06:48:33    C740_13 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 64.0 MiB (1.6 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C740', '13']' returned non-zero exit status 1.
+ · 2.1 Go
+2026-12-27 06:48:39    C740_14 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:48:45    C740_22 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:48:51    C740_27 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:48:57    C740_29 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-27 06:49:03    C740_35 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-27 06:49:09    C740_56 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-27 06:49:16    C740_59 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:49:22    C740_60 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-27 06:49:28    C740_75 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:49:34    C740_76 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:49:40    C740_80 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:49:46    C740_83 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:49:52    C740_84 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:49:58    C740_93 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:50:05    C741_14 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-27 06:50:12    C741_22 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-27 06:50:19    C741_27 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-27 06:50:25    C741_29 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-27 06:50:32    C741_35 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-27 06:50:39    C741_56 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-27 06:50:46    C741_59 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:50:53    C741_60 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-27 06:51:00    C741_75 : 0 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-27 06:51:08    C741_76 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:51:14    C741_80 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-27 06:51:21    C741_93 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 06:51:26    C742_14 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:51:31    C742_22 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:51:36    C742_27 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:51:41    C742_29 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:51:46    C742_35 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-27 06:51:50    C742_56 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:52:00    C742_59 : 0 opportunités · inchangé · 10 s · 2.3 Go
+2026-12-27 06:52:09    C742_60 : 0 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-27 06:52:15    C742_75 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:52:20    C742_76 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:52:29    C742_80 : 0 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-27 06:52:35    C742_93 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:52:41    C747_02 : 23 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-27 06:52:49    C747_59 : 23 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-27 06:52:56    C747_60 : 23 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-27 06:53:04    C747_62 : 23 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-27 06:53:11    C747_80 : 23 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-27 06:53:17    C772_01 : 2 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-27 06:53:22    C772_03 : 0 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-27 06:53:27    C772_07 : 2 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-27 06:53:32    C772_14 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-27 06:53:38    C772_21 : 1 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 06:53:44    C772_25 : 1 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-27 06:53:50    C772_26 : 2 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:53:57    C772_38 : 4 opportunités · opportunités · 7 s · 2.4 Go
+2026-12-27 06:54:02    C772_39 : 3 opportunités · inchangé · 5 s · 2.1 Go
+2026-12-27 06:54:08    C772_42 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:54:14    C772_58 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:54:20    C772_63 : 3 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:54:24    C772_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:54:29    C772_70 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:54:35    C772_71 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 06:54:38    C772_73 : 2 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-27 06:54:41    C772_74 : 4 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:54:47    C772_76 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:54:51    C772_83 : 7 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:54:56    C772_89 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:55:02    C772_90 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-27 06:55:06    C772_93 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:57:03    C772_FR : 203 opportunités · rapport et opportunités · 118 s · 1.9 Go
+2026-12-27 06:57:09    C794_40 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:57:22    C794_FR : 116 opportunités · inchangé · 14 s · 1.8 Go
+2026-12-27 06:57:27    C805_34 : 7 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:57:31    C805_94 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 06:57:37    C923_07 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-27 06:57:44    C923_11 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-27 06:57:50    C923_13 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:57:54    C923_30 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:57:58    C923_34 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-27 06:58:04    C923_75 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-27 06:58:08    C923_77 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:58:16    C923_78 : 1 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-27 06:58:26    C923_84 : 4 opportunités · rapport et opportunités · 10 s · 2.4 Go
+2026-12-27 06:58:30    C923_91 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:58:35    C923_92 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:58:39    C923_93 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-27 06:58:43    C923_94 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-27 06:58:46    C923_95 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-27 06:58:51    M01_01 : 7 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-27 06:59:11    M01_03 : 5 opportunités · rapport et opportunités · 20 s · 2.9 Go
+2026-12-27 06:59:15    M01_04 : 4 opportunités · inchangé · 4 s · 2.7 Go
+2026-12-27 06:59:34    M01_07 : 2 opportunités · rapport et opportunités · 19 s · 3.0 Go
+2026-12-27 06:59:42    M01_14 : 11 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-27 07:00:01    M01_16 : 4 opportunités · inchangé · 19 s · 3.1 Go
+2026-12-27 07:00:08    M01_17 : 11 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-27 07:00:15    M01_21 : 17 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-27 07:00:33    M01_24 : 1 opportunités · inchangé · 18 s · 3.1 Go
+2026-12-27 07:00:41    M01_25 : 7 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-27 07:00:49    M01_26 : 12 opportunités · rapport et opportunités · 8 s · 3.0 Go
+2026-12-27 07:00:56    M01_27 : 4 opportunités · inchangé · 7 s · 3.1 Go
+2026-12-27 07:01:05    M01_31 : 18 opportunités · inchangé · 10 s · 3.2 Go
+2026-12-27 07:01:15    M01_35 : 30 opportunités · rapport et opportunités · 10 s · 3.0 Go
+2026-12-27 07:01:25    M01_38 : 19 opportunités · inchangé · 9 s · 3.0 Go
+2026-12-27 07:01:41    M01_39 : 7 opportunités · inchangé · 16 s · 3.1 Go
+2026-12-27 07:01:50    M01_42 : 12 opportunités · rapport et opportunités · 9 s · 3.1 Go
+2026-12-27 07:01:56    M01_58 : 6 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-27 07:02:09    M01_59 : 66 opportunités · opportunités · 12 s · 3.1 Go
+2026-12-27 07:02:16    M01_63 : 6 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-27 07:02:27    M01_69 : 44 opportunités · opportunités · 11 s · 3.1 Go
+2026-12-27 07:02:44    M01_70 : 2 opportunités · inchangé · 17 s · 3.0 Go
+2026-12-27 07:02:51    M01_71 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-27 07:02:58    M01_73 : 16 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-27 07:03:07    M01_74 : 20 opportunités · inchangé · 8 s · 3.1 Go
+2026-12-27 07:03:24    M01_75 : 66 opportunités · inchangé · 17 s · 2.9 Go
+2026-12-27 07:03:33    M01_76 : 14 opportunités · inchangé · 9 s · 3.1 Go
+2026-12-27 07:03:45    M01_77 : 26 opportunités · inchangé · 12 s · 3.1 Go
+2026-12-27 07:03:51    M01_83 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M01', '83']' returned non-zero exit status 1.
+ · 3.2 Go
+2026-12-27 07:03:58    M01_89 : 3 opportunités · inchangé · 7 s · 3.0 Go
+2026-12-27 07:04:15    M01_90 : 2 opportunités · inchangé · 17 s · 3.1 Go
+2026-12-27 07:04:26    M01_92 : 21 opportunités · inchangé · 11 s · 2.9 Go
+2026-12-27 07:04:37    M01_93 : 30 opportunités · inchangé · 12 s · 3.2 Go
+2026-12-27 07:04:47    M01_94 : 18 opportunités · inchangé · 10 s · 3.2 Go
+2026-12-27 07:06:26    M01_FR : 1204 opportunités · rapport et opportunités · 99 s · 3.0 Go
+2026-12-27 07:06:34    M02_02 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:06:59    M02_27 : 192 opportunités · inchangé · 24 s · 2.8 Go
+2026-12-27 07:07:08    M02_28 : 0 opportunités · inchangé · 10 s · 2.8 Go
+2026-12-27 07:07:21    M02_59 : 9 opportunités · inchangé · 12 s · 2.9 Go
+2026-12-27 07:07:32    M02_60 : 2 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-27 07:07:44    M02_62 : 3 opportunités · inchangé · 12 s · 2.9 Go
+2026-12-27 07:07:48    M02_75 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 8.0 MiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M02', '75']' returned non-zero exit status 1.
+ · 2.6 Go
+2026-12-27 07:08:01    M02_77 : 6 opportunités · inchangé · 13 s · 3.0 Go
+2026-12-27 07:08:14    M02_78 : 3 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-27 07:08:26    M02_80 : 0 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-27 07:08:39    M02_91 : 8 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-27 07:08:52    M02_92 : 3 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-27 07:09:06    M02_93 : 6 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-27 07:09:19    M02_94 : 5 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-27 07:09:32    M02_95 : 4 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-27 07:09:40    M03_76 : 4 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-27 07:09:50    M04_62 : 8 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-27 07:09:59    M04_76 : 5 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:10:04    M06_34 : 7 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-27 07:10:11    M07_59 : 25 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-27 07:10:17    M07_76 : 6 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:10:22    M08_76 : 9 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 07:10:30    M08_81 : 0 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-27 07:10:39    M09_02 : 1 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-27 07:10:46    M09_59 : 23 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-27 07:10:57    M09_60 : 3 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-27 07:11:03    M09_62 : 9 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:11:14    M09_80 : 2 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-27 07:11:17    M12_01 : 8 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-27 07:11:27    M12_02 : 2 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-27 07:11:39    M12_03 : 4 opportunités · opportunités · 11 s · 2.7 Go
+2026-12-27 07:11:50    M12_07 : 1 opportunités · opportunités · 11 s · 2.6 Go
+2026-12-27 07:11:55    M12_26 : 5 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-27 07:12:01    M12_38 : 13 opportunités · opportunités · 6 s · 2.5 Go
+2026-12-27 07:12:06    M12_42 : 4 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-27 07:12:13    M12_59 : 58 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-27 07:12:18    M12_60 : 13 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-27 07:12:24    M12_62 : 18 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:12:29    M12_63 : 6 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-27 07:12:35    M12_69 : 35 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 07:12:39    M12_73 : 6 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-27 07:12:45    M12_74 : 14 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-27 07:12:50    M12_80 : 3 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-27 07:12:56    M12_83 : 13 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:13:01    M12_93 : 26 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:13:06    M14_38 : 32 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-27 07:13:16    M17_94 : 1 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:13:23    M21_69 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-27 07:13:29    M21_85 : 8 opportunités · inchangé · 5 s · 2.8 Go
+2026-12-27 07:13:32    M22_01 : 1 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-27 07:13:43    M22_05 : 0 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-27 07:14:01    M22_07 : 0 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-27 07:14:13    M22_08 : 1 opportunités · inchangé · 12 s · 2.8 Go
+2026-12-27 07:14:28    M22_10 : 0 opportunités · inchangé · 15 s · 2.9 Go
+2026-12-27 07:14:44    M22_11 : 0 opportunités · inchangé · 16 s · 2.8 Go
+2026-12-27 07:14:59    M22_14 : 1 opportunités · rapport et opportunités · 15 s · 2.8 Go
+2026-12-27 07:15:16    M22_16 : 1 opportunités · rapport et opportunités · 17 s · 2.9 Go
+2026-12-27 07:15:33    M22_17 : 0 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-27 07:15:47    M22_21 : 2 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-27 07:16:03    M22_24 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-27 07:16:24    M22_26 : 0 opportunités · rapport et opportunités · 21 s · 2.7 Go
+2026-12-27 07:16:39    M22_27 : 1 opportunités · rapport et opportunités · 15 s · 2.6 Go
+2026-12-27 07:16:53    M22_35 : 0 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-27 07:17:06    M22_37 : 0 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-27 07:17:14    M22_38 : 6 opportunités · rapport et opportunités · 8 s · 2.8 Go
+2026-12-27 07:17:21    M22_42 : 2 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:17:35    M22_50 : 0 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-27 07:17:50    M22_51 : 1 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-27 07:18:05    M22_52 : 0 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-27 07:18:21    M22_54 : 1 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-27 07:18:35    M22_55 : 0 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-27 07:18:51    M22_57 : 1 opportunités · inchangé · 16 s · 2.8 Go
+2026-12-27 07:19:06    M22_60 : 0 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-27 07:19:14    M22_67 : 3 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-27 07:19:20    M22_68 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:19:29    M22_69 : 7 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-27 07:19:43    M22_71 : 3 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-27 07:19:50    M22_74 : 2 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-27 07:20:00    M22_75 : 15 opportunités · rapport et opportunités · 11 s · 2.9 Go
+2026-12-27 07:20:17    M22_76 : 3 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-27 07:20:40    M22_78 : 5 opportunités · rapport et opportunités · 24 s · 2.9 Go
+2026-12-27 07:20:55    M22_80 : 1 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-27 07:21:03    M22_83 : 3 opportunités · inchangé · 8 s · 2.7 Go
+2026-12-27 07:21:20    M22_87 : 2 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-27 07:21:35    M22_88 : 0 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-27 07:21:42    M22_91 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-27 07:21:50    M22_92 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:21:58    M22_93 : 6 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-27 07:22:06    M22_94 : 4 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-27 07:22:29    M22_95 : 11 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-27 07:25:43    M22_FR : 177 opportunités · rapport et opportunités · 194 s · 2.7 Go
+2026-12-27 07:25:50    M23_21 : 4 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-27 07:25:57    M23_27 : 1 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-27 07:26:06    M23_35 : 6 opportunités · inchangé · 9 s · 2.8 Go
+2026-12-27 07:26:15    M23_44 : 5 opportunités · inchangé · 9 s · 2.8 Go
+2026-12-27 07:26:25    M23_76 : 5 opportunités · rapport et opportunités · 10 s · 2.9 Go
+2026-12-27 07:26:28    M24_01 : 4 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-27 07:26:37    M24_33 : 13 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:26:47    M24_69 : 11 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-27 07:26:56    M24_76 : 7 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-27 07:30:40    M24_FR : 282 opportunités · rapport et opportunités · 224 s · 2.7 Go
+2026-12-27 07:30:44    M25_06 : 0 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-27 07:30:50    M25_27 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 07:30:56    M25_37 : 1 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 07:31:04    M25_76 : 7 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-27 07:31:12    M28_34 : 5 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-27 07:31:18    M28_37 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 07:31:25    M28_50 : 2 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-27 07:31:36    M28_59 : 10 opportunités · rapport et opportunités · 11 s · 2.7 Go
+2026-12-27 07:31:45    M28_62 : 7 opportunités · rapport et opportunités · 9 s · 2.4 Go
+2026-12-27 07:31:51    M28_971 : 3 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:32:06    M29_01 : 0 opportunités · rapport et opportunités · 15 s · 2.4 Go
+2026-12-27 07:32:20    M29_03 : 0 opportunités · rapport et opportunités · 15 s · 2.5 Go
+2026-12-27 07:32:35    M29_07 : 0 opportunités · rapport et opportunités · 15 s · 2.5 Go
+2026-12-27 07:32:52    M29_26 : 0 opportunités · rapport et opportunités · 17 s · 2.3 Go
+2026-12-27 07:33:10    M29_38 : 0 opportunités · rapport et opportunités · 18 s · 2.5 Go
+2026-12-27 07:33:27    M29_42 : 0 opportunités · rapport et opportunités · 17 s · 2.4 Go
+2026-12-27 07:33:45    M29_63 : 0 opportunités · rapport et opportunités · 18 s · 2.4 Go
+2026-12-27 07:33:52    M29_69 : 1 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-27 07:34:10    M29_73 : 0 opportunités · rapport et opportunités · 18 s · 2.3 Go
+2026-12-27 07:34:28    M29_74 : 0 opportunités · rapport et opportunités · 18 s · 2.6 Go
+2026-12-27 07:34:42    M29_83 : 0 opportunités · inchangé · 14 s · 2.4 Go
+2026-12-27 07:35:03    M29_93 : 3 opportunités · rapport et opportunités · 22 s · 2.5 Go
+2026-12-27 07:35:12    M30_13 : 3 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-27 07:35:21    M30_33 : 15 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:35:29    M30_44 : 9 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-27 07:35:39    M30_69 : 13 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:35:51    M30_75 : 23 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-27 07:35:58    M30_77 : 3 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:36:05    M30_85 : 11 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-27 07:36:12    M30_94 : 5 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-27 07:36:21    M31_13 : 10 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-27 07:36:25    M33_01 : 5 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-27 07:36:32    M33_14 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:36:39    M33_27 : 1 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-27 07:36:47    M33_38 : 10 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-27 07:36:54    M33_42 : 4 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-27 07:37:01    M33_50 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:37:11    M33_69 : 14 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-27 07:37:18    M33_71 : 3 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-27 07:37:27    M33_76 : 8 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-27 07:37:35    M33_85 : 9 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:41:46    M33_FR : 429 opportunités · rapport et opportunités · 251 s · 2.9 Go
+2026-12-27 07:41:56    M34_33 : 25 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:42:06    M37_13 : 12 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:42:13    M37_17 : 11 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-27 07:42:22    M37_33 : 15 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:42:36    M37_59 : 11 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-27 07:42:43    M37_63 : 8 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-27 07:42:55    M37_75 : 14 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-27 07:43:03    M37_77 : 5 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-27 07:43:11    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-27 07:43:23    M39_13 : 14 opportunités · inchangé · 12 s · 2.6 Go
+2026-12-27 07:43:34    M40_05 : 0 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-27 07:43:41    M40_76 : 2 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-27 07:43:56    M44_01 : 0 opportunités · rapport et opportunités · 15 s · 2.6 Go
+2026-12-27 07:44:03    M44_69 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-27 07:44:13    P1005_14 : 1 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-27 07:44:22    P1005_22 : 11 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:44:30    P1005_27 : 2 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-27 07:44:39    P1005_29 : 8 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:44:50    P1005_35 : 15 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-27 07:45:00    P1005_56 : 4 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:45:15    P1005_59 : 17 opportunités · inchangé · 16 s · 2.3 Go
+2026-12-27 07:45:25    P1005_60 : 3 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-27 07:45:48    P1005_75 : 38 opportunités · inchangé · 23 s · 2.3 Go
+2026-12-27 07:45:59    P1005_76 : 5 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-27 07:46:08    P1005_80 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-27 07:46:21    P1005_93 : 11 opportunités · inchangé · 13 s · 2.3 Go
+2026-12-27 07:47:29    P1006_01 : 0 opportunités · inchangé · 68 s · 5.1 Go
+2026-12-27 07:48:44    P1006_69 : 0 opportunités · inchangé · 75 s · 5.4 Go
+2026-12-27 07:49:59    P1007_38 : 16 opportunités · rapport et opportunités · 75 s · 5.4 Go
+2026-12-27 07:50:07    P1008_27 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-27 07:50:14    P1008_28 : 3 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-27 07:50:34    P1008_75 : 23 opportunités · inchangé · 20 s · 2.2 Go
+2026-12-27 07:50:46    P1008_77 : 19 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-27 07:50:56    P1008_78 : 10 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-27 07:51:07    P1008_91 : 21 opportunités · inchangé · 11 s · 2.4 Go
+2026-12-27 07:51:19    P1008_92 : 11 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-27 07:51:31    P1008_93 : 14 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-27 07:51:42    P1008_94 : 10 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-27 07:51:53    P1008_95 : 10 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-27 07:51:53    mémoire par couple : pic 5.4 Go sur P1006_69 · puis P1007_38 5.4 Go, P1006_01 5.1 Go, M01_94 3.2 Go, M01_93 3.2 Go
+2026-12-27 07:51:53    marché précédent : 56 appel(s) d'offres calculé(s) aujourd'hui, 6211 déjà en mémoire
+2026-12-27 07:51:56    contrats des chaînes : 23 envoyé(s), 2 retiré(s), 3974 cité(s) au total
+2026-12-27 07:51:56  4 ÉCHEC(S), 250 avis collectés, 436 couples recalculés, 71 republiés en 81.9 min
+2026-12-27 07:57:03  Contrôle du 27/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-27 07:51:56  4 ÉCHEC(S), 250 avis collectés, 436 couples recalculés, 71 republiés en 81.9 min
+2026-12-28 05:45:01  purge du disque faite : 4 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.27 Go), tmp 2 (0.0 Go)
+2026-12-28 06:30:03  collecte des avis parus depuis le 26/12/2026 (complète)
+2026-12-28 06:30:08    154 avis téléchargés → boamp_2026-12-28_0630_v2.parquet
+2026-12-28 06:30:27    collecte et avis ouverts : {"stats": {"jour": "2026-12-27", "ao_publies": 1, "stock_ouverts": 6362, "lots_lus": {"avis_avec_lots": 2578, "avis_lots_lus": 2578}, "duree_s": 3.5}, "derniere_parution": "2026-12-28", "chiffres": {"ao_ouverts": 6362, "ao_30_jours": 5829}, "formats": {"formats": {"divers": 3, "dsp": 32, "eforms": 3725, "fnsimple": 2257, "mapa": 337}, "avis": 6354, "avis_lots_lus": 4592, "lots_annonces_non_lus": 0, "anomalies": []}, "avis_ouverts": 5992}
+2026-12-28 06:30:38    lecture des avis : {"avis_ouverts": 7002, "lus": 42, "repris": 6960, "sans_ligne": 41, "lignes": 19744, "a_envoyer": 1, "a_retirer": 5, "disparues": 0, "envoi": "envoyé", "duree_s": 10.5}
+2026-12-28 06:31:03    autres sources : Atexo : 27/28 lues, 1 950 consultations, 0 nouvelles, 1 échec(s) (place : HTTPError : 503 Server Error: Service Unavailable for url: h), alertes : hopitaux : 1 avis, sous le seuil de 2 · 571 avis gardés
+2026-12-28 06:31:28    observatoire : {"avis_ouverts": 6571, "sans_activite": 1265, "republies_regroupes": 362, "a_envoyer": 1, "a_retirer": 0, "disparues": 0, "compteurs": {"ao_ouverts": 6571, "avis_ouverts": 7228, "lots_ouverts": 17927}, "autres_sources": 571, "fusion": "2026-12-28", "duree_tri_autres_s": 2.6, "autres_sans_activite": 104, "redirections": 0, "alertes_sources": ["place : lecture en échec ce matin, ses avis restent en ligne"], "envoi": "envoyé", "paquets": 1, "donnees_personnelles_retirees": 0, "duree_s": 24.4}
+2026-12-28 06:31:28    420 couple(s) à recalculer : C093_69, C093_75, C150_FR, C153_FR, C158_92, C158_FR, C184_69, C184_85, C281_21, C323_07, C323_11, C323_13, C323_30, C323_34, C323_75, C323_77, C323_78, C323_84, C323_91, C323_92, C323_93, C323_94, C323_95, C373_07, C373_11, C373_13, C373_30, C373_34, C373_75, C373_77, C373_78, C373_84, C373_91, C373_92, C373_93, C373_94, C373_95, C392_01, C392_69, C451_01 …
+2026-12-28 06:31:32    C093_69 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-28 06:31:36    C093_75 : 1 opportunités · inchangé · 4 s · 2.0 Go
+2026-12-28 06:31:45    C150_FR : 14 opportunités · inchangé · 9 s · 1.7 Go
+2026-12-28 06:31:51    C153_FR : 40 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-28 06:31:56    C158_92 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:32:32    C158_FR : 323 opportunités · inchangé · 36 s · 1.8 Go
+2026-12-28 06:32:38    C184_69 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:32:47    C184_85 : 16 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:32:54    C281_21 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-28 06:32:59    C323_07 : 1 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-28 06:33:03    C323_11 : 1 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-28 06:33:07    C323_13 : 11 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-28 06:33:11    C323_30 : 1 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:33:15    C323_34 : 3 opportunités · inchangé · 4 s · 2.1 Go
+2026-12-28 06:33:21    C323_75 : 27 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:33:25    C323_77 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:33:35    C323_78 : 1 opportunités · inchangé · 10 s · 2.3 Go
+2026-12-28 06:33:41    C323_84 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:33:46    C323_91 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:33:50    C323_92 : 8 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:33:54    C323_93 : 5 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-28 06:34:03    C323_94 : 7 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:34:08    C323_95 : 4 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:34:15    C373_07 : 1 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-28 06:34:23    C373_11 : 1 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-28 06:34:29    C373_13 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:34:37    C373_30 : 1 opportunités · inchangé · 8 s · 2.1 Go
+2026-12-28 06:34:39    C373_34 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C373', '34']' returned non-zero exit status 1.
+ · 2.0 Go
+2026-12-28 06:34:43    C373_75 : 0 opportunités · inchangé · 4 s · 2.1 Go
+2026-12-28 06:34:49    C373_77 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:34:55    C373_78 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:35:00    C373_84 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:35:06    C373_91 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:35:12    C373_92 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:35:18    C373_93 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:35:24    C373_94 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:35:29    C373_95 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:35:32    C392_01 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-28 06:35:36    C392_69 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:35:39    C451_01 : 2 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:35:42    C451_03 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:35:45    C451_07 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:35:49    C451_21 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:35:55    C451_25 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:36:00    C451_26 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:36:07    C451_38 : 3 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:36:11    C451_39 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-28 06:36:16    C451_42 : 1 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:36:20    C451_58 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:36:25    C451_63 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:36:31    C451_69 : 11 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:36:35    C451_70 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:36:40    C451_71 : 0 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 06:36:46    C451_73 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:36:52    C451_74 : 5 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:36:56    C451_89 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:37:06    C451_90 : 1 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-28 06:38:17    C451_FR : 164 opportunités · inchangé · 71 s · 2.2 Go
+2026-12-28 06:38:20    C481_95 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C481', '95']' returned non-zero exit status 1.
+ · 2.3 Go
+2026-12-28 06:38:27    C484_95 : 1 opportunités · rapport et opportunités · 7 s · 2.2 Go
+2026-12-28 06:38:39    C642_FR : 16 opportunités · inchangé · 12 s · 1.7 Go
+2026-12-28 06:38:44    C710_22 : 4 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-28 06:38:51    C710_27 : 1 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:38:55    C710_29 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:39:01    C710_35 : 10 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-28 06:39:05    C710_56 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:39:10    C710_59 : 9 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:39:15    C710_60 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:39:20    C710_75 : 4 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:39:25    C710_76 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:39:29    C710_80 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:39:33    C710_93 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:39:35    C712_04 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-28 06:39:38    C712_05 : 0 opportunités · inchangé · 3 s · 1.6 Go
+2026-12-28 06:39:41    C712_06 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:39:48    C712_13 : 9 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-28 06:39:52    C712_22 : 3 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:39:57    C712_27 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:40:02    C712_29 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:40:08    C712_33 : 10 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:40:14    C712_35 : 3 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:40:18    C712_56 : 2 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:40:25    C712_59 : 7 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:40:30    C712_60 : 2 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:40:37    C712_69 : 2 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-28 06:40:42    C712_74 : 6 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:40:51    C712_75 : 8 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:40:56    C712_76 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:41:01    C712_80 : 3 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:41:06    C712_83 : 7 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:41:11    C712_84 : 1 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-28 06:41:17    C712_93 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:41:19    C713_04 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:41:22    C713_05 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-28 06:41:26    C713_06 : 0 opportunités · inchangé · 4 s · 1.7 Go
+2026-12-28 06:41:37    C713_13 : 18 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-28 06:41:41    C713_16 : 1 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-28 06:41:46    C713_17 : 5 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:41:51    C713_25 : 2 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 06:41:57    C713_30 : 5 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 06:42:05    C713_33 : 17 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-28 06:42:14    C713_69 : 21 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-28 06:42:20    C713_74 : 11 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-28 06:42:35    C713_75 : 26 opportunités · opportunités · 15 s · 2.4 Go
+2026-12-28 06:42:42    C713_83 : 20 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:42:47    C713_84 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:42:52    C713_87 : 1 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 06:45:30    C713_FR : 557 opportunités · rapport et opportunités · 9 identifiants DECP raccourcis · 158 s · 2.1 Go
+2026-12-28 06:45:35    C714_16 : 1 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 06:45:41    C714_17 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:45:47    C714_25 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 06:45:51    C714_33 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:45:56    C714_87 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:46:02    C715_04 : 0 opportunités · rapport et opportunités · 6 s · 1.8 Go
+2026-12-28 06:46:07    C715_05 : 0 opportunités · rapport et opportunités · 5 s · 2.0 Go
+2026-12-28 06:46:13    C715_06 : 0 opportunités · rapport et opportunités · 5 s · 1.9 Go
+2026-12-28 06:46:19    C715_13 : 1 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-28 06:46:26    C715_33 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:46:30    C715_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:46:36    C715_74 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:46:40    C715_75 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:46:47    C715_83 : 0 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-28 06:46:53    C715_84 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
+2026-12-28 06:47:09    C720_95 : 0 opportunités · inchangé · 15 s · 2.5 Go
+2026-12-28 06:47:12    C722_40 : 6 opportunités · inchangé · 3 s · 2.3 Go
+2026-12-28 06:47:17    C722_76 : 30 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:47:21    C722_95 : 8 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:47:29    C728_69 : 2 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-28 06:47:37    C728_75 : 2 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-28 06:47:43    C740_04 : 0 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-28 06:47:48    C740_05 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-28 06:47:54    C740_06 : 0 opportunités · inchangé · 5 s · 1.7 Go
+2026-12-28 06:47:56    C740_13 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C740', '13']' returned non-zero exit status 1.
+ · 2.0 Go
+2026-12-28 06:48:02    C740_22 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-28 06:48:08    C740_27 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:48:14    C740_29 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:48:20    C740_35 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:48:26    C740_56 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-28 06:48:32    C740_59 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:48:38    C740_60 : 0 opportunités · inchangé · 6 s · 1.8 Go
+2026-12-28 06:48:45    C740_75 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-28 06:48:51    C740_76 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:48:56    C740_80 : 0 opportunités · inchangé · 6 s · 1.8 Go
+2026-12-28 06:49:03    C740_83 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:49:09    C740_84 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:49:15    C740_93 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-28 06:49:21    C741_22 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-28 06:49:28    C741_27 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-28 06:49:35    C741_29 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-28 06:49:42    C741_35 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-28 06:49:48    C741_56 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-28 06:49:56    C741_59 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:50:03    C741_60 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-28 06:50:10    C741_75 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:50:17    C741_76 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-28 06:50:24    C741_80 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-28 06:50:31    C741_93 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-28 06:50:35    C742_22 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:50:40    C742_27 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:50:45    C742_29 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:50:50    C742_35 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:50:55    C742_56 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:51:04    C742_59 : 0 opportunités · inchangé · 10 s · 2.4 Go
+2026-12-28 06:51:13    C742_60 : 0 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:51:19    C742_75 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:51:24    C742_76 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:51:33    C742_80 : 0 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:51:39    C742_93 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-28 06:51:48    C747_59 : 22 opportunités · rapport et opportunités · 9 s · 2.3 Go
+2026-12-28 06:51:56    C747_60 : 22 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-28 06:52:05    C747_62 : 22 opportunités · rapport et opportunités · 9 s · 2.4 Go
+2026-12-28 06:52:13    C747_80 : 22 opportunités · rapport et opportunités · 8 s · 2.2 Go
+2026-12-28 06:52:19    C772_01 : 2 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-28 06:52:25    C772_03 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-28 06:52:31    C772_07 : 2 opportunités · rapport et opportunités · 6 s · 1.8 Go
+2026-12-28 06:52:37    C772_21 : 1 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 06:52:42    C772_25 : 1 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:52:49    C772_26 : 2 opportunités · rapport et opportunités · 7 s · 2.2 Go
+2026-12-28 06:52:56    C772_38 : 4 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-28 06:53:02    C772_39 : 3 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-28 06:53:09    C772_42 : 2 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-28 06:53:15    C772_58 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:53:21    C772_63 : 3 opportunités · rapport et opportunités · 7 s · 2.2 Go
+2026-12-28 06:53:25    C772_69 : 2 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:53:31    C772_70 : 0 opportunités · inchangé · 5 s · 2.0 Go
+2026-12-28 06:53:37    C772_71 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 06:53:40    C772_73 : 2 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-28 06:53:44    C772_74 : 3 opportunités · rapport et opportunités · 4 s · 2.4 Go
+2026-12-28 06:53:50    C772_76 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:53:54    C772_83 : 7 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:54:00    C772_89 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-28 06:54:05    C772_90 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-28 06:54:09    C772_93 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:56:07    C772_FR : 201 opportunités · rapport et opportunités · 118 s · 1.9 Go
+2026-12-28 06:56:12    C794_40 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:56:26    C794_FR : 116 opportunités · inchangé · 14 s · 1.9 Go
+2026-12-28 06:56:31    C805_34 : 7 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:56:35    C805_94 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 06:56:41    C923_07 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-28 06:56:47    C923_11 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-28 06:56:54    C923_13 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:56:57    C923_30 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:57:01    C923_34 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:57:07    C923_75 : 2 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-28 06:57:11    C923_77 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:57:20    C923_78 : 1 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:57:28    C923_84 : 4 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-28 06:57:32    C923_91 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:57:36    C923_92 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:57:41    C923_93 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:57:45    C923_94 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-28 06:57:48    C923_95 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-28 06:57:53    M01_01 : 7 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-28 06:58:13    M01_03 : 5 opportunités · inchangé · 20 s · 3.0 Go
+2026-12-28 06:58:17    M01_04 : 4 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-28 06:58:35    M01_07 : 2 opportunités · inchangé · 18 s · 3.0 Go
+2026-12-28 06:58:55    M01_16 : 4 opportunités · inchangé · 20 s · 3.2 Go
+2026-12-28 06:59:03    M01_17 : 11 opportunités · opportunités · 8 s · 2.9 Go
+2026-12-28 06:59:11    M01_21 : 17 opportunités · inchangé · 8 s · 2.9 Go
+2026-12-28 06:59:30    M01_24 : 1 opportunités · inchangé · 19 s · 3.0 Go
+2026-12-28 06:59:38    M01_25 : 7 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-28 06:59:46    M01_26 : 12 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-28 06:59:54    M01_27 : 4 opportunités · inchangé · 8 s · 2.9 Go
+2026-12-28 07:00:06    M01_31 : 19 opportunités · rapport et opportunités · 12 s · 3.2 Go
+2026-12-28 07:00:16    M01_35 : 29 opportunités · rapport et opportunités · 10 s · 2.9 Go
+2026-12-28 07:00:25    M01_38 : 19 opportunités · inchangé · 9 s · 2.9 Go
+2026-12-28 07:00:42    M01_39 : 7 opportunités · inchangé · 17 s · 2.9 Go
+2026-12-28 07:00:50    M01_42 : 12 opportunités · inchangé · 8 s · 2.9 Go
+2026-12-28 07:00:57    M01_58 : 6 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-28 07:01:10    M01_59 : 66 opportunités · opportunités · 13 s · 3.0 Go
+2026-12-28 07:01:17    M01_63 : 6 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-28 07:01:28    M01_69 : 44 opportunités · inchangé · 11 s · 3.0 Go
+2026-12-28 07:01:46    M01_70 : 2 opportunités · inchangé · 17 s · 3.0 Go
+2026-12-28 07:01:53    M01_71 : 7 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-28 07:02:01    M01_73 : 16 opportunités · inchangé · 8 s · 3.1 Go
+2026-12-28 07:02:10    M01_74 : 20 opportunités · inchangé · 9 s · 2.9 Go
+2026-12-28 07:02:28    M01_75 : 66 opportunités · inchangé · 17 s · 2.8 Go
+2026-12-28 07:02:37    M01_76 : 14 opportunités · inchangé · 9 s · 3.0 Go
+2026-12-28 07:02:49    M01_77 : 26 opportunités · inchangé · 12 s · 3.1 Go
+2026-12-28 07:02:56    M01_83 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M01', '83']' returned non-zero exit status 1.
+ · 3.1 Go
+2026-12-28 07:03:03    M01_89 : 3 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-28 07:03:21    M01_90 : 2 opportunités · inchangé · 18 s · 3.0 Go
+2026-12-28 07:03:32    M01_92 : 21 opportunités · inchangé · 11 s · 3.0 Go
+2026-12-28 07:03:44    M01_93 : 30 opportunités · inchangé · 11 s · 3.0 Go
+2026-12-28 07:03:56    M01_94 : 19 opportunités · rapport et opportunités · 12 s · 3.2 Go
+2026-12-28 07:05:37    M01_FR : 1211 opportunités · rapport et opportunités · 101 s · 3.2 Go
+2026-12-28 07:06:05    M02_27 : 193 opportunités · rapport et opportunités · 28 s · 2.9 Go
+2026-12-28 07:06:18    M02_59 : 9 opportunités · inchangé · 13 s · 3.0 Go
+2026-12-28 07:06:29    M02_60 : 2 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-28 07:06:41    M02_62 : 3 opportunités · inchangé · 12 s · 2.8 Go
+2026-12-28 07:06:45    M02_75 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M02', '75']' returned non-zero exit status 1.
+ · 2.7 Go
+2026-12-28 07:06:58    M02_77 : 6 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-28 07:07:11    M02_78 : 3 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-28 07:07:22    M02_80 : 0 opportunités · inchangé · 11 s · 2.9 Go
+2026-12-28 07:07:36    M02_91 : 8 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-28 07:07:49    M02_92 : 3 opportunités · inchangé · 14 s · 3.0 Go
+2026-12-28 07:08:03    M02_93 : 6 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-28 07:08:16    M02_94 : 5 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-28 07:08:29    M02_95 : 4 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-28 07:08:39    M03_76 : 3 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-28 07:08:49    M04_62 : 8 opportunités · opportunités · 10 s · 2.6 Go
+2026-12-28 07:08:58    M04_76 : 5 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-28 07:09:04    M06_34 : 7 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:09:11    M07_59 : 25 opportunités · opportunités · 8 s · 3.0 Go
+2026-12-28 07:09:17    M07_76 : 6 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-28 07:09:23    M08_76 : 8 opportunités · rapport et opportunités · 5 s · 2.4 Go
+2026-12-28 07:09:32    M08_81 : 0 opportunités · rapport et opportunités · 10 s · 2.4 Go
+2026-12-28 07:09:40    M09_59 : 24 opportunités · rapport et opportunités · 8 s · 2.9 Go
+2026-12-28 07:09:52    M09_60 : 3 opportunités · rapport et opportunités · 12 s · 2.8 Go
+2026-12-28 07:09:58    M09_62 : 9 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-28 07:10:11    M09_80 : 2 opportunités · rapport et opportunités · 13 s · 2.7 Go
+2026-12-28 07:10:13    M12_01 : 8 opportunités · inchangé · 3 s · 1.9 Go
+2026-12-28 07:10:25    M12_03 : 4 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-28 07:10:37    M12_07 : 1 opportunités · rapport et opportunités · 12 s · 2.6 Go
+2026-12-28 07:10:42    M12_26 : 5 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:10:47    M12_38 : 13 opportunités · inchangé · 5 s · 2.8 Go
+2026-12-28 07:10:52    M12_42 : 4 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-28 07:11:00    M12_59 : 57 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-28 07:11:05    M12_60 : 13 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:11:11    M12_62 : 18 opportunités · opportunités · 6 s · 2.5 Go
+2026-12-28 07:11:16    M12_63 : 6 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-28 07:11:23    M12_69 : 35 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 07:11:27    M12_73 : 6 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:11:33    M12_74 : 14 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:11:38    M12_80 : 3 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:11:43    M12_83 : 13 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-28 07:11:49    M12_93 : 26 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-28 07:11:54    M14_38 : 32 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-28 07:12:04    M17_94 : 1 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-28 07:12:11    M21_69 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-28 07:12:16    M21_85 : 8 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-28 07:12:19    M22_01 : 1 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-28 07:12:31    M22_05 : 0 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-28 07:12:48    M22_07 : 0 opportunités · rapport et opportunités · 17 s · 2.8 Go
+2026-12-28 07:13:01    M22_08 : 1 opportunités · rapport et opportunités · 14 s · 2.8 Go
+2026-12-28 07:13:17    M22_10 : 0 opportunités · rapport et opportunités · 16 s · 2.6 Go
+2026-12-28 07:13:34    M22_11 : 0 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-28 07:13:50    M22_16 : 1 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-28 07:14:07    M22_17 : 0 opportunités · rapport et opportunités · 17 s · 2.8 Go
+2026-12-28 07:14:21    M22_21 : 2 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-28 07:14:38    M22_24 : 1 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:14:57    M22_26 : 0 opportunités · rapport et opportunités · 20 s · 2.7 Go
+2026-12-28 07:15:13    M22_27 : 1 opportunités · rapport et opportunités · 15 s · 2.6 Go
+2026-12-28 07:15:27    M22_35 : 0 opportunités · inchangé · 14 s · 2.6 Go
+2026-12-28 07:15:40    M22_37 : 0 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-28 07:15:48    M22_38 : 6 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:15:54    M22_42 : 2 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-28 07:16:09    M22_50 : 0 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-28 07:16:26    M22_51 : 1 opportunités · rapport et opportunités · 17 s · 2.8 Go
+2026-12-28 07:16:42    M22_52 : 0 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-28 07:16:58    M22_54 : 1 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:17:14    M22_55 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:17:31    M22_57 : 1 opportunités · rapport et opportunités · 17 s · 2.8 Go
+2026-12-28 07:17:47    M22_60 : 0 opportunités · rapport et opportunités · 16 s · 2.8 Go
+2026-12-28 07:17:55    M22_67 : 3 opportunités · rapport et opportunités · 8 s · 2.7 Go
+2026-12-28 07:18:02    M22_68 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-28 07:18:11    M22_69 : 7 opportunités · rapport et opportunités · 9 s · 2.7 Go
+2026-12-28 07:18:25    M22_71 : 3 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-28 07:18:32    M22_74 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:18:42    M22_75 : 15 opportunités · inchangé · 10 s · 2.9 Go
+2026-12-28 07:18:57    M22_76 : 3 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:19:21    M22_78 : 5 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-28 07:19:36    M22_80 : 1 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:19:44    M22_83 : 3 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:20:00    M22_87 : 2 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-28 07:20:17    M22_88 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-28 07:20:24    M22_91 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:20:31    M22_92 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-28 07:20:39    M22_93 : 6 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:20:46    M22_94 : 4 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-28 07:21:09    M22_95 : 11 opportunités · rapport et opportunités · 23 s · 2.8 Go
+2026-12-28 07:24:26    M22_FR : 178 opportunités · rapport et opportunités · 197 s · 2.8 Go
+2026-12-28 07:24:33    M23_21 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-28 07:24:41    M23_27 : 1 opportunités · rapport et opportunités · 7 s · 2.7 Go
+2026-12-28 07:24:49    M23_35 : 6 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-28 07:24:58    M23_44 : 5 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-28 07:25:07    M23_76 : 5 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-28 07:25:10    M24_01 : 4 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-28 07:25:20    M24_33 : 13 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-28 07:25:31    M24_69 : 11 opportunités · rapport et opportunités · 11 s · 2.7 Go
+2026-12-28 07:25:39    M24_76 : 7 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-28 07:29:16    M24_FR : 282 opportunités · rapport et opportunités · 217 s · 2.8 Go
+2026-12-28 07:29:20    M25_06 : 0 opportunités · inchangé · 4 s · 1.9 Go
+2026-12-28 07:29:27    M25_27 : 2 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-28 07:29:33    M25_37 : 1 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 07:29:41    M25_76 : 7 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-28 07:29:48    M28_34 : 5 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-28 07:29:54    M28_37 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-28 07:30:01    M28_50 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-28 07:30:12    M28_59 : 10 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-28 07:30:20    M28_62 : 7 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:30:26    M28_971 : 3 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-28 07:30:40    M29_01 : 0 opportunités · rapport et opportunités · 14 s · 2.3 Go
+2026-12-28 07:30:54    M29_03 : 0 opportunités · rapport et opportunités · 14 s · 2.2 Go
+2026-12-28 07:31:09    M29_07 : 0 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-28 07:31:25    M29_26 : 0 opportunités · rapport et opportunités · 17 s · 2.5 Go
+2026-12-28 07:31:43    M29_38 : 0 opportunités · rapport et opportunités · 17 s · 2.5 Go
+2026-12-28 07:32:00    M29_42 : 0 opportunités · rapport et opportunités · 17 s · 2.6 Go
+2026-12-28 07:32:17    M29_63 : 0 opportunités · rapport et opportunités · 17 s · 2.5 Go
+2026-12-28 07:32:24    M29_69 : 1 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-28 07:32:41    M29_73 : 0 opportunités · rapport et opportunités · 17 s · 2.4 Go
+2026-12-28 07:32:59    M29_74 : 0 opportunités · rapport et opportunités · 17 s · 2.4 Go
+2026-12-28 07:33:13    M29_83 : 0 opportunités · inchangé · 14 s · 2.4 Go
+2026-12-28 07:33:34    M29_93 : 3 opportunités · rapport et opportunités · 21 s · 2.5 Go
+2026-12-28 07:33:42    M30_13 : 3 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-28 07:33:52    M30_33 : 15 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-28 07:34:00    M30_44 : 9 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-28 07:34:11    M30_69 : 13 opportunités · rapport et opportunités · 10 s · 2.7 Go
+2026-12-28 07:34:21    M30_75 : 23 opportunités · inchangé · 10 s · 2.7 Go
+2026-12-28 07:34:28    M30_77 : 3 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-28 07:34:36    M30_85 : 11 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-28 07:34:43    M30_94 : 5 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-28 07:34:52    M31_13 : 10 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-28 07:34:56    M33_01 : 5 opportunités · inchangé · 4 s · 1.9 Go
+2026-12-28 07:35:03    M33_27 : 1 opportunités · rapport et opportunités · 7 s · 2.7 Go
+2026-12-28 07:35:11    M33_38 : 10 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-28 07:35:18    M33_42 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:35:25    M33_50 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:35:36    M33_69 : 14 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-28 07:35:43    M33_71 : 3 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-28 07:35:51    M33_76 : 8 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-28 07:35:59    M33_85 : 9 opportunités · inchangé · 8 s · 2.7 Go
+2026-12-28 07:40:05    M33_FR : 429 opportunités · rapport et opportunités · 247 s · 2.7 Go
+2026-12-28 07:40:16    M34_33 : 25 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-28 07:40:26    M37_13 : 12 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-28 07:40:33    M37_17 : 11 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-28 07:40:43    M37_33 : 15 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-28 07:40:56    M37_59 : 11 opportunités · rapport et opportunités · 13 s · 2.4 Go
+2026-12-28 07:41:03    M37_63 : 8 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-28 07:41:15    M37_75 : 14 opportunités · opportunités · 12 s · 2.5 Go
+2026-12-28 07:41:23    M37_77 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-28 07:41:31    M37_94 : 2 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-28 07:41:44    M39_13 : 14 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-28 07:41:54    M40_05 : 0 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-28 07:42:01    M40_76 : 2 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-28 07:42:16    M44_01 : 0 opportunités · rapport et opportunités · 14 s · 2.4 Go
+2026-12-28 07:42:24    M44_69 : 0 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-28 07:42:32    P1005_22 : 11 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-28 07:42:40    P1005_27 : 2 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-28 07:42:50    P1005_29 : 8 opportunités · inchangé · 10 s · 2.8 Go
+2026-12-28 07:43:01    P1005_35 : 15 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-28 07:43:10    P1005_56 : 4 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-28 07:43:26    P1005_59 : 17 opportunités · inchangé · 16 s · 2.3 Go
+2026-12-28 07:43:35    P1005_60 : 3 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-28 07:43:59    P1005_75 : 38 opportunités · opportunités · 24 s · 2.3 Go
+2026-12-28 07:44:11    P1005_76 : 5 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-28 07:44:19    P1005_80 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-28 07:44:32    P1005_93 : 11 opportunités · opportunités · 13 s · 2.4 Go
+2026-12-28 07:45:41    P1006_01 : 0 opportunités · inchangé · 68 s · 5.4 Go
+2026-12-28 07:46:56    P1006_69 : 0 opportunités · inchangé · 75 s · 5.4 Go
+2026-12-28 07:48:13    P1007_38 : 16 opportunités · rapport et opportunités · 77 s · 5.4 Go
+2026-12-28 07:48:21    P1008_27 : 5 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-28 07:48:41    P1008_75 : 23 opportunités · opportunités · 20 s · 2.3 Go
+2026-12-28 07:48:53    P1008_77 : 19 opportunités · inchangé · 12 s · 2.5 Go
+2026-12-28 07:49:04    P1008_78 : 10 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-28 07:49:16    P1008_91 : 22 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-28 07:49:28    P1008_92 : 11 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-28 07:49:40    P1008_93 : 14 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-28 07:49:52    P1008_94 : 11 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-28 07:50:02    P1008_95 : 10 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-28 07:50:02    mémoire par couple : pic 5.4 Go sur P1006_01 · puis P1006_69 5.4 Go, P1007_38 5.4 Go, M01_31 3.2 Go, M01_FR 3.2 Go
+2026-12-28 07:50:02    marché précédent : 18 appel(s) d'offres calculé(s) aujourd'hui, 6267 déjà en mémoire
+2026-12-28 07:50:06    contrats des chaînes : 20 envoyé(s), 11 retiré(s), 3983 cité(s) au total
+2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min
+2026-12-28 07:55:18  Contrôle du 28/12 : rouge — 448 couples identiques au site ; collecte du matin : 2026-12-28 07:50:06  5 ÉCHEC(S), 154 avis collectés, 420 couples recalculés, 104 republiés en 80.1 min
+2026-12-28 07:56:04  M39_33 : demande en attente
+2026-12-28 07:56:19    publié (édition 2026-12, 17 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 15 s
+2026-12-28 07:56:19  P1009_33 : demande en attente
+2026-12-28 07:56:33    publié (édition 2026-12, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 14 s
+2026-12-28 07:56:33  P1010_33 : demande en attente
+2026-12-28 07:56:49    publié (édition 2026-12, 14 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 16 s
+2026-12-28 07:56:50  tables du marché : 0 activité(s) envoyée(s), 0 inchangée(s), 0 lignes en 0 paquets
+2026-12-28 08:50:07  C323_15 : demande en attente
+2026-12-28 08:50:14    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
+2026-12-28 08:50:14  C323_59 : demande en attente
+2026-12-28 08:50:21    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 7 s
+2026-12-28 08:50:21  C323_62 : demande en attente
+2026-12-28 08:50:30    publié (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 9 s
+2026-12-28 08:50:30  C323_69 : demande en attente
+2026-12-28 08:50:36    publié (édition 2026-12, 8 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 6 s
+2026-12-28 08:50:36  C921_15 : demande en attente
+2026-12-28 08:50:45    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 9 s
+2026-12-28 08:50:45  C921_59 : demande en attente
+2026-12-28 08:50:54    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 8 s
+2026-12-28 08:50:54  C921_62 : demande en attente
+2026-12-28 08:51:02    publié (édition 2026-12, 0 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : 0) en 8 s
+2026-12-28 08:51:02  C921_69 : demande en attente
+2026-12-28 08:51:05    ÉCHEC 1/3 : CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C921', '69']' returned non-zero exit status 1.
+
+2026-12-28 08:51:12  tables du marché : 1 activité(s) envoyée(s), 0 inchangée(s), 6637 lignes en 6 paquets
+2026-12-28 08:51:16  C921_69 : demande en attente
+2026-12-28 08:51:21    publié (édition 2026-12, 2 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 6 s
+2026-12-29 05:45:01  purge du disque faite : 2 élément(s), 0.27 Go libérés — fusions 1 (0.0 Go), photographies_controle 1 (0.27 Go)
+2026-12-29 06:30:06  collecte des avis parus depuis le 28/12/2026 (complète)
+2026-12-29 06:30:11    200 avis téléchargés → boamp_2026-12-29_0630_v2.parquet
+2026-12-29 06:30:30    collecte et avis ouverts : {"stats": {"jour": "2026-12-28", "ao_publies": 34, "stock_ouverts": 6290, "lots_lus": {"avis_avec_lots": 2553, "avis_lots_lus": 2553}, "duree_s": 3.5}, "derniere_parution": "2026-12-29", "chiffres": {"ao_ouverts": 6290, "ao_30_jours": 5841}, "formats": {"formats": {"divers": 3, "dsp": 32, "eforms": 3674, "fnsimple": 2240, "mapa": 333}, "avis": 6282, "avis_lots_lus": 4533, "lots_annonces_non_lus": 0, "anomalies": []}, "avis_ouverts": 5923}
+2026-12-29 06:30:40    lecture des avis : {"avis_ouverts": 6768, "lus": 109, "repris": 6659, "sans_ligne": 38, "lignes": 18839, "a_envoyer": 283, "a_retirer": 1188, "disparues": 0, "envoi": "envoyé", "duree_s": 10.6}
+2026-12-29 06:31:06    autres sources : Atexo : 28/28 lues, 3 513 consultations, 73 nouvelles, alertes : hopitaux : 1 avis, sous le seuil de 2 · 1195 avis gardés
+2026-12-29 06:31:32    observatoire : {"avis_ouverts": 7126, "sans_activite": 1350, "republies_regroupes": 359, "a_envoyer": 110, "a_retirer": 193, "disparues": 34, "compteurs": {"ao_ouverts": 7126, "avis_ouverts": 8660, "lots_ouverts": 19928}, "autres_sources": 1195, "fusion": "2026-12-29", "duree_tri_autres_s": 6.2, "autres_sans_activite": 193, "redirections": 32, "envoi": "envoyé", "paquets": 1, "donnees_personnelles_retirees": 0, "duree_s": 26.4}
+2026-12-29 06:31:32    457 couple(s) à recalculer : C093_69, C093_75, C150_FR, C153_FR, C158_92, C158_FR, C184_69, C184_85, C281_21, C323_07, C323_11, C323_13, C323_15, C323_30, C323_34, C323_59, C323_62, C323_69, C323_75, C323_77, C323_78, C323_84, C323_91, C323_92, C323_93, C323_94, C323_95, C373_07, C373_11, C373_13, C373_30, C373_34, C373_75, C373_77, C373_78, C373_84, C373_91, C373_92, C373_93, C373_94 …
+2026-12-29 06:31:38    C093_69 : 1 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-29 06:31:42    C093_75 : 1 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-29 06:31:52    C150_FR : 15 opportunités · rapport et opportunités · 10 s · 1.6 Go
+2026-12-29 06:32:00    C153_FR : 41 opportunités · rapport et opportunités · 7 s · 1.7 Go
+2026-12-29 06:32:04    C158_92 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:32:43    C158_FR : 322 opportunités · rapport et opportunités · 39 s · 1.9 Go
+2026-12-29 06:32:50    C184_69 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:32:59    C184_85 : 16 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-29 06:33:06    C281_21 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-29 06:33:12    C323_07 : 1 opportunités · rapport et opportunités · 6 s · 1.8 Go
+2026-12-29 06:33:15    C323_11 : 1 opportunités · inchangé · 3 s · 2.2 Go
+2026-12-29 06:33:20    C323_13 : 11 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-29 06:33:26    C323_15 : 0 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-29 06:33:30    C323_30 : 1 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:33:34    C323_34 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:33:38    C323_59 : 8 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:33:45    C323_62 : 2 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-29 06:33:50    C323_69 : 9 opportunités · rapport et opportunités · 5 s · 2.3 Go
+2026-12-29 06:33:57    C323_75 : 28 opportunités · rapport et opportunités · 8 s · 2.2 Go
+2026-12-29 06:34:02    C323_77 : 5 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:34:12    C323_78 : 1 opportunités · rapport et opportunités · 10 s · 2.3 Go
+2026-12-29 06:34:19    C323_84 : 0 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 06:34:23    C323_91 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:34:27    C323_92 : 8 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:34:31    C323_93 : 5 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:34:42    C323_94 : 7 opportunités · rapport et opportunités · 10 s · 2.3 Go
+2026-12-29 06:34:46    C323_95 : 4 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:34:53    C373_07 : 1 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-29 06:35:01    C373_11 : 1 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-29 06:35:07    C373_13 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:35:15    C373_30 : 1 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-29 06:35:24    C373_34 : 1 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-29 06:35:28    C373_75 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-29 06:35:34    C373_77 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:35:39    C373_78 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:35:45    C373_84 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:35:50    C373_91 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:35:56    C373_92 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:36:02    C373_93 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:36:08    C373_94 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:36:13    C373_95 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:36:16    C392_01 : 0 opportunités · inchangé · 2 s · 1.6 Go
+2026-12-29 06:36:21    C392_69 : 1 opportunités · rapport et opportunités · 5 s · 2.5 Go
+2026-12-29 06:36:24    C451_01 : 2 opportunités · inchangé · 3 s · 1.8 Go
+2026-12-29 06:36:27    C451_03 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-29 06:36:30    C451_07 : 0 opportunités · inchangé · 3 s · 1.8 Go
+2026-12-29 06:36:34    C451_15 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:36:38    C451_21 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:36:44    C451_25 : 0 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 06:36:48    C451_26 : 1 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 06:36:55    C451_38 : 3 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 06:37:00    C451_39 : 1 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-29 06:37:05    C451_42 : 1 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 06:37:09    C451_43 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:37:13    C451_58 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:37:18    C451_63 : 1 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 06:37:24    C451_69 : 11 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:37:28    C451_70 : 0 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-29 06:37:33    C451_71 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:37:39    C451_73 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:37:45    C451_74 : 5 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 06:37:49    C451_89 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:37:59    C451_90 : 1 opportunités · inchangé · 10 s · 2.5 Go
+2026-12-29 06:39:14    C451_FR : 167 opportunités · rapport et opportunités · 75 s · 2.2 Go
+2026-12-29 06:39:16    C481_95 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C481', '95']' returned non-zero exit status 1.
+ · 2.4 Go
+2026-12-29 06:39:22    C484_95 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:39:36    C642_FR : 17 opportunités · rapport et opportunités · 13 s · 1.7 Go
+2026-12-29 06:39:40    C710_14 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:39:44    C710_22 : 4 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:39:51    C710_27 : 1 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 06:39:57    C710_29 : 5 opportunités · rapport et opportunités · 5 s · 2.3 Go
+2026-12-29 06:40:02    C710_35 : 10 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:40:07    C710_56 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:40:13    C710_59 : 10 opportunités · rapport et opportunités · 7 s · 2.2 Go
+2026-12-29 06:40:17    C710_60 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:40:26    C710_75 : 8 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-29 06:40:30    C710_76 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:40:34    C710_80 : 0 opportunités · inchangé · 4 s · 2.2 Go
+2026-12-29 06:40:39    C710_93 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:40:41    C712_04 : 0 opportunités · inchangé · 2 s · 1.7 Go
+2026-12-29 06:40:43    C712_05 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-29 06:40:46    C712_06 : 0 opportunités · inchangé · 3 s · 1.7 Go
+2026-12-29 06:40:53    C712_13 : 9 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-29 06:40:58    C712_14 : 0 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 06:41:03    C712_22 : 3 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:41:08    C712_27 : 5 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:41:13    C712_29 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:41:20    C712_33 : 11 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-29 06:41:25    C712_35 : 3 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:41:30    C712_56 : 2 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:41:37    C712_59 : 7 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 06:41:43    C712_60 : 3 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-29 06:41:50    C712_69 : 4 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-29 06:41:57    C712_74 : 6 opportunités · opportunités · 6 s · 2.3 Go
+2026-12-29 06:42:07    C712_75 : 11 opportunités · rapport et opportunités · 10 s · 2.4 Go
+2026-12-29 06:42:12    C712_76 : 4 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:42:17    C712_80 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:42:22    C712_83 : 7 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:42:27    C712_84 : 1 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 06:42:33    C712_93 : 2 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:42:35    C713_04 : 0 opportunités · inchangé · 3 s · 1.8 Go
+2026-12-29 06:42:38    C713_05 : 0 opportunités · inchangé · 3 s · 1.8 Go
+2026-12-29 06:42:42    C713_06 : 0 opportunités · inchangé · 4 s · 1.7 Go
+2026-12-29 06:42:54    C713_13 : 19 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 06:42:58    C713_16 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:43:03    C713_17 : 5 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 06:43:08    C713_25 : 2 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 06:43:14    C713_30 : 5 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:43:22    C713_33 : 17 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-29 06:43:32    C713_69 : 23 opportunités · rapport et opportunités · 10 s · 2.3 Go
+2026-12-29 06:43:40    C713_74 : 11 opportunités · rapport et opportunités · 8 s · 2.4 Go
+2026-12-29 06:43:57    C713_75 : 42 opportunités · rapport et opportunités · 17 s · 2.5 Go
+2026-12-29 06:44:04    C713_83 : 21 opportunités · rapport et opportunités · 8 s · 2.3 Go
+2026-12-29 06:44:10    C713_84 : 1 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:44:15    C713_87 : 2 opportunités · rapport et opportunités · 6 s · 2.5 Go
+2026-12-29 06:46:53    C713_FR : 589 opportunités · rapport et opportunités · 9 identifiants DECP raccourcis · 158 s · 2.0 Go
+2026-12-29 06:46:59    C714_16 : 1 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:47:05    C714_17 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:47:11    C714_25 : 0 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 06:47:15    C714_33 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:47:20    C714_87 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:47:25    C715_04 : 0 opportunités · inchangé · 4 s · 1.9 Go
+2026-12-29 06:47:29    C715_05 : 0 opportunités · inchangé · 4 s · 2.1 Go
+2026-12-29 06:47:34    C715_06 : 0 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-29 06:47:40    C715_13 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:47:46    C715_33 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:47:51    C715_69 : 3 opportunités · rapport et opportunités · 5 s · 2.2 Go
+2026-12-29 06:47:58    C715_74 : 0 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-29 06:48:03    C715_75 : 3 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:48:09    C715_83 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:48:14    C715_84 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:48:31    C720_95 : 0 opportunités · rapport et opportunités · 16 s · 2.3 Go
+2026-12-29 06:48:34    C722_40 : 6 opportunités · inchangé · 3 s · 2.3 Go
+2026-12-29 06:48:39    C722_76 : 30 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:48:43    C722_95 : 8 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:48:51    C728_69 : 2 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-29 06:48:59    C728_75 : 2 opportunités · inchangé · 8 s · 2.2 Go
+2026-12-29 06:49:05    C740_04 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-29 06:49:10    C740_05 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-29 06:49:16    C740_06 : 0 opportunités · inchangé · 6 s · 1.7 Go
+2026-12-29 06:49:18    C740_13 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 64.0 MiB (1.6 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C740', '13']' returned non-zero exit status 1.
+ · 2.2 Go
+2026-12-29 06:49:24    C740_14 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:49:30    C740_22 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:49:36    C740_27 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:49:42    C740_29 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-29 06:49:48    C740_35 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-29 06:49:54    C740_56 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-29 06:50:00    C740_59 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:50:06    C740_60 : 0 opportunités · inchangé · 6 s · 1.9 Go
+2026-12-29 06:50:13    C740_75 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-29 06:50:19    C740_76 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:50:25    C740_80 : 0 opportunités · inchangé · 6 s · 2.0 Go
+2026-12-29 06:50:31    C740_83 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:50:37    C740_84 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:50:43    C740_93 : 0 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:50:50    C741_14 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-29 06:50:57    C741_22 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-29 06:51:04    C741_27 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-29 06:51:10    C741_29 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-29 06:51:17    C741_35 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-29 06:51:24    C741_56 : 0 opportunités · inchangé · 7 s · 1.8 Go
+2026-12-29 06:51:31    C741_59 : 0 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-29 06:51:38    C741_60 : 0 opportunités · inchangé · 7 s · 2.1 Go
+2026-12-29 06:51:46    C741_75 : 0 opportunités · inchangé · 8 s · 2.3 Go
+2026-12-29 06:51:53    C741_76 : 0 opportunités · inchangé · 7 s · 1.9 Go
+2026-12-29 06:51:59    C741_80 : 0 opportunités · inchangé · 7 s · 2.0 Go
+2026-12-29 06:52:06    C741_93 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-29 06:52:11    C742_14 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:52:17    C742_22 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:52:24    C742_27 : 0 opportunités · inchangé · 7 s · 2.2 Go
+2026-12-29 06:52:29    C742_29 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:52:34    C742_35 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:52:39    C742_56 : 0 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 06:52:48    C742_59 : 0 opportunités · inchangé · 9 s · 2.2 Go
+2026-12-29 06:52:57    C742_60 : 0 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-29 06:53:03    C742_75 : 0 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:53:08    C742_76 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:53:17    C742_80 : 0 opportunités · inchangé · 9 s · 2.4 Go
+2026-12-29 06:53:23    C742_93 : 0 opportunités · inchangé · 5 s · 2.3 Go
+2026-12-29 06:53:30    C747_02 : 22 opportunités · rapport et opportunités · 7 s · 1.8 Go
+2026-12-29 06:53:38    C747_59 : 22 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-29 06:53:46    C747_60 : 22 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-29 06:53:53    C747_62 : 22 opportunités · inchangé · 8 s · 2.4 Go
+2026-12-29 06:54:01    C747_80 : 22 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-29 06:54:06    C772_01 : 2 opportunités · inchangé · 5 s · 1.9 Go
+2026-12-29 06:54:11    C772_03 : 0 opportunités · inchangé · 5 s · 2.0 Go
+2026-12-29 06:54:16    C772_07 : 2 opportunités · inchangé · 5 s · 1.8 Go
+2026-12-29 06:54:22    C772_14 : 1 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:54:28    C772_15 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-29 06:54:35    C772_21 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:54:41    C772_25 : 1 opportunités · rapport et opportunités · 7 s · 2.3 Go
+2026-12-29 06:54:47    C772_26 : 2 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:54:54    C772_38 : 4 opportunités · inchangé · 7 s · 2.3 Go
+2026-12-29 06:55:00    C772_39 : 3 opportunités · rapport et opportunités · 6 s · 2.2 Go
+2026-12-29 06:55:07    C772_42 : 2 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:55:13    C772_43 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-29 06:55:20    C772_58 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:55:26    C772_63 : 3 opportunités · inchangé · 6 s · 2.1 Go
+2026-12-29 06:55:30    C772_69 : 2 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:55:36    C772_70 : 0 opportunités · rapport et opportunités · 6 s · 2.2 Go
+2026-12-29 06:55:43    C772_71 : 0 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:55:46    C772_73 : 2 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-29 06:55:49    C772_74 : 3 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:55:55    C772_76 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 06:56:01    C772_83 : 8 opportunités · rapport et opportunités · 5 s · 2.3 Go
+2026-12-29 06:56:07    C772_89 : 0 opportunités · rapport et opportunités · 6 s · 2.3 Go
+2026-12-29 06:56:13    C772_90 : 0 opportunités · rapport et opportunités · 6 s · 2.1 Go
+2026-12-29 06:56:17    C772_93 : 1 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 06:58:14    C772_FR : 204 opportunités · rapport et opportunités · 117 s · 1.8 Go
+2026-12-29 06:58:20    C794_40 : 0 opportunités · inchangé · 6 s · 2.2 Go
+2026-12-29 06:58:36    C794_FR : 127 opportunités · rapport et opportunités · 1 identifiant DECP raccourci · 16 s · 1.9 Go
+2026-12-29 06:58:41    C805_34 : 7 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:58:46    C805_94 : 2 opportunités · rapport et opportunités · 5 s · 2.5 Go
+2026-12-29 06:58:51    C921_15 : 0 opportunités · inchangé · 5 s · 2.2 Go
+2026-12-29 06:58:57    C921_59 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:03    C921_62 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:06    C921_69 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · ur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'C921', '69']' returned non-zero exit status 1.
+ · 2.4 Go
+2026-12-29 06:59:12    C923_07 : 0 opportunités · rapport et opportunités · 6 s · 1.9 Go
+2026-12-29 06:59:19    C923_11 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:25    C923_13 : 0 opportunités · inchangé · 6 s · 2.3 Go
+2026-12-29 06:59:29    C923_30 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 06:59:33    C923_34 : 1 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:59:40    C923_75 : 4 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 06:59:44    C923_77 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 06:59:53    C923_78 : 1 opportunités · rapport et opportunités · 9 s · 2.3 Go
+2026-12-29 07:00:02    C923_84 : 4 opportunités · inchangé · 9 s · 2.3 Go
+2026-12-29 07:00:06    C923_91 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 07:00:10    C923_92 : 0 opportunités · inchangé · 4 s · 2.4 Go
+2026-12-29 07:00:14    C923_93 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 07:00:18    C923_94 : 0 opportunités · inchangé · 4 s · 2.5 Go
+2026-12-29 07:00:22    C923_95 : 0 opportunités · inchangé · 4 s · 2.3 Go
+2026-12-29 07:00:26    M01_01 : 7 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-29 07:00:47    M01_03 : 5 opportunités · rapport et opportunités · 20 s · 2.9 Go
+2026-12-29 07:00:51    M01_04 : 4 opportunités · inchangé · 4 s · 2.6 Go
+2026-12-29 07:01:10    M01_07 : 2 opportunités · rapport et opportunités · 19 s · 3.0 Go
+2026-12-29 07:01:18    M01_14 : 11 opportunités · opportunités · 8 s · 3.0 Go
+2026-12-29 07:01:39    M01_15 : 0 opportunités · rapport et opportunités · 21 s · 3.0 Go
+2026-12-29 07:01:59    M01_16 : 4 opportunités · rapport et opportunités · 20 s · 2.9 Go
+2026-12-29 07:02:08    M01_17 : 11 opportunités · opportunités · 8 s · 2.9 Go
+2026-12-29 07:02:15    M01_21 : 17 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:02:34    M01_24 : 1 opportunités · rapport et opportunités · 19 s · 3.1 Go
+2026-12-29 07:02:41    M01_25 : 7 opportunités · inchangé · 7 s · 3.1 Go
+2026-12-29 07:02:48    M01_26 : 12 opportunités · inchangé · 7 s · 3.1 Go
+2026-12-29 07:02:55    M01_27 : 4 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-29 07:03:06    M01_31 : 20 opportunités · rapport et opportunités · 11 s · 3.1 Go
+2026-12-29 07:03:15    M01_35 : 29 opportunités · inchangé · 8 s · 3.1 Go
+2026-12-29 07:03:24    M01_38 : 19 opportunités · inchangé · 9 s · 3.0 Go
+2026-12-29 07:03:40    M01_39 : 7 opportunités · inchangé · 16 s · 3.1 Go
+2026-12-29 07:03:47    M01_42 : 12 opportunités · inchangé · 8 s · 3.0 Go
+2026-12-29 07:04:09    M01_43 : 1 opportunités · rapport et opportunités · 22 s · 2.9 Go
+2026-12-29 07:04:15    M01_58 : 6 opportunités · inchangé · 6 s · 3.1 Go
+2026-12-29 07:04:22    M01_59 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: failed to allocate data of size 128.0 MiB (1.5 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M01', '59']' returned non-zero exit status 1.
+ · 2.9 Go
+2026-12-29 07:04:30    M01_63 : 6 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:04:42    M01_69 : 49 opportunités · rapport et opportunités · 12 s · 3.0 Go
+2026-12-29 07:04:58    M01_70 : 2 opportunités · opportunités · 17 s · 2.9 Go
+2026-12-29 07:05:05    M01_71 : 7 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:05:14    M01_73 : 17 opportunités · rapport et opportunités · 9 s · 3.0 Go
+2026-12-29 07:05:22    M01_74 : 20 opportunités · inchangé · 8 s · 2.9 Go
+2026-12-29 07:05:40    M01_75 : 71 opportunités · rapport et opportunités · 18 s · 2.9 Go
+2026-12-29 07:05:49    M01_76 : 14 opportunités · inchangé · 9 s · 2.9 Go
+2026-12-29 07:06:04    M01_77 : 27 opportunités · rapport et opportunités · 15 s · 3.1 Go
+2026-12-29 07:06:16    M01_83 : 24 opportunités · rapport et opportunités · 12 s · 3.2 Go
+2026-12-29 07:06:22    M01_89 : 3 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:06:38    M01_90 : 2 opportunités · inchangé · 16 s · 2.9 Go
+2026-12-29 07:06:49    M01_92 : 21 opportunités · inchangé · 11 s · 3.0 Go
+2026-12-29 07:07:00    M01_93 : 30 opportunités · inchangé · 11 s · 3.0 Go
+2026-12-29 07:07:09    M01_94 : 19 opportunités · inchangé · 9 s · 3.0 Go
+2026-12-29 07:08:46    M01_FR : 1221 opportunités · rapport et opportunités · 97 s · 3.2 Go
+2026-12-29 07:08:55    M02_02 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:09:20    M02_27 : 193 opportunités · inchangé · 25 s · 3.0 Go
+2026-12-29 07:09:32    M02_59 : 9 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:09:44    M02_60 : 2 opportunités · inchangé · 12 s · 2.8 Go
+2026-12-29 07:09:56    M02_62 : 3 opportunités · inchangé · 12 s · 3.0 Go
+2026-12-29 07:10:00    M02_75 : ÉCHEC CAUSE : _duckdb.OutOfMemoryException: Out of Memory Error: could not allocate block of size 4.0 KiB (1.6 GiB/1.6 GiB used) · eur/generer.py", line 53, in <module>
+    B, n = extraire(zone_imposee)
+           ~~~~~~~~^^^^^^^^^^^^^^
+  File "/srv/tenderhit/entrepot/execution/moteur/generer.py", line 41, in extraire
+    subprocess.run([py, str(HERE / 'extract.py'), mid, dep] + ([f'--zone={zone}'] if zone else []), check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/srv/tenderhit/env/bin/python', '/srv/tenderhit/entrepot/execution/moteur/extract.py', 'M02', '75']' returned non-zero exit status 1.
+ · 2.6 Go
+2026-12-29 07:10:13    M02_77 : 6 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:10:26    M02_78 : 3 opportunités · inchangé · 13 s · 3.0 Go
+2026-12-29 07:10:37    M02_80 : 0 opportunités · inchangé · 11 s · 2.8 Go
+2026-12-29 07:10:50    M02_91 : 8 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:11:04    M02_92 : 3 opportunités · inchangé · 14 s · 3.0 Go
+2026-12-29 07:11:17    M02_93 : 6 opportunités · inchangé · 13 s · 3.0 Go
+2026-12-29 07:11:30    M02_94 : 5 opportunités · inchangé · 13 s · 2.9 Go
+2026-12-29 07:11:43    M02_95 : 4 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:11:51    M03_76 : 3 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-29 07:12:01    M04_62 : 8 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-29 07:12:10    M04_76 : 5 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:12:15    M06_34 : 7 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 07:12:23    M07_59 : 26 opportunités · rapport et opportunités · 8 s · 2.9 Go
+2026-12-29 07:12:29    M07_76 : 6 opportunités · inchangé · 6 s · 2.7 Go
+2026-12-29 07:12:34    M08_76 : 8 opportunités · inchangé · 5 s · 2.4 Go
+2026-12-29 07:12:43    M08_81 : 0 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:12:53    M09_02 : 1 opportunités · rapport et opportunités · 10 s · 2.8 Go
+2026-12-29 07:13:00    M09_59 : 24 opportunités · inchangé · 6 s · 2.9 Go
+2026-12-29 07:13:12    M09_60 : 4 opportunités · rapport et opportunités · 12 s · 2.8 Go
+2026-12-29 07:13:19    M09_62 : 10 opportunités · rapport et opportunités · 7 s · 2.9 Go
+2026-12-29 07:13:31    M09_80 : 2 opportunités · rapport et opportunités · 12 s · 2.7 Go
+2026-12-29 07:13:34    M12_01 : 8 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-29 07:13:45    M12_02 : 2 opportunités · rapport et opportunités · 11 s · 2.7 Go
+2026-12-29 07:13:57    M12_03 : 4 opportunités · rapport et opportunités · 12 s · 2.7 Go
+2026-12-29 07:14:09    M12_07 : 1 opportunités · rapport et opportunités · 12 s · 2.8 Go
+2026-12-29 07:14:22    M12_15 : 1 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:14:26    M12_26 : 5 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 07:14:32    M12_38 : 14 opportunités · rapport et opportunités · 6 s · 2.5 Go
+2026-12-29 07:14:37    M12_42 : 4 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 07:14:51    M12_43 : 1 opportunités · rapport et opportunités · 13 s · 2.7 Go
+2026-12-29 07:14:59    M12_59 : 57 opportunités · opportunités · 8 s · 2.6 Go
+2026-12-29 07:15:04    M12_60 : 13 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 07:15:09    M12_62 : 18 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 07:15:14    M12_63 : 6 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 07:15:21    M12_69 : 36 opportunités · rapport et opportunités · 7 s · 2.6 Go
+2026-12-29 07:15:26    M12_73 : 6 opportunités · inchangé · 5 s · 2.6 Go
+2026-12-29 07:15:31    M12_74 : 14 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 07:15:36    M12_80 : 3 opportunités · inchangé · 5 s · 2.5 Go
+2026-12-29 07:15:42    M12_83 : 13 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:15:48    M12_93 : 25 opportunités · rapport et opportunités · 7 s · 2.6 Go
+2026-12-29 07:15:55    M14_38 : 33 opportunités · rapport et opportunités · 7 s · 2.5 Go
+2026-12-29 07:16:05    M17_94 : 1 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-29 07:16:12    M21_69 : 7 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:16:17    M21_85 : 8 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-29 07:16:20    M22_01 : 1 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-29 07:16:32    M22_05 : 0 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-29 07:16:48    M22_07 : 0 opportunités · inchangé · 16 s · 2.6 Go
+2026-12-29 07:17:02    M22_08 : 1 opportunités · rapport et opportunités · 14 s · 2.7 Go
+2026-12-29 07:17:18    M22_10 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:17:33    M22_11 : 0 opportunités · inchangé · 16 s · 2.7 Go
+2026-12-29 07:17:48    M22_14 : 1 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-29 07:18:05    M22_16 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-29 07:18:21    M22_17 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:18:35    M22_21 : 2 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:18:51    M22_24 : 1 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-29 07:19:10    M22_26 : 0 opportunités · inchangé · 19 s · 2.6 Go
+2026-12-29 07:19:24    M22_27 : 1 opportunités · inchangé · 14 s · 2.6 Go
+2026-12-29 07:19:39    M22_35 : 0 opportunités · rapport et opportunités · 15 s · 2.8 Go
+2026-12-29 07:19:52    M22_37 : 0 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:20:00    M22_38 : 6 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:20:06    M22_42 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:20:21    M22_50 : 0 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-29 07:20:37    M22_51 : 1 opportunités · rapport et opportunités · 16 s · 2.6 Go
+2026-12-29 07:20:53    M22_52 : 0 opportunités · rapport et opportunités · 16 s · 2.6 Go
+2026-12-29 07:21:10    M22_54 : 1 opportunités · rapport et opportunités · 17 s · 2.6 Go
+2026-12-29 07:21:25    M22_55 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:21:42    M22_57 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-29 07:21:57    M22_60 : 0 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-29 07:22:12    M22_61 : 1 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-29 07:22:20    M22_67 : 4 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:22:26    M22_68 : 4 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:22:35    M22_69 : 7 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:22:49    M22_71 : 3 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-29 07:22:56    M22_74 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:23:07    M22_75 : 16 opportunités · rapport et opportunités · 11 s · 2.9 Go
+2026-12-29 07:23:22    M22_76 : 3 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-29 07:23:44    M22_78 : 5 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-29 07:23:59    M22_80 : 1 opportunités · inchangé · 15 s · 2.9 Go
+2026-12-29 07:24:07    M22_83 : 3 opportunités · inchangé · 8 s · 2.8 Go
+2026-12-29 07:24:23    M22_87 : 2 opportunités · rapport et opportunités · 16 s · 2.8 Go
+2026-12-29 07:24:39    M22_88 : 0 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-29 07:24:46    M22_91 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:24:53    M22_92 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:25:03    M22_93 : 5 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-29 07:25:10    M22_94 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:25:33    M22_95 : 11 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-29 07:28:41    M22_FR : 178 opportunités · rapport et opportunités · 189 s · 2.7 Go
+2026-12-29 07:28:48    M23_21 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:28:55    M23_27 : 1 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:29:05    M23_35 : 6 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:29:13    M23_44 : 5 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-29 07:29:22    M23_76 : 5 opportunités · inchangé · 9 s · 2.8 Go
+2026-12-29 07:29:26    M24_01 : 4 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-29 07:29:35    M24_33 : 14 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:29:46    M24_69 : 15 opportunités · rapport et opportunités · 10 s · 2.7 Go
+2026-12-29 07:29:54    M24_76 : 7 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:33:34    M24_FR : 291 opportunités · rapport et opportunités · 220 s · 2.7 Go
+2026-12-29 07:33:38    M25_06 : 0 opportunités · inchangé · 4 s · 2.0 Go
+2026-12-29 07:33:44    M25_27 : 2 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:33:50    M25_37 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 07:33:58    M25_76 : 7 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-29 07:34:06    M28_34 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:34:12    M28_37 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:34:19    M28_50 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:34:29    M28_59 : 10 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-29 07:34:36    M28_62 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-29 07:34:42    M28_971 : 3 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:34:55    M29_01 : 0 opportunités · inchangé · 13 s · 2.5 Go
+2026-12-29 07:35:09    M29_03 : 0 opportunités · inchangé · 13 s · 2.4 Go
+2026-12-29 07:35:22    M29_07 : 0 opportunités · inchangé · 13 s · 2.4 Go
+2026-12-29 07:35:38    M29_15 : 0 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-29 07:35:54    M29_26 : 0 opportunités · inchangé · 16 s · 2.4 Go
+2026-12-29 07:36:11    M29_38 : 0 opportunités · inchangé · 17 s · 2.4 Go
+2026-12-29 07:36:28    M29_42 : 0 opportunités · inchangé · 17 s · 2.5 Go
+2026-12-29 07:36:43    M29_43 : 0 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-29 07:36:59    M29_63 : 0 opportunités · inchangé · 15 s · 2.5 Go
+2026-12-29 07:37:06    M29_69 : 1 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:37:22    M29_73 : 0 opportunités · inchangé · 16 s · 2.5 Go
+2026-12-29 07:37:38    M29_74 : 0 opportunités · inchangé · 16 s · 2.4 Go
+2026-12-29 07:37:52    M29_83 : 0 opportunités · inchangé · 14 s · 2.4 Go
+2026-12-29 07:38:13    M29_93 : 2 opportunités · rapport et opportunités · 21 s · 2.4 Go
+2026-12-29 07:38:22    M30_13 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:38:32    M30_33 : 17 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:38:40    M30_44 : 9 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:38:51    M30_69 : 17 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:39:03    M30_75 : 28 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-29 07:39:11    M30_77 : 5 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:39:19    M30_85 : 12 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-29 07:39:26    M30_94 : 5 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:39:35    M31_13 : 10 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:39:39    M33_01 : 5 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-29 07:39:46    M33_14 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:39:53    M33_27 : 1 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:02    M33_38 : 8 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:40:09    M33_42 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:40:16    M33_50 : 2 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:23    M33_61 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 07:40:34    M33_69 : 17 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-29 07:40:41    M33_71 : 3 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:49    M33_76 : 8 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-29 07:40:57    M33_85 : 10 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-29 07:45:03    M33_FR : 440 opportunités · rapport et opportunités · 246 s · 2.9 Go
+2026-12-29 07:45:15    M34_33 : 27 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:25    M37_13 : 11 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:32    M37_17 : 11 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:45:43    M37_33 : 18 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:56    M37_59 : 12 opportunités · rapport et opportunités · 13 s · 2.5 Go
+2026-12-29 07:46:04    M37_63 : 9 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:46:17    M37_75 : 24 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:46:26    M37_77 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-29 07:46:34    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:46:46    M39_13 : 14 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-29 07:46:59    M39_33 : 21 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:47:10    M40_05 : 0 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:47:17    M40_76 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:47:30    M44_01 : 0 opportunités · inchangé · 13 s · 2.5 Go
+2026-12-29 07:47:37    M44_69 : 0 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:47:48    P1005_14 : 2 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-29 07:47:57    P1005_22 : 11 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-29 07:48:06    P1005_27 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:16    P1005_29 : 9 opportunités · rapport et opportunités · 10 s · 2.9 Go
+2026-12-29 07:48:27    P1005_35 : 15 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:48:36    P1005_56 : 4 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:51    P1005_59 : 17 opportunités · opportunités · 16 s · 2.3 Go
+2026-12-29 07:49:01    P1005_60 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:49:26    P1005_75 : 42 opportunités · rapport et opportunités · 25 s · 2.4 Go
+2026-12-29 07:49:37    P1005_76 : 5 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-29 07:49:46    P1005_80 : 2 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:49:59    P1005_93 : 11 opportunités · inchangé · 13 s · 2.3 Go
+2026-12-29 07:51:04    P1006_01 : 0 opportunités · inchangé · 65 s · 4.8 Go
+2026-12-29 07:52:15    P1006_69 : 0 opportunités · inchangé · 71 s · 5.2 Go
+2026-12-29 07:53:28    P1007_38 : 16 opportunités · opportunités · 73 s · 5.0 Go
+2026-12-29 07:53:36    P1008_27 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:53:57    P1008_75 : 27 opportunités · rapport et opportunités · 21 s · 2.3 Go
+2026-12-29 07:54:09    P1008_77 : 21 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-29 07:54:20    P1008_78 : 10 opportunités · inchangé · 11 s · 2.2 Go
+2026-12-29 07:54:31    P1008_91 : 22 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-29 07:54:43    P1008_92 : 11 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-29 07:54:55    P1008_93 : 14 opportunités · opportunités · 12 s · 2.2 Go
+2026-12-29 07:55:07    P1008_94 : 11 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-29 07:55:18    P1008_95 : 9 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:55:31    P1009_33 : 5 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    P1010_33 : 17 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    mémoire par couple : pic 5.2 Go sur P1006_69 · puis P1007_38 5.0 Go, P1006_01 4.8 Go, M01_83 3.2 Go, M01_FR 3.2 Go
+2026-12-29 07:55:46    marché précédent : 80 appel(s) d'offres calculé(s) aujourd'hui, 6319 déjà en mémoire
+2026-12-29 07:55:49    contrats des chaînes : 56 envoyé(s), 10 retiré(s), 4029 cité(s) au total
+2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
