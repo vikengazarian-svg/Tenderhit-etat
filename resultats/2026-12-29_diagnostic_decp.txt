@@ -1,2 +1,590 @@
 # diagnostic
-En cours depuis 29/12 09:44
+Lancée le 29/12/2026 09:44, finie le 29/12/2026 09:44, code 0
+
+# Diagnostic du 29/12/2026 09:44
+Publication : EN SERVICE (publie sur le site)
+
+## Tâches planifiées
+```
+NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
+Wed 2026-12-30 05:45:00 CET    20h Tue 2026-12-29 05:45:01 CET 3h 59min ago tenderhit-purge.timer    tenderhit-purge.service
+Wed 2026-12-30 06:30:00 CET    20h Tue 2026-12-29 06:30:04 CET 3h 13min ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET            - tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Tue 2026-12-29 09:44:00 CET       3s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Tue 2026-12-29 09:44:00 CET       3s ago tenderhit-relais.timer   tenderhit-relais.service
+
+5 timers listed.
+
+```
+
+## État des services
+```
+● tenderhit-purge.timer - Tenderhit - purge du disque chaque jour à 5 h 45
+     Loaded: loaded (/etc/systemd/system/tenderhit-purge.timer; enabled; preset: enabled)
+     Active: active (waiting) since Sat 2026-12-26 04:30:13 CET; 3 days ago
+    Trigger: Wed 2026-12-30 05:45:00 CET; 20h left
+   Triggers: ● tenderhit-purge.service
+
+● tenderhit-relais.timer - Tenderhit - relais GitHub toutes les 2 minutes
+     Loaded: loaded (/etc/systemd/system/tenderhit-relais.timer; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-12-26 04:30:13 CET; 3 days ago
+    Trigger: n/a
+   Triggers: ● tenderhit-relais.service
+
+● tenderhit-collecte.timer - Tenderhit - appels d'offres, collecte BOAMP chaque jour à 6 h 30
+     Loaded: loaded (/etc/systemd/system/tenderhit-collecte.timer; enabled; preset: enabled)
+     Active: active (waiting) since Sat 2026-12-26 04:30:13 CET; 3 days ago
+    Trigger: Wed 2026-12-30 06:30:00 CET; 20h left
+   Triggers: ● tenderhit-collecte.service
+
+● tenderhit-demandes.timer - Tenderhit - demandes des clients, chaque minute
+     Loaded: loaded (/etc/systemd/system/tenderhit-demandes.timer; enabled; preset: enabled)
+     Active: active (waiting) since Sat 2026-12-26 04:30:13 CET; 3 days ago
+    Trigger: Tue 2026-12-29 09:45:00 CET; 56s left
+   Triggers: ● tenderhit-demandes.service
+
+● tenderhit-hebdo.timer - Tenderhit - DECP hebdomadaire, samedi 3 h
+     Loaded: loaded (/etc/systemd/system/tenderhit-hebdo.timer; enabled; preset: enabled)
+     Active: active (waiting) since Sat 2026-12-26 04:30:13 CET; 3 days ago
+    Trigger: Sat 2027-01-02 03:00:00 CET; 3 days left
+   Triggers: ● tenderhit-hebdo.service
+
+× tenderhit-collecte.service - Tenderhit moteur V2 - collecte
+     Loaded: loaded (/etc/systemd/system/tenderhit-collecte.service; static)
+     Active: failed (Result: exit-code) since Tue 2026-12-29 08:00:57 CET; 1h 43min ago
+TriggeredBy: ● tenderhit-collecte.timer
+    Process: 88532 ExecStart=/srv/tenderhit/env/bin/python /srv/tenderhit/moteur/lancer_production.py collecte (code=exited, status=1/FAILURE)
+   Main PID: 88532 (code=exited, status=1/FAILURE)
+        CPU: 2h 6min 33.352s
+
+● tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)
+     Loaded: loaded (/etc/systemd/system/tenderhit-relais.service; static)
+     Active: activating (start) since Tue 2026-12-29 09:44:00 CET; 3s ago
+TriggeredBy: ● tenderhit-relais.timer
+   Main PID: 101191 (python)
+      Tasks: 2 (limit: 9256)
+     Memory: 10.4M (peak: 12.5M)
+        CPU: 286ms
+     CGroup: /system.slice/tenderhit-relais.service
+             ├─101191 /srv/tenderhit/env/bin/python /usr/local/lib/tenderhit/relais.py
+             └─101216 systemctl status "tenderhit-*" --no-pager -n 0
+
+```
+
+## Journal système (200 lignes)
+```
+Dec 29 09:00:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:00:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:00:06 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:00:06 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:01:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:01:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:01:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:02:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:02:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:02:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:02:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:02:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:02:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:03:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:03:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:03:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:04:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:04:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:04:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:04:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:04:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:04:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:05:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:05:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:05:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:06:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:06:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:06:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:06:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:06:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:06:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:07:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:07:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:07:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:08:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:08:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:08:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:08:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:08:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:08:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:09:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:09:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:09:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:10:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:10:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:10:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:10:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:10:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:10:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:11:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:11:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:11:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:12:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:12:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:12:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:12:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:12:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:12:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:13:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:13:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:13:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:14:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:14:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:14:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:14:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:14:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:14:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:15:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:15:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:15:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:16:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:16:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:16:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:16:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:16:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:16:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:17:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:17:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:17:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:18:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:18:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:18:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:18:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:18:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:18:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:19:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:19:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:19:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:20:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:20:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:20:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:20:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:20:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:20:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:21:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:21:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:21:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:22:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:22:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:22:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:22:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:22:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:22:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:23:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:23:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:23:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:24:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:24:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:24:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:24:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:24:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:24:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:25:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:25:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:25:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:26:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:26:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:26:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:26:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:26:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:26:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:27:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:27:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:27:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:28:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:28:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:28:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:28:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:28:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:28:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:29:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:29:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:29:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:30:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:30:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:30:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:30:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:30:06 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:30:06 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:31:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:31:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:31:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:32:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:32:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:32:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:32:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:32:04 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:32:04 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:33:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:33:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:33:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:34:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:34:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:34:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:34:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:34:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:34:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:35:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:35:05 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:35:05 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:36:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes)...
+Dec 29 09:36:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tenderhit moteur V2 - demandes...
+Dec 29 09:36:03 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-relais.service: Deactivated successfully.
+Dec 29 09:36:03 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-relais.service - Tenderhit - relais GitHub (état du serveur, commandes).
+Dec 29 09:36:06 b3-8-2026-10-17-15-30 systemd[1]: tenderhit-demandes.service: Deactivated successfully.
+Dec 29 09:36:06 b3-8-2026-10-17-15-30 systemd[1]: Finished tenderhit-demandes.service - Tenderhit moteur V2 - demandes.
+Dec 29 09:37:01 b3-8-2026-10-17-15-30 systemd[1]: Starting tenderhit-demandes.service - Tend
+```
+
+## Mémoire
+```
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       501Mi       4.4Gi       996Ki       3.0Gi       7.1Gi
+Swap:          4.0Gi       268Ki       4.0Gi
+
+```
+
+## Disque
+```
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        48G   20G   28G  42% /
+
+```
+
+## Processus
+```
+    PID     ELAPSED %CPU %MEM   RSS CMD
+   2519  3-03:25:41  0.0  0.8 69408 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+    311  3-05:13:56  0.0  0.7 58572 /usr/lib/systemd/systemd-journald
+ 101111       04:02  0.0  0.5 45836 /usr/libexec/fwupd/fwupd
+    365  3-05:13:56  0.0  0.3 27456 /sbin/multipathd -d -s
+    798  3-05:13:51  0.0  0.2 23224 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+ 101191       00:04  1.3  0.2 18712 /srv/tenderhit/env/bin/python /usr/local/lib/tenderhit/relais.py
+    774  3-05:13:51  0.0  0.1 13800 /usr/libexec/udisks2/udisksd
+      1  3-05:13:59  0.0  0.1 13480 /sbin/init
+    684  3-05:13:54  0.0  0.1 13144 /usr/lib/systemd/systemd-resolved
+   2510  3-03:25:42  0.0  0.1 12856 /usr/sbin/ModemManager
+    697  3-05:13:54  0.0  0.1  9508 /usr/lib/systemd/systemd-networkd
+    966  3-05:10:51  0.0  0.1  8244 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+   2496  3-03:25:42  0.0  0.1  8200 /usr/lib/polkit-1/polkitd --no-debug
+    761  3-05:13:51  0.0  0.1  8120 /usr/lib/systemd/systemd-logind
+    382  3-05:13:56  0.0  0.0  7916 /usr/lib/systemd/systemd-udevd
+    685  3-05:13:54  0.0  0.0  7908 /usr/lib/systemd/systemd-timesyncd
+    779  3-05:13:51  0.0  0.0  6588 /usr/sbin/rsyslogd -n -iNONE
+    747  3-05:13:51  0.0  0.0  5740 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    754  3-05:13:51  0.0  0.0  4272 /usr/sbin/qemu-ga
+ 101221       00:00  0.0  0.0  4248 ps -eo pid,etime,%cpu,%mem,rss,cmd --sort=-rss
+    746  3-05:13:51  0.0  0.0  2752 /usr/sbin/cron -f -P
+    819  3-05:13:51  0.0  0.0  2160 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 - vt220
+    855  3-05:13:51  0.0  0.0  2104 /sbin/agetty -o -p -- \u --noclear - linux
+      2  3-05:13:59  0.0  0.0     0 [kthreadd]
+      3  3-05:13:59  0.0  0.0     0 [pool_workqueue_release]
+      4  3-05:13:59  0.0  0.0     0 [kworker/R-rcu_g]
+      5  3-05:13:59  0.0  0.0     0 [kworker/R-rcu_p]
+      6  3-05:13:59  0.0  0.0     0 [kworker/R-slub_]
+      7  3-05:13:59  0.0  0.0     0 [kworker/R-netns]
+     10  3-05:13:59  0.0  0.0     0 [kworker/0:0H-events_highpri]
+     11  3-05:13:59  0.0  0.0     0 [kworker/u4:0-ipv6_addrconf]
+     12  3-05:13:59  0.0  0.0     0 [kworker/R-mm_pe]
+     13  3-05:13:59  0.0  0.0     0 [rcu_tasks_kthread]
+     14  3-05:13:59  0.0  0.0     0 [rcu_tasks_rude_kthread]
+     15  3-05:13:59  0.0  0.0     0 [rcu_tasks_trace_kthread]
+     16  3-05:13:59  0.0  0.0     0 [ksoftirqd/0]
+     17  3-05:13:59  0.0  0.0     0 [rcu_preempt]
+     18  3-05:13:59  0.0  0.0     0 [migration/0]
+     19  3-05:13:59  0.0  0.0     0 [idle_inject/0]
+     20  3-05:13:59  0.0  0.0     0 [cpuhp/0]
+     21  3-05:13:59  0.0  0.0     0 [cpuhp/1]
+     22  3-05:13:59  0.0  0.0     0 [idle_inject/1]
+     23  3-05:13:59  0.0  0.0     0 [migration/1]
+     24  3-05:13:59  0.0  0.0     0 [ksoftirqd/1]
+     26  3-05:13:59  0.0  0.0     0 [kworker/1:0H-events_highpri]
+     29  3-05:13:59  0.0  0.0     0 [kdevtmpfs]
+     30  3-05:13:59  0.0  0.0     0 [kworker/R-inet_]
+     31  3-05:13:59  0.0  0.0     0 [kauditd]
+     32  3-05:13:59  0.0  0.0     0 [khungtaskd]
+     33  3-05:13:59  0.0  0.0     0 [oom_reaper]
+     35  3-05:13:59  0.0  0.0     0 [kworker/R-write]
+     37  3-05:13:59  0.0  0.0     0 [kcompactd0]
+     38  3-05:13:59  0.0  0.0     0 [ksmd]
+     40  3-05:13:59  0.0  0.0     0 [khugepaged]
+     41  3-05:13:59  0.0  0.0     0 [kworker/R-kinte]
+     42  3-05:13:59  0.0  0.0     0 [kworker/R-kbloc]
+     43  3-05:13:59  0.0  0.0     0 [kworker/R-blkcg]
+     44  3-05:13:59  0.0  0.0     0 [irq/9-acpi]
+     45  3-05:13:59  0.0  0.0     0 [kworker/R-tpm_d]
+     46  3-05:13:59  0.0  0.0     0 [kworker/R-ata_s]
+     47  3-05:13:59  0.0  0.0     0 [kworker/R-md]
+     48  3-05:13:59  0.0  0.0     0 [kworker/R-md_bi]
+     49  3-05:13:59  0.0  0.0     0 [kworker/R-edac-]
+     50  3-05:13:59  0.0  0.0     0 [kworker/R-devfr]
+     51  3-05:13:59  0.0  0.0     0 [watchdogd]
+     53  3-05:13:59  0.0  0.0     0 [kworker/R-quota]
+     54  3-05:13:59  0.0  0.0     0 [kworker/1:1H-kblockd]
+     55  3-05:13:59  0.0  0.0     0 [kswapd0]
+     56  3-05:13:59  0.0  0.0     0 [ecryptfs-kthread]
+     57  3-05:13:59  0.0  0.0     0 [kworker/R-kthro]
+     58  3-05:13:59  0.0  0.0     0 [kworker/R-acpi_]
+     59  3-05:13:58  0.0  0.0     0 [scsi_eh_0]
+     60  3-05:13:58  0.0  0.0     0 [kworker/R-scsi_]
+     61  3-05:13:58  0.0  0.0     0 [scsi_eh_1]
+     62  3-05:13:58  0.0  0.0     0 [kworker/R-scsi_]
+     63  3-05:13:58  0.0  0.0     0 [scsi_eh_2]
+     64  3-05:13:58  0.0  0.0     0 [kworker/R-scsi_]
+     65  3-05:13:58  0.0  0.0     0 [kworker/u4:1-ext4-rsv-conversion]
+     67  3-05:13:58  0.0  0.0     0 [kworker/0:1H-kblockd]
+     69  3-05:13:58  0.0  0.0     0 [kworker/R-mld]
+     70  3-05:13:58  0.0  0.0     0 [kworker/R-ipv6_]
+     77  3-05:13:58  0.0  0.0     0 [kworker/R-kstrp]
+     80  3-05:13:58  0.0  0.0     0 [kworker/u7:0]
+     81  3-05:13:58  0.0  0.0     0 [kworker/u8:0]
+     82  3-05:13:58  0.0  0.0     0 [kworker/u9:0]
+     87  3-05:13:58  0.0  0.0     0 [kworker/R-crypt]
+     97  3-05:13:58  0.0  0.0     0 [kworker/R-charg]
+    195  3-05:13:57  0.0  0.0     0 [kworker/R-raid5]
+    235  3-05:13:56  0.0  0.0     0 [jbd2/sda1-8]
+    236  3-05:13:56  0.0  0.0     0 [kworker/R-ext4-]
+    306  3-05:13:56  0.0  0.0     0 [psimon]
+    333  3-05:13:56  0.0  0.0     0 [kworker/R-kmpat]
+    334  3-05:13:56  0.0  0.0     0 [kworker/R-kmpat]
+    386  3-05:13:55  0.0  0.0     0 [psimon]
+    468  3-05:13:55  0.0  0.0     0 [jbd2/sda16-8]
+    469  3-05:13:55  0.0  0.0     0 [kworker/R-ext4-]
+  15313  2-23:26:07  0.0  0.0     0 [kworker/R-tls-s]
+  99751    01:46:47  0.0  0.0     0 [kworker/u6:3-events_power_efficient]
+ 100301    01:08:47  0.0  0.0     0 [kworker/u6:1-writeback]
+ 100534       51:50  0.0  0.0     0 [kworker/u5:2-flush-8:0]
+ 100551       50:00  0.0  0.0     0 [kworker/0:0-mm_percpu_wq]
+ 100682       39:14  0.0  0.0     0 [kworker/u5:1-events_unbound]
+ 100892       23:00  0.0  0.0     0 [kworker/0:1-cgroup_offline]
+ 100910       22:00  0.0  0.0     0 [kworker/1:0-cgwb_release]
+ 100939       18:11  0.0  0.0     0 [kworker/u6:2-events_power_efficient]
+ 100961       16:54  0.0  0.0     0 [kworker/u5:3-events_unbound]
+ 100977       16:00  0.0  0.0     0 [kworker/1:3-cgroup_free]
+ 101008       12:17  0.0  0.0     0 [kworker/u6:4-events_unbound]
+ 101047       09:58  0.0  0.0     0 [kworker/1:2-cgroup_free]
+ 101133       04:00  0.0  0.0     0 [kworker/1:1-events]
+ 101145       02:32  0.0  0.0     0 [kworker/u5:0-flush-8:0]
+ 101189       00:57  0.0  0.0     0 [kworker/0:2-cgroup_free]
+
+```
+
+## Pare-feu
+```
+Status: active
+
+To                         Action      From
+--                         ------      ----
+OpenSSH                    ALLOW       Anywhere                  
+OpenSSH (v6)               ALLOW       Anywhere (v6)             
+
+
+```
+
+## Redémarrage requis
+```
+ls: cannot access '/var/run/reboot-required': No such file or directory
+
+```
+
+## Disque : dossiers et dernière purge
+```
+Mesure du 2026-12-29 05:45 :
+  entrepot/sources                            3.62 Go
+  entrepot/decp                               2.15 Go
+  entrepot/passes                             1.74 Go
+  entrepot/boamp                              1.45 Go
+  entrepot/execution                          0.86 Go
+  production/controles                        0.81 Go
+  parallele                                   0.35 Go
+  production/publies                          0.30 Go
+  entrepot/marche                             0.26 Go
+  entrepot/photographie                       0.23 Go
+  entrepot/contrats                           0.21 Go
+  entrepot/etiquettes                           38 Mo
+  entrepot/referentiel                          16 Mo
+  entrepot/mesures.jsonl                         4 Mo
+  production/(fichiers)                          4 Mo
+  entrepot/avis                                  3 Mo
+  logs                                           3 Mo
+  entrepot/sirene                                2 Mo
+  entrepot/tmp                                   1 Mo
+  entrepot/sources_temoin.jsonl                  0 Mo
+Croissance par dossier (depuis 2026-12-21, 8.0 j), en Go par semaine :
+  entrepot/passes                               +0.28
+  entrepot/boamp                                +0.01
+  entrepot/execution                            +0.01
+  entrepot/sources                              +0.01
+  production/publies                            +0.01
+Dernière purge (2026-12-29 05:45) : faite, 2 élément(s), 0.27 Go libérés · fusions 1 (0.0 Go) · photographies_controle 1 (0.27 Go)
+```
+
+## État du moteur
+```
+Couples en ligne suivis par le V2 : 459
+Dernière passe demandes : 2026-12-29 09:44:03  connexion OK, 0 couple(s) en attente : aucun
+Dernière passe collecte : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+Dernière passe hebdo    : 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées
+Dernière passe controle : 2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+
+```
+
+## Journal du moteur (150 lignes)
+```
+2026-12-29 07:15:42    M12_83 : 13 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:15:48    M12_93 : 25 opportunités · rapport et opportunités · 7 s · 2.6 Go
+2026-12-29 07:15:55    M14_38 : 33 opportunités · rapport et opportunités · 7 s · 2.5 Go
+2026-12-29 07:16:05    M17_94 : 1 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-29 07:16:12    M21_69 : 7 opportunités · inchangé · 7 s · 2.9 Go
+2026-12-29 07:16:17    M21_85 : 8 opportunités · inchangé · 5 s · 2.7 Go
+2026-12-29 07:16:20    M22_01 : 1 opportunités · inchangé · 3 s · 2.1 Go
+2026-12-29 07:16:32    M22_05 : 0 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-29 07:16:48    M22_07 : 0 opportunités · inchangé · 16 s · 2.6 Go
+2026-12-29 07:17:02    M22_08 : 1 opportunités · rapport et opportunités · 14 s · 2.7 Go
+2026-12-29 07:17:18    M22_10 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:17:33    M22_11 : 0 opportunités · inchangé · 16 s · 2.7 Go
+2026-12-29 07:17:48    M22_14 : 1 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-29 07:18:05    M22_16 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-29 07:18:21    M22_17 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:18:35    M22_21 : 2 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:18:51    M22_24 : 1 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-29 07:19:10    M22_26 : 0 opportunités · inchangé · 19 s · 2.6 Go
+2026-12-29 07:19:24    M22_27 : 1 opportunités · inchangé · 14 s · 2.6 Go
+2026-12-29 07:19:39    M22_35 : 0 opportunités · rapport et opportunités · 15 s · 2.8 Go
+2026-12-29 07:19:52    M22_37 : 0 opportunités · inchangé · 13 s · 2.8 Go
+2026-12-29 07:20:00    M22_38 : 6 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:20:06    M22_42 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:20:21    M22_50 : 0 opportunités · inchangé · 14 s · 2.7 Go
+2026-12-29 07:20:37    M22_51 : 1 opportunités · rapport et opportunités · 16 s · 2.6 Go
+2026-12-29 07:20:53    M22_52 : 0 opportunités · rapport et opportunités · 16 s · 2.6 Go
+2026-12-29 07:21:10    M22_54 : 1 opportunités · rapport et opportunités · 17 s · 2.6 Go
+2026-12-29 07:21:25    M22_55 : 0 opportunités · rapport et opportunités · 16 s · 2.7 Go
+2026-12-29 07:21:42    M22_57 : 1 opportunités · rapport et opportunités · 17 s · 2.7 Go
+2026-12-29 07:21:57    M22_60 : 0 opportunités · inchangé · 15 s · 2.6 Go
+2026-12-29 07:22:12    M22_61 : 1 opportunités · rapport et opportunités · 15 s · 2.7 Go
+2026-12-29 07:22:20    M22_67 : 4 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:22:26    M22_68 : 4 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:22:35    M22_69 : 7 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:22:49    M22_71 : 3 opportunités · inchangé · 14 s · 2.8 Go
+2026-12-29 07:22:56    M22_74 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:23:07    M22_75 : 16 opportunités · rapport et opportunités · 11 s · 2.9 Go
+2026-12-29 07:23:22    M22_76 : 3 opportunités · inchangé · 15 s · 2.7 Go
+2026-12-29 07:23:44    M22_78 : 5 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-29 07:23:59    M22_80 : 1 opportunités · inchangé · 15 s · 2.9 Go
+2026-12-29 07:24:07    M22_83 : 3 opportunités · inchangé · 8 s · 2.8 Go
+2026-12-29 07:24:23    M22_87 : 2 opportunités · rapport et opportunités · 16 s · 2.8 Go
+2026-12-29 07:24:39    M22_88 : 0 opportunités · rapport et opportunités · 16 s · 2.9 Go
+2026-12-29 07:24:46    M22_91 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:24:53    M22_92 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:25:03    M22_93 : 5 opportunités · rapport et opportunités · 9 s · 2.6 Go
+2026-12-29 07:25:10    M22_94 : 4 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:25:33    M22_95 : 11 opportunités · rapport et opportunités · 23 s · 2.7 Go
+2026-12-29 07:28:41    M22_FR : 178 opportunités · rapport et opportunités · 189 s · 2.7 Go
+2026-12-29 07:28:48    M23_21 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:28:55    M23_27 : 1 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:29:05    M23_35 : 6 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:29:13    M23_44 : 5 opportunités · inchangé · 9 s · 2.7 Go
+2026-12-29 07:29:22    M23_76 : 5 opportunités · inchangé · 9 s · 2.8 Go
+2026-12-29 07:29:26    M24_01 : 4 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-29 07:29:35    M24_33 : 14 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:29:46    M24_69 : 15 opportunités · rapport et opportunités · 10 s · 2.7 Go
+2026-12-29 07:29:54    M24_76 : 7 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:33:34    M24_FR : 291 opportunités · rapport et opportunités · 220 s · 2.7 Go
+2026-12-29 07:33:38    M25_06 : 0 opportunités · inchangé · 4 s · 2.0 Go
+2026-12-29 07:33:44    M25_27 : 2 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:33:50    M25_37 : 1 opportunités · inchangé · 6 s · 2.4 Go
+2026-12-29 07:33:58    M25_76 : 7 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-29 07:34:06    M28_34 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:34:12    M28_37 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:34:19    M28_50 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:34:29    M28_59 : 10 opportunités · inchangé · 10 s · 2.6 Go
+2026-12-29 07:34:36    M28_62 : 7 opportunités · inchangé · 7 s · 2.8 Go
+2026-12-29 07:34:42    M28_971 : 3 opportunités · inchangé · 6 s · 2.6 Go
+2026-12-29 07:34:55    M29_01 : 0 opportunités · inchangé · 13 s · 2.5 Go
+2026-12-29 07:35:09    M29_03 : 0 opportunités · inchangé · 13 s · 2.4 Go
+2026-12-29 07:35:22    M29_07 : 0 opportunités · inchangé · 13 s · 2.4 Go
+2026-12-29 07:35:38    M29_15 : 0 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-29 07:35:54    M29_26 : 0 opportunités · inchangé · 16 s · 2.4 Go
+2026-12-29 07:36:11    M29_38 : 0 opportunités · inchangé · 17 s · 2.4 Go
+2026-12-29 07:36:28    M29_42 : 0 opportunités · inchangé · 17 s · 2.5 Go
+2026-12-29 07:36:43    M29_43 : 0 opportunités · rapport et opportunités · 16 s · 2.4 Go
+2026-12-29 07:36:59    M29_63 : 0 opportunités · inchangé · 15 s · 2.5 Go
+2026-12-29 07:37:06    M29_69 : 1 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:37:22    M29_73 : 0 opportunités · inchangé · 16 s · 2.5 Go
+2026-12-29 07:37:38    M29_74 : 0 opportunités · inchangé · 16 s · 2.4 Go
+2026-12-29 07:37:52    M29_83 : 0 opportunités · inchangé · 14 s · 2.4 Go
+2026-12-29 07:38:13    M29_93 : 2 opportunités · rapport et opportunités · 21 s · 2.4 Go
+2026-12-29 07:38:22    M30_13 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:38:32    M30_33 : 17 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:38:40    M30_44 : 9 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:38:51    M30_69 : 17 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:39:03    M30_75 : 28 opportunités · rapport et opportunités · 12 s · 2.5 Go
+2026-12-29 07:39:11    M30_77 : 5 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:39:19    M30_85 : 12 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-29 07:39:26    M30_94 : 5 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:39:35    M31_13 : 10 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:39:39    M33_01 : 5 opportunités · inchangé · 3 s · 2.0 Go
+2026-12-29 07:39:46    M33_14 : 2 opportunités · inchangé · 7 s · 2.7 Go
+2026-12-29 07:39:53    M33_27 : 1 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:02    M33_38 : 8 opportunités · rapport et opportunités · 10 s · 2.6 Go
+2026-12-29 07:40:09    M33_42 : 4 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:40:16    M33_50 : 2 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:23    M33_61 : 1 opportunités · rapport et opportunités · 7 s · 2.4 Go
+2026-12-29 07:40:34    M33_69 : 17 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-29 07:40:41    M33_71 : 3 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:40:49    M33_76 : 8 opportunités · inchangé · 8 s · 2.5 Go
+2026-12-29 07:40:57    M33_85 : 10 opportunités · rapport et opportunités · 8 s · 2.6 Go
+2026-12-29 07:45:03    M33_FR : 440 opportunités · rapport et opportunités · 246 s · 2.9 Go
+2026-12-29 07:45:15    M34_33 : 27 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:25    M37_13 : 11 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:32    M37_17 : 11 opportunités · inchangé · 7 s · 2.5 Go
+2026-12-29 07:45:43    M37_33 : 18 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:45:56    M37_59 : 12 opportunités · rapport et opportunités · 13 s · 2.5 Go
+2026-12-29 07:46:04    M37_63 : 9 opportunités · rapport et opportunités · 8 s · 2.5 Go
+2026-12-29 07:46:17    M37_75 : 24 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:46:26    M37_77 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
+2026-12-29 07:46:34    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
+2026-12-29 07:46:46    M39_13 : 14 opportunités · inchangé · 12 s · 2.7 Go
+2026-12-29 07:46:59    M39_33 : 21 opportunités · rapport et opportunités · 13 s · 2.6 Go
+2026-12-29 07:47:10    M40_05 : 0 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:47:17    M40_76 : 2 opportunités · inchangé · 6 s · 2.5 Go
+2026-12-29 07:47:30    M44_01 : 0 opportunités · inchangé · 13 s · 2.5 Go
+2026-12-29 07:47:37    M44_69 : 0 opportunités · inchangé · 7 s · 2.4 Go
+2026-12-29 07:47:48    P1005_14 : 2 opportunités · rapport et opportunités · 11 s · 2.6 Go
+2026-12-29 07:47:57    P1005_22 : 11 opportunités · inchangé · 9 s · 2.5 Go
+2026-12-29 07:48:06    P1005_27 : 2 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:16    P1005_29 : 9 opportunités · rapport et opportunités · 10 s · 2.9 Go
+2026-12-29 07:48:27    P1005_35 : 15 opportunités · inchangé · 11 s · 2.7 Go
+2026-12-29 07:48:36    P1005_56 : 4 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:48:51    P1005_59 : 17 opportunités · opportunités · 16 s · 2.3 Go
+2026-12-29 07:49:01    P1005_60 : 3 opportunités · inchangé · 9 s · 2.6 Go
+2026-12-29 07:49:26    P1005_75 : 42 opportunités · rapport et opportunités · 25 s · 2.4 Go
+2026-12-29 07:49:37    P1005_76 : 5 opportunités · inchangé · 11 s · 2.6 Go
+2026-12-29 07:49:46    P1005_80 : 2 opportunités · rapport et opportunités · 10 s · 2.5 Go
+2026-12-29 07:49:59    P1005_93 : 11 opportunités · inchangé · 13 s · 2.3 Go
+2026-12-29 07:51:04    P1006_01 : 0 opportunités · inchangé · 65 s · 4.8 Go
+2026-12-29 07:52:15    P1006_69 : 0 opportunités · inchangé · 71 s · 5.2 Go
+2026-12-29 07:53:28    P1007_38 : 16 opportunités · opportunités · 73 s · 5.0 Go
+2026-12-29 07:53:36    P1008_27 : 5 opportunités · inchangé · 8 s · 2.6 Go
+2026-12-29 07:53:57    P1008_75 : 27 opportunités · rapport et opportunités · 21 s · 2.3 Go
+2026-12-29 07:54:09    P1008_77 : 21 opportunités · rapport et opportunités · 12 s · 2.4 Go
+2026-12-29 07:54:20    P1008_78 : 10 opportunités · inchangé · 11 s · 2.2 Go
+2026-12-29 07:54:31    P1008_91 : 22 opportunités · inchangé · 11 s · 2.5 Go
+2026-12-29 07:54:43    P1008_92 : 11 opportunités · inchangé · 12 s · 2.3 Go
+2026-12-29 07:54:55    P1008_93 : 14 opportunités · opportunités · 12 s · 2.2 Go
+2026-12-29 07:55:07    P1008_94 : 11 opportunités · inchangé · 11 s · 2.3 Go
+2026-12-29 07:55:18    P1008_95 : 9 opportunités · rapport et opportunités · 11 s · 2.5 Go
+2026-12-29 07:55:31    P1009_33 : 5 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    P1010_33 : 17 opportunités · rapport et opportunités · 14 s · 2.5 Go
+2026-12-29 07:55:46    mémoire par couple : pic 5.2 Go sur P1006_69 · puis P1007_38 5.0 Go, P1006_01 4.8 Go, M01_83 3.2 Go, M01_FR 3.2 Go
+2026-12-29 07:55:46    marché précédent : 80 appel(s) d'offres calculé(s) aujourd'hui, 6319 déjà en mémoire
+2026-12-29 07:55:49    contrats des chaînes : 56 envoyé(s), 10 retiré(s), 4029 cité(s) au total
+2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+```
