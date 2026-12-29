@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 29/12/2026 à 11:58 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 29/12/2026 à 12:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : contrôle quotidien rouge ; pas de collecte réussie aujourd'hui
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2026-12-29 11:58:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2026-12-29 12:00:04  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min |
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min |
 
-**Machine maintenant** : mémoire 0.49 Go sur 7.6 · charge 0.00 · disque 41.2 % · échange 0.0 Go
+**Machine maintenant** : mémoire 0.61 Go sur 7.6 · charge 0.76 · disque 41.2 % · échange 0.0 Go
 
 ## Disque
 
@@ -110,18 +110,17 @@ Aucune pour l'instant.
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Tue 2026-12-29 11:59:00 CET    50s Tue 2026-12-29 11:58:01 CET       7s ago tenderhit-demandes.timer tenderhit-demandes.service
+Tue 2026-12-29 12:01:00 CET     6s Tue 2026-12-29 12:00:01 CET      52s ago tenderhit-demandes.timer tenderhit-demandes.service
 Wed 2026-12-30 05:45:00 CET    17h Tue 2026-12-29 05:45:01 CET       6h ago tenderhit-purge.timer    tenderhit-purge.service
-Wed 2026-12-30 06:30:00 CET    18h Tue 2026-12-29 06:30:04 CET 5h 28min ago tenderhit-collecte.timer tenderhit-collecte.service
+Wed 2026-12-30 06:30:00 CET    18h Tue 2026-12-29 06:30:04 CET 5h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
 Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET            - tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Tue 2026-12-29 11:58:01 CET       7s ago tenderhit-relais.timer   tenderhit-relais.service
+-                                - Tue 2026-12-29 12:00:01 CET      52s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2026-12-29 07:46:17    M37_75 : 24 opportunités · rapport et opportunités · 13 s · 2.6 Go
 2026-12-29 07:46:26    M37_77 : 8 opportunités · rapport et opportunités · 9 s · 2.5 Go
 2026-12-29 07:46:34    M37_94 : 2 opportunités · inchangé · 7 s · 2.6 Go
 2026-12-29 07:46:46    M39_13 : 14 opportunités · inchangé · 12 s · 2.7 Go
@@ -161,4 +160,5 @@ Sat 2027-01-02 03:00:00 CET 3 days Sat 2026-12-26 03:00:03 CET            - tend
 2026-12-29 07:55:49    contrats des chaînes : 56 envoyé(s), 10 retiré(s), 4029 cité(s) au total
 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
 2026-12-29 08:00:55  Contrôle du 29/12 : rouge — 459 couples identiques au site ; collecte du matin : 2026-12-29 07:55:49  5 ÉCHEC(S), 200 avis collectés, 457 couples recalculés, 139 republiés en 85.7 min
+2026-12-29 12:00:52  Rejeu sur le serveur : vert — 3 couples identiques aux envois du matin sur 3 comparés ; 11.3 s par couple (médiane), 1 min au total
 ```

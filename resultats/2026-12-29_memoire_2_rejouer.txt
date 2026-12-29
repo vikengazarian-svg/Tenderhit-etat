@@ -1,2 +1,13 @@
 # rejouer M02_75 C481_95 C740_13 M01_83 M01_59 C921_69 C921_15 M37_75 P1005_75
-En cours depuis 29/12 12:00
+Lancée le 29/12/2026 12:00, finie le 29/12/2026 12:00, code 0
+
+  M02_75     publié un autre jour, non comparé
+  C481_95    publié un autre jour, non comparé
+  C740_13    publié un autre jour, non comparé
+  M01_83     identique · 9.1 s
+  M01_59     publié un autre jour, non comparé
+  C921_69    publié un autre jour, non comparé
+  C921_15    publié un autre jour, non comparé
+  M37_75     identique · 11.3 s
+  P1005_75   identique · 23.9 s
+2026-12-29 12:00:52  Rejeu sur le serveur : vert — 3 couples identiques aux envois du matin sur 3 comparés ; 11.3 s par couple (médiane), 1 min au total
