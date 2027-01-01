@@ -4,52 +4,52 @@
 <text x="744" y="24" font-size="12" fill="#59636e" text-anchor="end">minutes</text>
 <line x1="52" x2="744" y1="206.0" y2="206.0" stroke="#d1d9e0" stroke-width="1"/>
 <text x="46" y="210.0" font-size="11" fill="#59636e" text-anchor="end">0</text>
-<line x1="52" x2="744" y1="171.1" y2="171.1" stroke="#d1d9e0" stroke-width="1"/>
-<text x="46" y="175.1" font-size="11" fill="#59636e" text-anchor="end">20</text>
-<line x1="52" x2="744" y1="136.2" y2="136.2" stroke="#d1d9e0" stroke-width="1"/>
-<text x="46" y="140.2" font-size="11" fill="#59636e" text-anchor="end">40</text>
-<line x1="52" x2="744" y1="101.3" y2="101.3" stroke="#d1d9e0" stroke-width="1"/>
-<text x="46" y="105.3" font-size="11" fill="#59636e" text-anchor="end">60</text>
-<line x1="52" x2="744" y1="66.4" y2="66.4" stroke="#d1d9e0" stroke-width="1"/>
-<text x="46" y="70.4" font-size="11" fill="#59636e" text-anchor="end">80</text>
-<rect x="53.0" y="55.1" width="21.1" height="150.9" rx="4.0" fill="#2f6fdb"><title>12/01 07h : 86.5 minutes</title></rect>
-<text x="63.5" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/01 07h</text>
-<rect x="76.1" y="98.2" width="21.1" height="107.8" rx="4.0" fill="#2f6fdb"><title>12/02 07h : 61.8 minutes</title></rect>
-<rect x="99.1" y="94.0" width="21.1" height="112.0" rx="4.0" fill="#2f6fdb"><title>12/03 07h : 64.2 minutes</title></rect>
-<rect x="122.2" y="90.5" width="21.1" height="115.5" rx="4.0" fill="#2f6fdb"><title>12/04 07h : 66.2 minutes</title></rect>
-<text x="132.7" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/04 07h</text>
-<rect x="145.3" y="87.9" width="21.1" height="118.1" rx="4.0" fill="#2f6fdb"><title>12/05 07h : 67.7 minutes</title></rect>
-<rect x="168.3" y="86.5" width="21.1" height="119.5" rx="4.0" fill="#2f6fdb"><title>12/06 07h : 68.5 minutes</title></rect>
-<rect x="191.4" y="77.4" width="21.1" height="128.6" rx="4.0" fill="#2f6fdb"><title>12/07 07h : 73.7 minutes</title></rect>
-<text x="201.9" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/07 07h</text>
-<rect x="214.5" y="76.2" width="21.1" height="129.8" rx="4.0" fill="#2f6fdb"><title>12/08 07h : 74.4 minutes</title></rect>
-<rect x="237.5" y="73.9" width="21.1" height="132.1" rx="4.0" fill="#2f6fdb"><title>12/09 08h : 75.7 minutes</title></rect>
-<rect x="260.6" y="73.9" width="21.1" height="132.1" rx="4.0" fill="#2f6fdb"><title>12/10 07h : 75.7 minutes</title></rect>
-<text x="271.1" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/10 07h</text>
-<rect x="283.7" y="74.1" width="21.1" height="131.9" rx="4.0" fill="#2f6fdb"><title>12/11 07h : 75.6 minutes</title></rect>
-<rect x="306.7" y="75.5" width="21.1" height="130.5" rx="4.0" fill="#2f6fdb"><title>12/12 07h : 74.8 minutes</title></rect>
-<rect x="329.8" y="74.8" width="21.1" height="131.2" rx="4.0" fill="#2f6fdb"><title>12/13 07h : 75.2 minutes</title></rect>
-<text x="340.3" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/13 07h</text>
-<rect x="352.9" y="73.2" width="21.1" height="132.8" rx="4.0" fill="#2f6fdb"><title>12/14 07h : 76.1 minutes</title></rect>
-<rect x="375.9" y="70.3" width="21.1" height="135.7" rx="4.0" fill="#2f6fdb"><title>12/15 07h : 77.8 minutes</title></rect>
-<rect x="399.0" y="67.8" width="21.1" height="138.2" rx="4.0" fill="#2f6fdb"><title>12/16 07h : 79.2 minutes</title></rect>
-<text x="409.5" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/16 07h</text>
-<rect x="422.1" y="57.5" width="21.1" height="148.5" rx="4.0" fill="#2f6fdb"><title>12/17 07h : 85.1 minutes</title></rect>
-<rect x="445.1" y="57.0" width="21.1" height="149.0" rx="4.0" fill="#2f6fdb"><title>12/19 07h : 85.4 minutes</title></rect>
-<rect x="468.2" y="57.5" width="21.1" height="148.5" rx="4.0" fill="#2f6fdb"><title>12/20 07h : 85.1 minutes</title></rect>
-<text x="478.7" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/20 07h</text>
-<rect x="491.3" y="60.3" width="21.1" height="145.7" rx="4.0" fill="#2f6fdb"><title>12/21 07h : 83.5 minutes</title></rect>
-<rect x="514.3" y="59.6" width="21.1" height="146.4" rx="4.0" fill="#2f6fdb"><title>12/22 07h : 83.9 minutes</title></rect>
-<rect x="537.4" y="56.3" width="21.1" height="149.7" rx="4.0" fill="#2f6fdb"><title>12/23 07h : 85.8 minutes</title></rect>
-<text x="547.9" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/23 07h</text>
-<rect x="560.5" y="57.0" width="21.1" height="149.0" rx="4.0" fill="#2f6fdb"><title>12/24 07h : 85.4 minutes</title></rect>
-<rect x="583.5" y="61.4" width="21.1" height="144.6" rx="4.0" fill="#2f6fdb"><title>12/25 07h : 82.9 minutes</title></rect>
-<rect x="606.6" y="60.0" width="21.1" height="146.0" rx="4.0" fill="#2f6fdb"><title>12/26 07h : 83.7 minutes</title></rect>
-<text x="617.1" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/26 07h</text>
-<rect x="629.7" y="63.1" width="21.1" height="142.9" rx="4.0" fill="#2f6fdb"><title>12/27 07h : 81.9 minutes</title></rect>
-<rect x="652.7" y="66.3" width="21.1" height="139.7" rx="4.0" fill="#2f6fdb"><title>12/28 07h : 80.1 minutes</title></rect>
-<rect x="675.8" y="56.5" width="21.1" height="149.5" rx="4.0" fill="#2f6fdb"><title>12/29 07h : 85.7 minutes</title></rect>
-<text x="686.3" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/29 07h</text>
-<rect x="698.9" y="59.8" width="21.1" height="146.2" rx="4.0" fill="#2f6fdb"><title>12/30 07h : 83.8 minutes</title></rect>
-<rect x="721.9" y="55.6" width="21.1" height="150.4" rx="4.0" fill="#2f6fdb"><title>12/31 07h : 86.2 minutes</title></rect>
+<line x1="52" x2="744" y1="171.0" y2="171.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="46" y="175.0" font-size="11" fill="#59636e" text-anchor="end">20</text>
+<line x1="52" x2="744" y1="136.0" y2="136.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="46" y="140.0" font-size="11" fill="#59636e" text-anchor="end">40</text>
+<line x1="52" x2="744" y1="101.0" y2="101.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="46" y="105.0" font-size="11" fill="#59636e" text-anchor="end">60</text>
+<line x1="52" x2="744" y1="65.9" y2="65.9" stroke="#d1d9e0" stroke-width="1"/>
+<text x="46" y="69.9" font-size="11" fill="#59636e" text-anchor="end">80</text>
+<rect x="53.0" y="97.8" width="21.1" height="108.2" rx="4.0" fill="#2f6fdb"><title>12/02 07h : 61.8 minutes</title></rect>
+<text x="63.5" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/02 07h</text>
+<rect x="76.1" y="93.6" width="21.1" height="112.4" rx="4.0" fill="#2f6fdb"><title>12/03 07h : 64.2 minutes</title></rect>
+<rect x="99.1" y="90.1" width="21.1" height="115.9" rx="4.0" fill="#2f6fdb"><title>12/04 07h : 66.2 minutes</title></rect>
+<rect x="122.2" y="87.5" width="21.1" height="118.5" rx="4.0" fill="#2f6fdb"><title>12/05 07h : 67.7 minutes</title></rect>
+<text x="132.7" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/05 07h</text>
+<rect x="145.3" y="86.1" width="21.1" height="119.9" rx="4.0" fill="#2f6fdb"><title>12/06 07h : 68.5 minutes</title></rect>
+<rect x="168.3" y="77.0" width="21.1" height="129.0" rx="4.0" fill="#2f6fdb"><title>12/07 07h : 73.7 minutes</title></rect>
+<rect x="191.4" y="75.7" width="21.1" height="130.3" rx="4.0" fill="#2f6fdb"><title>12/08 07h : 74.4 minutes</title></rect>
+<text x="201.9" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/08 07h</text>
+<rect x="214.5" y="73.5" width="21.1" height="132.5" rx="4.0" fill="#2f6fdb"><title>12/09 08h : 75.7 minutes</title></rect>
+<rect x="237.5" y="73.5" width="21.1" height="132.5" rx="4.0" fill="#2f6fdb"><title>12/10 07h : 75.7 minutes</title></rect>
+<rect x="260.6" y="73.6" width="21.1" height="132.4" rx="4.0" fill="#2f6fdb"><title>12/11 07h : 75.6 minutes</title></rect>
+<text x="271.1" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/11 07h</text>
+<rect x="283.7" y="75.0" width="21.1" height="131.0" rx="4.0" fill="#2f6fdb"><title>12/12 07h : 74.8 minutes</title></rect>
+<rect x="306.7" y="74.3" width="21.1" height="131.7" rx="4.0" fill="#2f6fdb"><title>12/13 07h : 75.2 minutes</title></rect>
+<rect x="329.8" y="72.8" width="21.1" height="133.2" rx="4.0" fill="#2f6fdb"><title>12/14 07h : 76.1 minutes</title></rect>
+<text x="340.3" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/14 07h</text>
+<rect x="352.9" y="69.8" width="21.1" height="136.2" rx="4.0" fill="#2f6fdb"><title>12/15 07h : 77.8 minutes</title></rect>
+<rect x="375.9" y="67.3" width="21.1" height="138.7" rx="4.0" fill="#2f6fdb"><title>12/16 07h : 79.2 minutes</title></rect>
+<rect x="399.0" y="57.0" width="21.1" height="149.0" rx="4.0" fill="#2f6fdb"><title>12/17 07h : 85.1 minutes</title></rect>
+<text x="409.5" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/17 07h</text>
+<rect x="422.1" y="56.5" width="21.1" height="149.5" rx="4.0" fill="#2f6fdb"><title>12/19 07h : 85.4 minutes</title></rect>
+<rect x="445.1" y="57.0" width="21.1" height="149.0" rx="4.0" fill="#2f6fdb"><title>12/20 07h : 85.1 minutes</title></rect>
+<rect x="468.2" y="59.8" width="21.1" height="146.2" rx="4.0" fill="#2f6fdb"><title>12/21 07h : 83.5 minutes</title></rect>
+<text x="478.7" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/21 07h</text>
+<rect x="491.3" y="59.1" width="21.1" height="146.9" rx="4.0" fill="#2f6fdb"><title>12/22 07h : 83.9 minutes</title></rect>
+<rect x="514.3" y="55.8" width="21.1" height="150.2" rx="4.0" fill="#2f6fdb"><title>12/23 07h : 85.8 minutes</title></rect>
+<rect x="537.4" y="56.5" width="21.1" height="149.5" rx="4.0" fill="#2f6fdb"><title>12/24 07h : 85.4 minutes</title></rect>
+<text x="547.9" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/24 07h</text>
+<rect x="560.5" y="60.9" width="21.1" height="145.1" rx="4.0" fill="#2f6fdb"><title>12/25 07h : 82.9 minutes</title></rect>
+<rect x="583.5" y="59.5" width="21.1" height="146.5" rx="4.0" fill="#2f6fdb"><title>12/26 07h : 83.7 minutes</title></rect>
+<rect x="606.6" y="62.6" width="21.1" height="143.4" rx="4.0" fill="#2f6fdb"><title>12/27 07h : 81.9 minutes</title></rect>
+<text x="617.1" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/27 07h</text>
+<rect x="629.7" y="65.8" width="21.1" height="140.2" rx="4.0" fill="#2f6fdb"><title>12/28 07h : 80.1 minutes</title></rect>
+<rect x="652.7" y="56.0" width="21.1" height="150.0" rx="4.0" fill="#2f6fdb"><title>12/29 07h : 85.7 minutes</title></rect>
+<rect x="675.8" y="59.3" width="21.1" height="146.7" rx="4.0" fill="#2f6fdb"><title>12/30 07h : 83.8 minutes</title></rect>
+<text x="686.3" y="228" font-size="11" fill="#59636e" text-anchor="middle">12/30 07h</text>
+<rect x="698.9" y="55.1" width="21.1" height="150.9" rx="4.0" fill="#2f6fdb"><title>12/31 07h : 86.2 minutes</title></rect>
+<rect x="721.9" y="62.1" width="21.1" height="143.9" rx="4.0" fill="#2f6fdb"><title>01/01 07h : 82.2 minutes</title></rect>
 </svg>
