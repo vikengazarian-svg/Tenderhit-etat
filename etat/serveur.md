@@ -1,21 +1,21 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/01/2027 à 07:46 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/01/2027 à 07:52 · publication : **EN SERVICE (publie sur le site)**
 
-## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
+## 🔴 **À regarder** : contrôle quotidien rouge
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2027-01-02 06:29:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2027-01-02 07:52:06  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2027-01-02 07:45:49  OK, 225 avis collectés, 417 couples recalculés, 4 republiés en 75.8 min |
 | Passe DECP hebdomadaire | 2027-01-02 05:23:30  Passe hebdomadaire DECP 2027-01-02_decp : terminée en 143.5 min, mémoire max 5092 Mo ; 461 couples recalculés, 1 bloqués par la garde (M09_80) ; 439 couples publiés, tables d'aide publiées |
-| Contrôle quotidien | 2027-01-01 07:57:24  Contrôle du 01/01 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour |
+| Contrôle quotidien | 2027-01-02 07:50:58  Contrôle du 02/01 : rouge — 461 couples identiques au site ; appels d'offres : dernière parution sur le site 2026-12-31 (attendu au moins 01/01) |
 
-**Machine maintenant** : mémoire 0.8 Go sur 7.6 · charge 1.45 · disque 41.0 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.30 · disque 41.5 % · échange 0.01 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **70.9 semaine(s)**
+Rythme des 14 derniers jours : +0.8 point(s) par semaine · 80 % dans **48.1 semaine(s)**
 
 ```
 Mesure du 2027-01-02 05:45 :
@@ -91,7 +91,6 @@ Aucune pour l'instant.
 ### Contrôles quotidiens (14 derniers)
 
 ```
-2026-12-19 08:00  Contrôle du 19/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-19 07:55:28  1 ÉCHEC(S), 1425 avis collectés, 446 couples recalculés, 175 republiés en 85.4 min
 2026-12-20 08:00  Contrôle du 20/12 : vert — 446 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-21 07:58  Contrôle du 21/12 : rouge — 446 couples identiques au site ; collecte du matin : 2026-12-21 07:53:32  1 ÉCHEC(S), 424 avis collectés, 446 couples recalculés, 111 republiés en 83.5 min
 2026-12-22 07:59  Contrôle du 22/12 : vert — 446 couples identiques au site ; tâches à l'heure, site à jour
@@ -105,23 +104,23 @@ Aucune pour l'instant.
 2026-12-30 07:58  Contrôle du 30/12 : vert — 460 couples identiques au site ; tâches à l'heure, site à jour
 2026-12-31 08:01  Contrôle du 31/12 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour
 2027-01-01 07:57  Contrôle du 01/01 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour
+2027-01-02 07:50  Contrôle du 02/01 : rouge — 461 couples identiques au site ; appels d'offres : dernière parution sur le site 2026-12-31 (attendu au moins 01/01)
 ```
 
 ## Tâches planifiées
 ```
 NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Sun 2027-01-03 05:45:00 CET    21h Sat 2027-01-02 05:45:01 CET  2h 1min ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET 4h 46min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Sat 2027-01-02 06:30:01 CET 1h 16min ago tenderhit-collecte.timer tenderhit-collecte.service
--                                - Sat 2027-01-02 07:46:00 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Sat 2027-01-02 07:46:00 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
+Sun 2027-01-03 05:45:00 CET    21h Sat 2027-01-02 05:45:01 CET  2h 7min ago tenderhit-purge.timer    tenderhit-purge.service
+Sun 2027-01-03 06:30:00 CET    22h Sat 2027-01-02 06:30:01 CET 1h 22min ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET 4h 52min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Sat 2027-01-02 07:52:04 CET       2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Sat 2027-01-02 07:52:04 CET       2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2027-01-02 07:36:28    M37_59 : 12 opportunités · inchangé · 12 s · 2.4 Go
 2027-01-02 07:36:34    M37_63 : 8 opportunités · inchangé · 7 s · 2.5 Go
 2027-01-02 07:36:46    M37_75 : 15 opportunités · opportunités · 12 s · 2.5 Go
 2027-01-02 07:36:54    M37_77 : 5 opportunités · inchangé · 8 s · 2.5 Go
@@ -161,4 +160,5 @@ Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET 4h 46min ago tend
 2027-01-02 07:45:45    marché précédent : 1464 appel(s) d'offres calculé(s) aujourd'hui, 4937 déjà en mémoire
 2027-01-02 07:45:49    contrats des chaînes : 209 envoyé(s), 6 retiré(s), 4058 cité(s) au total
 2027-01-02 07:45:49  OK, 225 avis collectés, 417 couples recalculés, 4 republiés en 75.8 min
+2027-01-02 07:50:58  Contrôle du 02/01 : rouge — 461 couples identiques au site ; appels d'offres : dernière parution sur le site 2026-12-31 (attendu au moins 01/01)
 ```
