@@ -1,17 +1,17 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/01/2027 à 12:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/01/2027 à 13:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🔴 **À regarder** : contrôle quotidien rouge
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2027-01-02 11:59:04  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2027-01-02 13:00:04  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2027-01-02 07:45:49  OK, 225 avis collectés, 417 couples recalculés, 4 republiés en 75.8 min |
 | Passe DECP hebdomadaire | 2027-01-02 05:23:30  Passe hebdomadaire DECP 2027-01-02_decp : terminée en 143.5 min, mémoire max 5092 Mo ; 461 couples recalculés, 1 bloqués par la garde (M09_80) ; 439 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2027-01-02 07:50:58  Contrôle du 02/01 : rouge — 461 couples identiques au site ; appels d'offres : dernière parution sur le site 2026-12-31 (attendu au moins 01/01) |
 
-**Machine maintenant** : mémoire 0.52 Go sur 7.6 · charge 0.00 · disque 41.5 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.54 Go sur 7.6 · charge 0.10 · disque 41.5 % · échange 0.01 Go
 
 ## Disque
 
@@ -86,7 +86,7 @@ Les mesures d'avant la bascule viennent du PC ; celles d'après, du serveur.
 
 ### Demandes des clients aujourd'hui
 
-Aucune pour l'instant.
+- 12:01 : (édition 2027-01, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 18 s
 
 ### Contrôles quotidiens (14 derniers)
 
@@ -109,21 +109,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                          LEFT LAST                              PASSED UNIT                     ACTIVATES
-Sun 2027-01-03 05:45:00 CET    17h Sat 2027-01-02 05:45:01 CET       6h ago tenderhit-purge.timer    tenderhit-purge.service
-Sun 2027-01-03 06:30:00 CET    18h Sat 2027-01-02 06:30:01 CET 5h 30min ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET       9h ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                - Sat 2027-01-02 12:00:04 CET       1s ago tenderhit-demandes.timer tenderhit-demandes.service
--                                - Sat 2027-01-02 12:00:04 CET       1s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                         PASSED UNIT                     ACTIVATES
+Sat 2027-01-02 13:01:00 CET    54s Sat 2027-01-02 13:00:01 CET  3s ago tenderhit-demandes.timer tenderhit-demandes.service
+Sun 2027-01-03 05:45:00 CET    16h Sat 2027-01-02 05:45:01 CET  7h ago tenderhit-purge.timer    tenderhit-purge.service
+Sun 2027-01-03 06:30:00 CET    17h Sat 2027-01-02 06:30:01 CET  6h ago tenderhit-collecte.timer tenderhit-collecte.service
+Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET 10h ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Sat 2027-01-02 13:00:01 CET  3s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2027-01-02 07:36:34    M37_63 : 8 opportunités · inchangé · 7 s · 2.5 Go
-2027-01-02 07:36:46    M37_75 : 15 opportunités · opportunités · 12 s · 2.5 Go
-2027-01-02 07:36:54    M37_77 : 5 opportunités · inchangé · 8 s · 2.5 Go
 2027-01-02 07:37:01    M37_94 : 2 opportunités · inchangé · 8 s · 2.4 Go
 2027-01-02 07:37:14    M39_13 : 14 opportunités · inchangé · 12 s · 2.8 Go
 2027-01-02 07:37:25    M39_33 : 18 opportunités · inchangé · 11 s · 2.7 Go
@@ -161,4 +158,7 @@ Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET       9h ago tend
 2027-01-02 07:45:49    contrats des chaînes : 209 envoyé(s), 6 retiré(s), 4058 cité(s) au total
 2027-01-02 07:45:49  OK, 225 avis collectés, 417 couples recalculés, 4 republiés en 75.8 min
 2027-01-02 07:50:58  Contrôle du 02/01 : rouge — 461 couples identiques au site ; appels d'offres : dernière parution sur le site 2026-12-31 (attendu au moins 01/01)
+2027-01-02 12:01:04  M12_12 : demande en attente
+2027-01-02 12:01:04    carte du 12 téléchargée
+2027-01-02 12:01:22    publié (édition 2027-01, 4 opportunités, 1 demande(s) livrée(s), attributions anciennes retirées : None) en 18 s
 ```
