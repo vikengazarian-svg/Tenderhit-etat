@@ -1,24 +1,24 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/01/2027 à 05:24 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/01/2027 à 06:00 · publication : **EN SERVICE (publie sur le site)**
 
 ## 🟢 **Tout va bien**
 
 | Passe | Dernier résultat |
 |---|---|
-| Demandes des clients | 2027-01-02 05:24:03  connexion OK, 0 couple(s) en attente : aucun |
+| Demandes des clients | 2027-01-02 05:59:03  connexion OK, 0 couple(s) en attente : aucun |
 | Collecte des appels d'offres | 2027-01-01 07:52:14  OK, 225 avis collectés, 417 couples recalculés, 417 republiés en 82.2 min |
 | Passe DECP hebdomadaire | 2027-01-02 05:23:30  Passe hebdomadaire DECP 2027-01-02_decp : terminée en 143.5 min, mémoire max 5092 Mo ; 461 couples recalculés, 1 bloqués par la garde (M09_80) ; 439 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2027-01-01 07:57:24  Contrôle du 01/01 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.00 · disque 41.1 % · échange 0.01 Go
+**Machine maintenant** : mémoire 0.51 Go sur 7.6 · charge 0.13 · disque 41.1 % · échange 0.01 Go
 
 ## Disque
 
 Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **64.8 semaine(s)**
 
 ```
-Mesure du 2027-01-02 05:23 :
+Mesure du 2027-01-02 05:45 :
   entrepot/sources                            3.63 Go
   entrepot/decp                               2.15 Go
   entrepot/passes                             1.79 Go
@@ -40,12 +40,12 @@ Mesure du 2027-01-02 05:23 :
   entrepot/tmp                                   1 Mo
   entrepot/sources_temoin.jsonl                  1 Mo
 Croissance par dossier (depuis 2026-12-25, 8.0 j), en Go par semaine :
-  entrepot/passes                               +0.33
+  entrepot/passes                               +0.32
   entrepot/boamp                                +0.01
   entrepot/execution                            +0.01
   entrepot/sources                              +0.01
   production/controles                          +0.01
-Dernière purge (2027-01-02 05:23) : faite, 4 élément(s), 0.88 Go libérés · decp_telechargees 1 (0.28 Go) · fusions 1 (0.0 Go) · passes_decp 1 (0.33 Go) · photographies_controle 1 (0.27 Go)
+Dernière purge (2027-01-02 05:45) : faite, 0 élément(s), 0.0 Go libérés
 ```
 
 ## Performances
@@ -109,19 +109,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                           LEFT LAST                              PASSED UNIT                     ACTIVATES
-Sat 2027-01-02 05:25:00 CET     56s Sat 2027-01-02 05:24:01 CET       1s ago tenderhit-demandes.timer tenderhit-demandes.service
-Sat 2027-01-02 05:45:00 CET   20min Fri 2027-01-01 05:45:01 CET      23h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2027-01-02 06:30:00 CET 1h 5min Fri 2027-01-01 06:30:01 CET      22h ago tenderhit-collecte.timer tenderhit-collecte.service
-Sat 2027-01-09 03:00:00 CET  6 days Sat 2027-01-02 03:00:01 CET 2h 24min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                 - Sat 2027-01-02 05:24:01 CET       1s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                          LEFT LAST                             PASSED UNIT                     ACTIVATES
+Sat 2027-01-02 06:30:00 CET  29min Fri 2027-01-01 06:30:01 CET     23h ago tenderhit-collecte.timer tenderhit-collecte.service
+Sun 2027-01-03 05:45:00 CET    23h Sat 2027-01-02 05:45:01 CET   15min ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2027-01-09 03:00:00 CET 6 days Sat 2027-01-02 03:00:01 CET 3h 0min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                - Sat 2027-01-02 06:00:01 CET      2s ago tenderhit-demandes.timer tenderhit-demandes.service
+-                                - Sat 2027-01-02 06:00:01 CET      2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2027-01-01 07:44:45    P1005_35 : 15 opportunités · rapport et opportunités · 12 s · 2.7 Go
 2027-01-01 07:44:56    P1005_56 : 4 opportunités · rapport et opportunités · 10 s · 2.8 Go
 2027-01-01 07:45:12    P1005_59 : 17 opportunités · rapport et opportunités · 16 s · 2.3 Go
 2027-01-01 07:45:22    P1005_60 : 3 opportunités · rapport et opportunités · 10 s · 2.7 Go
@@ -161,4 +160,5 @@ Sat 2027-01-09 03:00:00 CET  6 days Sat 2027-01-02 03:00:01 CET 2h 24min ago ten
 2027-01-02 05:23:30  passe DECP, par étape : telecharger 0.3 min 0.1 Go · installer 0.0 min 0.1 Go · preparer 0.1 min 2.3 Go · chiffrer 0.9 min 1.6 Go · aides 0.3 min 1.5 Go · etiqueter 1.6 min 1.3 Go · marche 36.5 min 4.3 Go · contrats 4.5 min 3.6 Go · couples 88.6 min 5.1 Go · publier_aides 10.6 min 0.8 Go
 2027-01-02 05:23:30  passe DECP, mémoire par couple : pic 5.1 Go sur P1006_01 · puis P1006_69 4.8 Go, P1007_38 4.8 Go, M01_77 4.1 Go, M01_14 4.1 Go
 2027-01-02 05:23:30  purge du disque faite : 4 élément(s), 0.88 Go libérés — decp_telechargees 1 (0.28 Go), fusions 1 (0.0 Go), passes_decp 1 (0.33 Go), photographies_controle 1 (0.27 Go)
+2027-01-02 05:45:01  purge du disque faite : 0 élément(s), 0.0 Go libérés
 ```
