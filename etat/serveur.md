@@ -1,8 +1,8 @@
 # Serveur du moteur V2
 
-Mis à jour le 02/01/2027 à 03:00 · publication : **EN SERVICE (publie sur le site)**
+Mis à jour le 02/01/2027 à 04:00 · publication : **EN SERVICE (publie sur le site)**
 
-## 🟢 **Tout va bien**
+## 🔴 **À regarder** : demandes des clients non traitées depuis plus de 15 min
 
 | Passe | Dernier résultat |
 |---|---|
@@ -11,11 +11,11 @@ Mis à jour le 02/01/2027 à 03:00 · publication : **EN SERVICE (publie sur le 
 | Passe DECP hebdomadaire | 2026-12-19 05:05:47  Passe hebdomadaire DECP 2026-12-19_decp : terminée avec échecs en 125.7 min, mémoire max 5150 Mo ; 446 couples recalculés, 1 bloqués par la garde (M12_80), échecs : M01_15 ; 431 couples publiés, tables d'aide publiées |
 | Contrôle quotidien | 2027-01-01 07:57:24  Contrôle du 01/01 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour |
 
-**Machine maintenant** : mémoire 0.55 Go sur 7.6 · charge 0.00 · disque 41.6 % · échange 0.0 Go
+**Machine maintenant** : mémoire 1.58 Go sur 7.6 · charge 1.23 · disque 42.5 % · échange 0.0 Go
 
 ## Disque
 
-Rythme des 14 derniers jours : +0.6 point(s) par semaine · 80 % dans **69.8 semaine(s)**
+Rythme des 14 derniers jours : +0.4 point(s) par semaine · 80 % dans **93.7 semaine(s)**
 
 ```
 Mesure du 2027-01-01 05:45 :
@@ -109,26 +109,18 @@ Aucune pour l'instant.
 
 ## Tâches planifiées
 ```
-NEXT                            LEFT LAST                         PASSED UNIT                     ACTIVATES
-Sat 2027-01-02 03:01:00 CET      54s Sat 2027-01-02 03:00:01 CET  3s ago tenderhit-demandes.timer tenderhit-demandes.service
-Sat 2027-01-02 05:45:00 CET 2h 44min Fri 2027-01-01 05:45:01 CET 21h ago tenderhit-purge.timer    tenderhit-purge.service
-Sat 2027-01-02 06:30:00 CET 3h 29min Fri 2027-01-01 06:30:01 CET 20h ago tenderhit-collecte.timer tenderhit-collecte.service
--                                  - Sat 2027-01-02 03:00:01 CET  3s ago tenderhit-hebdo.timer    tenderhit-hebdo.service
--                                  - Sat 2027-01-02 03:00:01 CET  3s ago tenderhit-relais.timer   tenderhit-relais.service
+NEXT                            LEFT LAST                             PASSED UNIT                     ACTIVATES
+Sat 2027-01-02 04:01:00 CET      57s Sat 2027-01-02 04:00:00 CET      2s ago tenderhit-demandes.timer tenderhit-demandes.service
+Sat 2027-01-02 05:45:00 CET 1h 44min Fri 2027-01-01 05:45:01 CET     22h ago tenderhit-purge.timer    tenderhit-purge.service
+Sat 2027-01-02 06:30:00 CET 2h 29min Fri 2027-01-01 06:30:01 CET     21h ago tenderhit-collecte.timer tenderhit-collecte.service
+-                                  - Sat 2027-01-02 03:00:01 CET 1h 0min ago tenderhit-hebdo.timer    tenderhit-hebdo.service
+-                                  - Sat 2027-01-02 04:00:00 CET      2s ago tenderhit-relais.timer   tenderhit-relais.service
 
 5 timers listed.
 ```
 
 ## Fin du journal du moteur
 ```
-2027-01-01 07:42:28    M37_63 : 8 opportunités · rapport et opportunités · 7 s · 2.6 Go
-2027-01-01 07:42:40    M37_75 : 15 opportunités · rapport et opportunités · 12 s · 2.6 Go
-2027-01-01 07:42:49    M37_77 : 5 opportunités · rapport et opportunités · 9 s · 2.5 Go
-2027-01-01 07:42:58    M37_94 : 2 opportunités · rapport et opportunités · 8 s · 2.7 Go
-2027-01-01 07:43:11    M39_13 : 14 opportunités · rapport et opportunités · 13 s · 2.9 Go
-2027-01-01 07:43:23    M39_33 : 18 opportunités · rapport et opportunités · 12 s · 2.7 Go
-2027-01-01 07:43:35    M40_05 : 0 opportunités · rapport et opportunités · 12 s · 2.5 Go
-2027-01-01 07:43:42    M40_76 : 2 opportunités · rapport et opportunités · 7 s · 2.5 Go
 2027-01-01 07:43:56    M44_01 : 0 opportunités · rapport et opportunités · 14 s · 2.5 Go
 2027-01-01 07:44:05    M44_69 : 0 opportunités · rapport et opportunités · 8 s · 2.5 Go
 2027-01-01 07:44:14    P1005_22 : 11 opportunités · rapport et opportunités · 10 s · 2.6 Go
@@ -161,4 +153,12 @@ Sat 2027-01-02 06:30:00 CET 3h 29min Fri 2027-01-01 06:30:01 CET 20h ago tenderh
 2027-01-01 07:52:14    contrats des chaînes : 5 envoyé(s), 2 retiré(s), 4044 cité(s) au total
 2027-01-01 07:52:14  OK, 225 avis collectés, 417 couples recalculés, 417 republiés en 82.2 min
 2027-01-01 07:57:24  Contrôle du 01/01 : vert — 461 couples identiques au site ; tâches à l'heure, site à jour
+2027-01-02 03:34:40  tables du marché : 20 activité(s) en erreur (M34, M35, M36, M37, M38, M39, M40, M41, M42, M43, M44, M45, P1002, P1003, P1004, P1005, P1007, P1008, P1009, P1010), nouvel essai 1/2 dans 120 s — M34 : erreur 500 ; M35 : erreur 500 ; M36 : erreur 500 ; M37 : erreur 500 ; M38 : erreur 500
+2027-01-02 03:39:45  tables du marché : 331 activité(s) envoyée(s), 1 inchangée(s), 2540557 lignes en 1023 paquets ; reprises : 1
+2027-01-02 03:40:28  contrats : 1616304 contrats préparés en 42 s
+2027-01-02 03:41:28  contrats : chaînage, 500000 contrats lus (60 s)
+2027-01-02 03:41:58  contrats : chaînage, 1000000 contrats lus (90 s)
+2027-01-02 03:43:38  contrats : chaînage, 1500000 contrats lus (189 s)
+2027-01-02 03:44:14  contrats : 2841 contrats nouveaux, 98379 modifiés, 311 disparus ; marché précédent à recalculer pour 1609 appels d'offres (1369 sans précédent chez un acheteur touché, 240 citant un contrat modifié ou disparu) ; 0 appels d'offres clos retirés de la mémoire
+2027-01-02 03:44:15  contrats : 1616304 contrats (291043 doublons fusionnés), chaînage {'aucun': 1311824, 'probable': 114119, 'sur': 190361} en 269.6 s
 ```
